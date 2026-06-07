@@ -1,0 +1,960 @@
+\documentclass[11pt]{article}
+
+% --------------------------------------------------------------------------- %
+% Packages
+% --------------------------------------------------------------------------- %
+\usepackage[a4paper,margin=0.75in]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{cmbright}            % sans-serif math + text body font
+\renewcommand{\ttdefault}{lmtt} % typewriter with a real bold + small caps
+\usepackage{microtype}
+\usepackage{amsmath}
+\usepackage{amssymb}
+\usepackage{booktabs}
+\usepackage{array}
+\usepackage{graphicx}
+\usepackage{xcolor}
+\usepackage{caption}
+\usepackage{subcaption}
+\usepackage{listings}
+\usepackage{enumitem}
+\usepackage{siunitx}
+\usepackage{algorithm}
+\usepackage{algpseudocode}
+\renewcommand{\textproc}[1]{\textbf{#1}}  % cmbright sans has no small caps
+\usepackage{fancyhdr}
+\usepackage[hidelinks,colorlinks=true,linkcolor=NavyBlue,urlcolor=NavyBlue,citecolor=NavyBlue]{hyperref}
+
+\definecolor{NavyBlue}{RGB}{0,71,135}
+\definecolor{CodeBg}{RGB}{246,246,246}
+\definecolor{CodeFrame}{RGB}{220,220,220}
+\definecolor{Good}{RGB}{20,120,40}
+\definecolor{Bad}{RGB}{170,30,30}
+
+% Listings style for shell / output blocks
+\lstdefinestyle{shell}{
+  basicstyle=\ttfamily\small,
+  backgroundcolor=\color{CodeBg},
+  frame=single,
+  rulecolor=\color{CodeFrame},
+  framesep=6pt,
+  breaklines=true,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  xleftmargin=2pt,
+  xrightmargin=2pt,
+}
+\lstset{style=shell}
+
+\sisetup{detect-weight=true,detect-family=true}
+
+% Header / footer
+\pagestyle{fancy}
+\fancyhf{}
+\lhead{\small LocateAnything-3B on local hardware}
+\rhead{\small\thepage}
+\renewcommand{\headrulewidth}{0.4pt}
+
+% Prefer slightly loose lines over running into the margin.
+\emergencystretch=3em
+
+\newcommand{\code}[1]{\texttt{#1}}
+\newcommand{\good}[1]{\textcolor{Good}{#1}}
+\newcommand{\bad}[1]{\textcolor{Bad}{#1}}
+
+% --------------------------------------------------------------------------- %
+% Title
+% --------------------------------------------------------------------------- %
+\title{\textbf{Running a Vision--Language Grounding Model on a Laptop iGPU}\\[4pt]
+\large LocateAnything-3B through \code{llama.cpp}: effectiveness and efficiency
+on commodity hardware}
+\author{Aman Pathak\\[2pt]
+\normalsize BITS Pilani, K.\,K.\,Birla Goa Campus\\
+\normalsize \href{mailto:aman@eninehq.com}{aman@eninehq.com}}
+\date{June 2026}
+
+\begin{document}
+\maketitle
+\thispagestyle{fancy}
+
+\begin{abstract}
+\noindent
+This report documents an end-to-end evaluation of NVIDIA's
+\textbf{LocateAnything-3B}, a 3-billion-parameter vision--language
+\emph{grounding} model, run entirely on a single commodity laptop (Intel
+i7-1165G7 CPU + integrated Iris Xe GPU, 16\,GB shared RAM, no discrete GPU). The
+goal is twofold: establish what the model can and cannot do
+(\emph{effectiveness}), and measure how fast it runs on this hardware across a
+CPU and a Vulkan/iGPU backend (\emph{efficiency}). We build a small Python
+pipeline over \code{llama.cpp}'s multimodal CLI, then run two
+difficulty-stratified 60-image studies drawn from COCO val2017: a
+\emph{single-target} task (``find the dog'') and an open-ended
+\emph{class-agnostic} task (``find every object''). The central effectiveness
+finding is that a small grounding model is a \emph{scalpel, not a dragnet}:
+pointed at a named target it grounds it in \textbf{58/60} hard scenes with zero
+hallucinations, but asked to detect everything with a generic prompt it
+collapses to roughly one box per image and recalls only
+\textbf{$\sim$11--12\,\%} of objects present. On efficiency, we give a roofline
+account of why offloading the vision tower and prefill to the Iris Xe yields a
+\textbf{4--5$\times$} speed-up on those compute-bound stages while the CPU
+\emph{wins} the bandwidth-bound decode, producing an end-to-end win that ranges
+from \textbf{1.7$\times$} to \textbf{3.0$\times$} depending purely on how many
+tokens the model generates.
+\end{abstract}
+
+\tableofcontents
+\vspace{1em}
+\hrule
+\vspace{1em}
+
+% =========================================================================== %
+\section{Introduction and objectives}
+% =========================================================================== %
+
+Object detectors traditionally name a closed set of classes. \emph{Grounding}
+models instead take an image \emph{and} a text phrase and return the location of
+the thing named, which makes them open-vocabulary by construction. NVIDIA's
+LocateAnything-3B is a recent, compact instance of this family. The question
+this report answers is practical: \textbf{is such a model usable, and useful, on
+a laptop with no discrete GPU?}
+
+We separate the question into two axes.
+
+\begin{description}[leftmargin=1.5em,style=nextline]
+  \item[Effectiveness] What classes of localisation problem does the model solve
+    well, and where does it fail? Does it hallucinate? Can a single generic
+    prompt replace per-target prompting? Can it name what it finds?
+  \item[Efficiency] What does inference cost on this hardware, and does
+    offloading work to the integrated GPU via a Vulkan build of
+    \code{llama.cpp} actually help? Where does the time go, and \emph{why}?
+\end{description}
+
+All measurements in this document come from one machine:
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Component & Specification \\
+\midrule
+CPU      & Intel Core i7-1165G7 (Tiger Lake, 4C/8T, AVX2) \\
+iGPU     & Intel Iris Xe Graphics (TGL GT2, 96 EUs), no dedicated VRAM \\
+Memory   & 16\,GB LPDDR4x, shared between CPU and iGPU on one bus \\
+OS       & Linux (Arch) \\
+Model    & \code{LocateAnything-3B-Q4\_K\_M} + BF16 vision projector \\
+Decoding & greedy (\code{-{}-temp 0}), context 8192, \code{n\_predict} 2048 \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The shared-memory detail in the third row is not incidental; it is the single
+fact that explains the efficiency results in Section~\ref{sec:roofline}.
+
+% =========================================================================== %
+\section{The model}
+% =========================================================================== %
+
+\subsection{Architecture}
+
+LocateAnything-3B is assembled from three parts that are individually
+conventional; the grounding ability comes from fine-tuning and a small
+vocabulary extension rather than from an exotic architecture.
+
+\begin{center}
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+Component & What it is & Notes \\
+\midrule
+Vision tower & MoonViT-SO-400M & shape-optimised 400M ViT; native-resolution patch packing, handles up to $\sim$2.5K-pixel images \\
+Projector    & Eagle-style MLP & maps vision-tower features into the LLM embedding space; shipped as the \code{mmproj} GGUF \\
+Language model & Qwen2.5-3B-Instruct & 36 transformer layers, hidden size 2048, grouped-query attention \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Two architectural facts have direct downstream consequences:
+
+\begin{itemize}[leftmargin=1.5em]
+  \item \textbf{Native-resolution vision.} MoonViT does not resize every image to
+        a fixed square; it packs patches at the image's own resolution
+        (NaViT-style sequence packing). The number of visual tokens therefore
+        scales with image \emph{area}, which is precisely why image encoding is
+        the dominant cost (Section~\ref{sec:efficiency}) and why larger images
+        cost proportionally more.
+  \item \textbf{The language model is a plain Qwen2.5-3B.} In the GGUF the
+        decoder reports \code{general.\allowbreak architecture = qwen2}. There is no custom
+        decoding head; ``locate'' lives in fine-tuned weights plus an extended
+        token vocabulary, described next. The 36 layers are exactly why the
+        Vulkan profile uses \code{-ngl 99} (``offload all of them'').
+\end{itemize}
+
+\subsection{The coordinate vocabulary}
+\label{sec:vocab}
+
+A detection is emitted as ordinary tokens drawn from a vocabulary extended with
+two groups of \textbf{added special tokens}:
+
+\begin{itemize}[leftmargin=1.5em]
+  \item structural tokens: \code{<ref>}, \code{</ref>}, \code{<box>};
+  \item coordinate tokens: \code{<0>}, \code{<1>}, \dots, \code{<999>}: 1000
+        quantised tokens spanning one normalised axis, \emph{shared} between the
+        $x$ and $y$ dimensions.
+\end{itemize}
+
+So a box is literally a five-token idiom (a label reference plus four
+coordinates), and a point is the same with two:
+
+\begin{lstlisting}
+<ref>cat</ref><box><134><88><421><377></box>      # box  = 4 coordinate tokens
+<ref>nose</ref><box><150><240></box>              # point = 2 coordinate tokens
+\end{lstlisting}
+
+The coordinates live in a normalised $[0,1000]$ space. Recovering pixels is a
+single rescale per axis,
+\[
+x_{\text{px}} = \frac{x}{1000}\cdot W,\qquad
+y_{\text{px}} = \frac{y}{1000}\cdot H,
+\]
+where $W,H$ are the image dimensions. Because the axis has exactly 1000 bins, the
+\textbf{effective spatial resolution is image-dependent}: one bin spans $W/1000$
+pixels horizontally and $H/1000$ vertically. For a typical $640\times480$ COCO
+image that is $0.64$ and $0.48$ pixels per bin, i.e.\ \emph{sub-pixel}, so
+quantisation is not the accuracy bottleneck on ordinary images; only near the
+$\sim$2.5K resolution ceiling does a bin exceed two pixels. This also bounds the
+cross-backend divergence reported in Section~\ref{sec:determinism}: a
+coordinate that differs by one or two bins between CPU and Vulkan is, on a
+$640$-wide image, a sub-pixel-to-$\sim$1.3-pixel wobble on a single box edge.
+
+\subsection{Quantisation and memory footprint}
+
+We run the \textbf{Q4\_K\_M} quant of the language model. In \code{llama.cpp}'s
+``k-quant'' scheme this is a 4-bit weight format with per-block scale/min
+metadata and a \emph{medium} mix that keeps a few sensitivity-critical tensors
+(e.g.\ attention output and some feed-forward projections) at higher precision.
+The trade is roughly a $4\times$ size reduction versus FP16 for a small,
+well-controlled quality loss, which is appropriate here because the output is a handful
+of discrete coordinate tokens, not free text, so minor logit perturbation rarely
+changes the argmax.
+
+Crucially, the \textbf{vision projector (\code{mmproj}) is kept at BF16}, not
+quantised. The vision features feed what is effectively a coordinate-regression
+task, which is precision-sensitive; quantising the tower would blur box edges for
+little memory gain. The resulting resident footprint fits comfortably in 16\,GB
+shared RAM:
+
+\begin{center}
+\begin{tabular}{@{}lrl@{}}
+\toprule
+Component & Size & Precision \\
+\midrule
+Language model (Q4\_K\_M) & $\sim$2.1\,GB & 4-bit k-quant \\
+Vision tower + projector (\code{mmproj}) & $\sim$0.9\,GB & BF16 \\
+KV cache @ ctx 8192 & a few hundred MB & FP16 \\
+Visual tokens (scales with image area) & transient & n/a \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The $\sim$2.1\,GB of weights that must be \emph{streamed once per generated
+token} is the quantity that sets the decode-speed ceiling in
+Section~\ref{sec:roofline}.
+
+\subsection{Parallel Box Decoding, and why autoregression is equivalent}
+
+The original model's headline trick is \textbf{Parallel Box Decoding (PBD)}:
+rather than emitting a box one coordinate token at a time, it predicts a
+fixed-length block of coordinates in a single parallel step, reported as roughly
+$2.5\times$ faster. The key point for this study is that \textbf{PBD is a
+throughput optimisation, not a correctness requirement.} The coordinate tokens
+are ordinary vocabulary entries; whether they are produced in one parallel block
+or four sequential argmax steps, the underlying distribution is the same and
+greedy decoding selects the same tokens. An autoregressive runtime therefore
+reproduces the \emph{identical} boxes, only more slowly. We run autoregressively
+throughout via \code{llama-mtmd-cli}, which is what makes the stock-fork analysis
+in Section~\ref{sec:runtime} the only compatibility concern, since there is no
+custom decode kernel to reimplement.
+
+\subsection{Licensing}
+
+The model ships under the \textbf{NVIDIA License (non-commercial / research use
+only)}, and bundles Qwen2.5-3B (Qwen Research License) and MoonViT-SO-400M
+(MIT). It must not be shipped commercially.
+
+% =========================================================================== %
+\section{Runtime: a compatibility wrinkle worth documenting}
+\label{sec:runtime}
+% =========================================================================== %
+
+The model card recommends the author's fork of \code{llama.cpp} and warns that
+``stock \code{llama.cpp} will not load these GGUFs.'' That warning is correct,
+and the precise reason matters because it dictates the build setup.
+
+\begin{itemize}[leftmargin=1.5em]
+  \item The \textbf{language model is plain \code{qwen2}}, which stock
+        \code{llama.cpp} loads without complaint.
+  \item The \textbf{vision projector reports
+        \code{clip.projector\_type = locateanything}}, a custom type that stock
+        \code{llama.cpp} does \textbf{not} implement. It aborts with
+        \code{unknown projector type: locateanything} and refuses to load the
+        vision model.
+\end{itemize}
+
+Throughout, \code{\$STOCK} denotes a stock \code{llama.cpp} checkout and
+\code{\$LLAMA\_CPP\_DIR} the fork (the pipeline reads the latter from the
+environment, falling back to a default in \code{locate/config.py} if it is
+unset). This was verified empirically. Stock \code{llama.cpp} fails at load:
+
+\begin{lstlisting}
+$ "$STOCK"/build/bin/llama-mtmd-cli -m LocateAnything-3B-Q4_K_M.gguf \
+      --mmproj mmproj-LocateAnything-3B-BF16.gguf --image cats.jpg -p "Locate the cats."
+clip_init: failed to load model: load_hparams: unknown projector type: locateanything
+mtmd_init_from_file: error: Failed to load CLIP model
+Failed to load vision model
+\end{lstlisting}
+
+A source grep confirms stock has no handler
+(\code{grep -rin "locateanything" "\$STOCK"/tools/mtmd/} returns nothing).
+Grounding therefore \textbf{requires the fork}
+(\code{yuuko-eth/\allowbreak llama.cpp @ mtmd-grounders}), which adds the
+\code{locateanything} projector. The fork is built into its own checkout,
+\code{\$LLAMA\_CPP\_DIR}, with two configurations, leaving any stock checkout
+untouched. The two builds differ only in where they place tensors; the model,
+prompt, and sampling are identical.
+
+\begin{center}
+\begin{tabular}{@{}llp{0.40\linewidth}@{}}
+\toprule
+Build & Binary & Key flags \\
+\midrule
+CPU    & \code{build/bin/llama-mtmd-cli}        & \code{-ngl 0 -{}-no-mmproj-offload} (everything on the cores) \\
+Vulkan & \code{build-vulkan/bin/llama-mtmd-cli} & \code{-ngl 99} (all 36 layers + the vision tower on the Iris Xe) \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The common invocation, parameterised by \code{ngl}, is:
+
+\begin{lstlisting}
+llama-mtmd-cli -m LocateAnything-3B-Q4_K_M.gguf --mmproj mmproj-...-BF16.gguf \
+   --image <img> -p "<prompt>" --temp 0 -n 2048 -c 8192 -ngl {0|99} -v
+\end{lstlisting}
+
+\code{llama-mtmd-cli} renders special tokens by default, so the \code{<ref>},
+\code{<box>}, and coordinate tokens appear in stdout and are parsed directly
+(\code{llama-server} would need \code{-{}-special} for the same). The load-time
+warning \code{control token '<ref>' is not marked as EOG} is harmless: the
+structural tokens simply are not end-of-generation markers.
+
+% =========================================================================== %
+\section{Pipeline and method}
+% =========================================================================== %
+
+\subsection{Software structure}
+
+The code is a thin, importable Python package over the CLI:
+
+\begin{center}
+\begin{tabular}{@{}ll@{}}
+\toprule
+Module & Responsibility \\
+\midrule
+\code{locate/config.py} & paths, build profiles, quant registry, task templates, COCO-80 \\
+\code{locate/core.py}   & run model $\to$ parse tokens $\to$ denormalise $\to$ draw $\to$ time \\
+\code{locate/\_\_main\_\_.py} & CLI entry (\code{python -m locate}) \\
+\code{experiments/batch.py}   & run an image set on both builds, keep every artifact \\
+\code{experiments/analyze.py} & aggregate a run into \code{stats.json} \\
+\code{experiments/probe\_naming.py} & the naming prompt experiment \\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Each image flows through five steps: (1) build a task prompt from a template
+(e.g.\ \code{Locate the \{phrase\}.}); (2) shell out to \code{llama-mtmd-cli} on
+the chosen build with \code{-v}; (3) parse the special-token output; (4)
+denormalise coordinates to pixels and draw; (5) return a structured record
+including timings scraped from the perf log on stderr.
+
+\subsection{Output parsing}
+
+Parsing is deliberately just two regexes plus a coordinate extractor, run as a
+single ordered scan that carries the most recent label across its sibling boxes:
+
+\begin{lstlisting}
+_TOKEN_RE = r"<ref>(.*?)</ref>|<box>((?:<\d+>){2,})</box>"   # label OR box, in order
+_COORD_RE = r"<(\d+)>"                                       # the integer coords
+\end{lstlisting}
+
+\begin{algorithm}[ht]
+\caption{\textbf{ParseDetections}$(text, W, H)$: one ordered pass}
+\begin{algorithmic}[1]
+\State $label \gets \varnothing$;\quad $D \gets [\,]$
+\For{each match $m$ of \code{\_TOKEN\_RE} in $text$, in order}
+  \If{$m$ is a \code{<ref>} group}
+     \State $label \gets$ trimmed contents of $m$ \Comment{carry forward}
+  \Else \Comment{$m$ is a \code{<box>} group}
+     \State $c \gets$ all integers from \code{\_COORD\_RE} in $m$
+     \If{$|c| = 4$} \State append box $(label,\ \text{rescale}(c,W,H))$ to $D$
+     \ElsIf{$|c| = 2$} \State append point $(label,\ \text{rescale}(c,W,H))$ to $D$
+     \EndIf
+  \EndIf
+\EndFor
+\State \Return $D$
+\end{algorithmic}
+\end{algorithm}
+
+Because the model emits no prose, this scan is exhaustive: every detection in the
+output is captured, and a malformed or \code{None} box simply yields zero
+coordinate matches and is skipped. Timings are recovered from the perf lines on
+stderr (\code{prompt eval time}, \code{eval time}, \code{image encoded in}),
+parsed with a separate regex into milliseconds and tokens-per-second.
+
+\subsection{Datasets}
+
+Both studies sample \textbf{COCO val2017} via the
+\code{detection-datasets/coco} Hugging Face mirror (the canonical
+\code{images.cocodataset.org} was unreachable from this host, returning HTTP
+000). Both are \emph{difficulty-stratified} to bias toward the cases that break
+detectors; tags overlap.
+
+\begin{center}
+\begin{minipage}{0.47\linewidth}
+\centering
+\textbf{Dog study (single-target)}\\[2pt]
+\begin{tabular}{@{}lrl@{}}
+\toprule
+tag & img & stresses \\
+\midrule
+easy      & 20 & clear single dog \\
+tiny      & 16 & $<$2\,\% of frame \\
+multi     & 17 & 2--4 dogs \\
+cluttered & 21 & $\geq$6 objects \\
+\bottomrule
+\end{tabular}
+\end{minipage}\hfill
+\begin{minipage}{0.47\linewidth}
+\centering
+\textbf{General study (class-agnostic)}\\[2pt]
+\begin{tabular}{@{}lrl@{}}
+\toprule
+tag & img & stresses \\
+\midrule
+easy      & 12 & $\leq$3 objects \\
+moderate  & 14 & 4--8 objects \\
+cluttered & 31 & $\geq$10 objects \\
+crowd     & 18 & $\geq$5 people \\
+tiny      & 48 & object $<$0.5\,\% \\
+diverse   & 16 & $\geq$6 categories \\
+\bottomrule
+\end{tabular}
+\end{minipage}
+\end{center}
+
+The dog set keeps only ground-truth \emph{dog} boxes; the general set keeps
+\textbf{every} annotated object of every category, totalling \textbf{675 GT objects
+across 69 of the 80 COCO categories}. Each of the 60 images in each study is run
+on \emph{both} builds, for 120 runs per study; all artifacts (annotated images,
+raw CLI logs, per-run JSON/CSV, aggregate \code{stats.json}) are retained.
+
+\subsection{Scoring}
+
+For the single-target study we report \textbf{coverage}: did the model return at
+least one dog box. For the general study, since every prediction carries the same
+generic label, we ignore labels and score geometry by \textbf{greedy one-to-one
+IoU matching} (Algorithm~\ref{alg:iou}). With intersection-over-union
+\[
+\text{IoU}(p,g) = \frac{\text{area}(p \cap g)}{\text{area}(p \cup g)},
+\]
+a prediction matches a ground-truth box when their IoU meets the threshold
+$\tau=0.5$, each box used at most once:
+
+\begin{algorithm}[ht]
+\caption{Greedy one-to-one IoU matching, per image}
+\label{alg:iou}
+\begin{algorithmic}[1]
+\Function{Match}{predictions $P$, ground-truth $G$, threshold $\tau=0.5$}
+  \State $used \gets \varnothing$;\quad $hits \gets 0$
+  \For{each $g \in G$}
+     \State $b \gets \arg\max_{p \in P \setminus used} \text{IoU}(p,g)$
+     \If{$b$ exists \textbf{and} $\text{IoU}(b,g) \ge \tau$}
+        \State $used \gets used \cup \{b\}$;\quad $hits \gets hits + 1$
+     \EndIf
+  \EndFor
+  \State \Return $\text{recall} = hits/|G|,\quad \text{precision} = hits/|P|$
+\EndFunction
+\end{algorithmic}
+\end{algorithm}
+
+Recall@0.5 thus measures \emph{how many real objects were localised}, and
+precision@0.5 \emph{how many predictions were real}. Together they
+distinguish the model's under-commit and over-segment failure modes
+(Section~\ref{sec:general}). Greedy matching is a slight under-estimate of the
+optimal (Hungarian) assignment but is monotone in the same direction and far
+cheaper; at these object counts the difference is negligible.
+
+% =========================================================================== %
+\section{Effectiveness}
+% =========================================================================== %
+
+\subsection{Single-target: ``find the dog''}
+
+The prompt \code{Locate the dog.} was run over all 60 dog images on both builds.
+
+\begin{table}[h]
+\centering
+\caption{Dog-grounding coverage (returned $\geq$1 box). Identical on both builds.}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+group & CPU & Vulkan \\
+\midrule
+easy      & 20/20 & 20/20 \\
+tiny      & 15/16 & 15/16 \\
+multi     & 16/17 & 16/17 \\
+cluttered & 19/21 & 19/21 \\
+\midrule
+\textbf{overall} & \textbf{58/60} & \textbf{58/60} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The two ``misses'' are the most informative results in the study:
+
+\begin{enumerate}[leftmargin=1.5em]
+  \item \code{dog\_000000057760}: three dogs at \textbf{0.01--0.05\,\% of frame}
+        on a distant beach (a handful of pixels each). The model returned
+        \code{<box>None</box>}, an honest abstention rather than a wrong box.
+  \item \code{dog\_000000179392}: COCO labels a central object ``dog'', but it is
+        \textbf{actually a cat} (a tortoiseshell on a desk). The model again
+        returned \code{None}. This is a \textbf{ground-truth annotation error},
+        and the model's refusal to invent a dog is the \emph{correct} behaviour.
+\end{enumerate}
+
+So of 59 images that genuinely contain a dog, the model grounded \textbf{58},
+the single true miss being sub-0.05\,\%-area dogs. Across all 60 hard images it
+drew \textbf{zero} false dog boxes: both abstentions produced \code{None}. The
+singular prompt under-counts on multi-dog images by design (76 boxes against 85
+GT dogs); full enumeration is a prompt choice, not a capability limit.
+
+\subsection{Class-agnostic: ``find every object''}
+\label{sec:general}
+
+The same kind of hard scenes were run with a single generic prompt,
+\code{Locate all the instances that matches the following description: object.}
+
+\begin{table}[h]
+\centering
+\caption{Class-agnostic detection over 675 GT objects. Near build-independent.}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+metric & CPU & Vulkan \\
+\midrule
+coverage (returned $\geq$1 box) & 60/60 & 60/60 \\
+\textbf{recall@0.5} & \textbf{0.111} & \textbf{0.121} \\
+precision@0.5 & 0.065 & 0.071 \\
+median boxes / image & 1.0 & 1.0 \\
+median (pred $-$ GT) count error & $-7$ & $-7$ \\
+total predictions / total GT & 1148 / 675 & n/a \\
+distinct labels emitted & 1 (\code{object}) & 1 (\code{object}) \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Recall is strongly conditioned on scene complexity. The gradient \emph{is} the
+result:
+
+\begin{table}[h]
+\centering
+\caption{recall@0.5 by difficulty tag (Vulkan).}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+easy & moderate & cluttered & crowd & tiny & diverse \\
+\midrule
+0.346 & 0.215 & 0.099 & 0.096 & 0.116 & 0.095 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+On a clean single-subject image the model is excellent: the lone bear scene
+yields one box at \textbf{IoU 0.98}. On dense scenes it does not enumerate: a
+30-object street collapses to one \code{object} box. The behaviour is in fact
+\textbf{bimodal}, which the precision/recall split makes precise. The
+\emph{median} output is one box (under-commit), yet the \emph{total} predictions
+($1148$) exceed total GT ($675$): a minority of busy images make the model
+\emph{spray} many loose boxes (over-segment). Both failure modes share the same
+signature, precision pinned near $7\,\%$, because the sprayed boxes are
+small and misaligned and the single coarse box covers at most one object. The
+model rarely produces the \emph{correct} set; it either commits to too little or
+scatters.
+
+The contrast with the dog study is the headline of the whole report: the same
+model, on the same kind of hard scenes, finds a \textbf{named} target 58/60 but
+recalls only $\sim$11\,\% of objects under a generic prompt. \textbf{The
+capability is there; a generic prompt cannot unlock it.}
+
+\subsection{The naming question}
+
+The motivating observation was that four people in one frame were all boxed but
+all labelled \code{person}. The reason is structural: LocateAnything is
+\textbf{phrase-conditioned}: the text you pass \emph{becomes} the \code{<ref>}
+label for every box. It grounds what you name; it does not name what it grounds.
+We probed two prompt families:
+
+\begin{table}[h]
+\centering
+\caption{Can a prompt make the model name each object? Probe over representative scenes.}
+\begin{tabular}{@{}p{0.46\linewidth}p{0.36\linewidth}c@{}}
+\toprule
+prompt strategy & behaviour & names? \\
+\midrule
+\code{\dots description: object.} & every box labelled \code{object} & \bad{no} \\
+\code{\dots every distinct object.} & whole phrase is the label & \bad{no} \\
+\code{Detect all the objects in box format.} & degenerates: \code{1,2,\dots,196} runaway & \bad{no} \\
+\code{\dots name each one.} & degenerates: \code{None}-loops, hallucinations & \bad{no} \\
+\textbf{\code{Detect the following objects: <80-cat list>.}} & one \code{<ref>} per present category; \code{None} for absent & \good{\textbf{yes}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The answer is therefore: \textbf{yes, but only by handing the model the
+vocabulary.} Feeding the COCO-80 category list turns it into an open-vocabulary
+detector that labels each box with its true class and abstains (\code{None}) on
+absent classes, with no hallucination (e.g.\ a kitchen scene yields
+\code{person, bottle$\times$11, wine glass$\times$2, bowl$\times$3, chair,
+potted plant, microwave, oven}). The cost is real: the 80-category prompt runs
+\textbf{$\sim$80--100\,s/image} versus 11--35\,s for the generic prompt, because
+the model must emit a \code{<ref>\dots</ref><box>None</box>} for every absent
+category, paying full decode latency to \emph{abstain} 70-plus times. This is
+the decode-bound regime of Section~\ref{sec:roofline} taken to its extreme.
+\textbf{Naming is a supervised, vocabulary-driven act for this model, not an
+emergent one.}
+
+\subsection{Prompt sensitivity and hallucination}
+
+A focused sweep on a two-cats-plus-two-remotes image isolates how much the prompt
+text matters:
+
+\begin{table}[h]
+\centering
+\caption{Prompt sweep on a single image (cats + remotes).}
+\begin{tabular}{@{}llp{0.42\linewidth}@{}}
+\toprule
+\# & prompt & result \\
+\midrule
+H1 & \code{""} (empty) & \bad{0 boxes} (CLI drops into chat mode) \\
+H2 & \code{\dots: object.} & 2 boxes labelled \code{object}, landed on the \emph{remotes} \\
+H3 & \code{cat} (bare word) & \good{2 correct cat boxes} \\
+H4 & \code{Locate the cat.} & \good{2 correct cat boxes} \\
+H4m & \code{Locate all \dots: cat.} & \bad{1 degenerate full-image box} \\
+H5 & \code{Locate the elephant.} (absent) & \code{<box>None</box>}, \good{no hallucination} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+Four conclusions follow: (1) the model is \textbf{instruction-driven}, since an
+empty prompt grounds nothing; (2) a generic prompt works but is
+\textbf{less controllable} (it picked the remotes, not the cats); (3) a bare
+noun works as well as the full template, and the verbose multi-instance template
+can misfire into a full-image box, so \textbf{prefer the short forms}; (4) it
+\textbf{does not hallucinate}, since an absent object returns \code{None}. The
+abstention behaviour is consistent across all three experiments (dog misses,
+absent-category naming, this sweep), which is strong evidence it is a learned
+property rather than an artefact of any one prompt.
+
+% =========================================================================== %
+\section{Efficiency}
+\label{sec:efficiency}
+% =========================================================================== %
+
+The Iris Xe has no dedicated VRAM; ``offload'' means running matmuls on the GPU
+execution units against the \emph{same} shared system memory the CPU uses. The
+question is whether that helps for a grounding workload, which is
+\textbf{prefill- and vision-heavy} (a large image to encode, relatively few
+output tokens).
+
+\subsection{Single-image benchmark}
+
+\begin{table}[h]
+\centering
+\caption{Single image (\code{Locate the cats.}), per-stage timing.}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+stage & CPU & Vulkan (Iris Xe) & speed-up \\
+\midrule
+image encode (vision tower) & 21\,421\,ms & 4\,469\,ms & \good{$\sim$4.8$\times$} \\
+prompt eval (prefill, 406 tok) & 14.1 tok/s & 56.4 tok/s & \good{$\sim$4.0$\times$} \\
+token generation (18 tok) & \good{12.3 tok/s} & 7.9 tok/s & 0.64$\times$ (CPU wins) \\
+\midrule
+\textbf{total wall} & \textbf{30.7\,s} & \textbf{10.0\,s} & \good{\textbf{$\sim$3.1$\times$}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\subsection{At scale: 60 images per study}
+
+The single-image picture holds across 120 runs per study. Medians shown.
+
+\begin{table}[h]
+\centering
+\caption{Dog study (60 images, short outputs).}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+stage & CPU & Vulkan & speed-up \\
+\midrule
+image encode & 21\,750\,ms & 4\,395\,ms & \good{$\sim$4.95$\times$} \\
+prompt eval (prefill) & 12.7 tok/s & 53.4 tok/s & \good{$\sim$4.2$\times$} \\
+wall per image (median) & 31.3\,s & 10.9\,s & \good{$\sim$2.9$\times$} \\
+\textbf{total, 60 images} & \textbf{1893\,s (31.5\,min)} & \textbf{638\,s (10.6\,min)} & \good{\textbf{2.97$\times$}} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{table}[h]
+\centering
+\caption{General study (60 images, longer/box-spray outputs).}
+\begin{tabular}{@{}lrrr@{}}
+\toprule
+stage & CPU & Vulkan & speed-up \\
+\midrule
+image encode & 23\,168\,ms & 4\,472\,ms & \good{$\sim$5.18$\times$} \\
+prompt eval (prefill) & 12.3 tok/s & 51.8 tok/s & \good{$\sim$4.2$\times$} \\
+wall per image (median) & 35.9\,s & 11.4\,s & \good{$\sim$3.1$\times$} \\
+\textbf{total, 60 images} & \textbf{2624\,s (43.7\,min)} & \textbf{1535\,s (25.6\,min)} & \textbf{1.71$\times$} \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+The matmul-bound stages run \textbf{4--5$\times$} faster on the iGPU in both
+studies, yet the \emph{end-to-end} win differs sharply: \textbf{2.97$\times$} on
+the dog study versus \textbf{1.71$\times$} on the general study. The next section
+explains why with a single model.
+
+\subsection{A roofline account of the CPU/iGPU split}
+\label{sec:roofline}
+
+Decompose the wall time per image into three terms:
+\[
+T_{\text{wall}} \;\approx\; T_{\text{encode}}
+\;+\; \frac{N_{\text{prefill}}}{r_{\text{prefill}}}
+\;+\; N_{\text{gen}}\cdot t_{\text{decode}},
+\]
+where $N_{\text{prefill}}$ is the prompt+image token count, $r_{\text{prefill}}$
+the prefill throughput, $N_{\text{gen}}$ the number of generated tokens, and
+$t_{\text{decode}}$ the per-token decode latency. The two backends move these
+terms in \emph{opposite} directions, and which one dominates depends on
+$N_{\text{gen}}$.
+
+\paragraph{Prefill and encode are compute-bound (iGPU wins).} Encoding the image
+and processing the prompt are large batched matrix multiplications: many tokens
+pass through each weight matrix in one GEMM, so each weight byte loaded is reused
+across all tokens in the batch. The \emph{arithmetic intensity} (FLOPs per byte
+of weights read) is high, so the stage is limited by compute throughput, not
+memory bandwidth. The Iris Xe's 96 execution units supply more FP throughput than
+the 8 CPU threads, hence the consistent $4$--$5\times$ on \code{encode} and
+$\sim$4$\times$ on \code{prefill}.
+
+\paragraph{Decode is bandwidth-bound (CPU wins).} Autoregressive generation
+produces one token per step. Each step must stream essentially the \emph{entire}
+$\sim$2.1\,GB of model weights through the arithmetic units to compute a single
+token's logits, so the arithmetic intensity collapses to $\approx 1$ FLOP/byte
+and the stage is purely memory-bandwidth-bound. Here the iGPU has \textbf{no
+advantage}: it shares the same LPDDR4x bus as the CPU, so the streaming ceiling
+is identical, and on top of that it pays per-dispatch overhead for each
+one-token step on shared memory. The CPU's lower-latency single-thread path
+therefore \emph{wins} decode, at $\sim$12--14 tok/s versus $\sim$8 tok/s
+($0.58$--$0.64\times$). As a sanity check, $2.1\,\text{GB}$ streamed per token
+against an effective shared-memory bandwidth in the low tens of GB/s implies a
+ceiling of roughly $10$--$20$ tok/s, which brackets the observed CPU decode rate
+and confirms the stage is bandwidth-limited rather than compute-limited.
+
+\paragraph{The blend explains both numbers.} Vulkan shrinks
+$T_{\text{encode}}$ by $\sim$5$\times$ and grows $r_{\text{prefill}}$ by
+$\sim$4$\times$, but \emph{inflates} $t_{\text{decode}}$ by $\sim$1.6$\times$. When
+$N_{\text{gen}}$ is small (the dog prompt emits $\sim$9--18 tokens), the decode
+term is negligible and the encode win dominates: \textbf{2.97$\times$}. When the
+generic \code{object} prompt makes the model spray boxes on busy images,
+$N_{\text{gen}}$ grows, the decode term swells, and Vulkan's slower decode eats
+back part of its encode advantage: \textbf{1.71$\times$}. The 80-category naming
+prompt is the limit of this trend (almost all decode), which is why it is the
+slowest configuration measured. \textbf{Output length, not image size, is the
+lever on the end-to-end speed-up.}
+
+The practical recommendation is nonetheless unambiguous: for any prompt whose
+output is short to moderate (the intended single-target use),
+\textbf{use the Vulkan build}, since the prefill/encode win swamps the decode
+loss. Reach for the CPU only if a workload is dominated by very long generations.
+
+\subsection{Determinism across backends}
+\label{sec:determinism}
+
+Greedy decoding is reproducible \emph{within} a backend, but the CPU and Vulkan
+backends are \textbf{not} bit-identical at scale. On the dog study \textbf{46/60}
+images agreed exactly and \textbf{14} differed; on the general study
+\textbf{32/60} agreed and \textbf{28} differed. The mechanism is a direct
+consequence of the coordinate vocabulary (Section~\ref{sec:vocab}): the model
+selects each coordinate by an $\arg\max$ over the 1000 coordinate-token logits,
+and on hard images (tiny, low-contrast objects) the logits for adjacent
+coordinate bins are nearly tied. Backend floating-point differences (different
+GEMM kernels, accumulation orders, and fused-multiply-add behaviour on CPU versus
+Vulkan) then tip the argmax to a neighbouring bin. The effect scales with the
+number of coordinate tokens emitted, which is exactly why the general study
+(longer multi-box outputs) diverges almost twice as often as the dog study. The
+divergences are small (one or two bins, sub-pixel-to-few-pixel on a box edge) and
+\emph{in every case both backends still found the object}; only the exact edge
+shifts. \textbf{Do not treat the two backends as a checksum of each other.}
+
+% =========================================================================== %
+\section{Qualitative results}
+% =========================================================================== %
+
+\begin{figure}[h]
+\centering
+\begin{subfigure}{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{../outputs/demos/cats_remote__box_vulkan_Q4_K_M.jpg}
+\caption{\code{Locate the cats.}: one tight box per cat.}
+\end{subfigure}\hfill
+\begin{subfigure}{0.48\linewidth}
+\centering
+\includegraphics[width=\linewidth]{../outputs/demos/street__box_vulkan_Q4_K_M.jpg}
+\caption{multi-instance \code{person}: four people boxed.}
+\end{subfigure}
+\caption{Single-image demos (Vulkan build, Q4\_K\_M).}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{../outputs/dogs/gallery_contact_sheet.jpg}
+\caption{Dog study contact sheet (representative cases; green = a dog was
+grounded). Standouts include a dog half-hidden behind a motorcycle frame, dogs
+herding sheep, and dense market/street scenes.}
+\end{figure}
+
+\begin{figure}[h]
+\centering
+\includegraphics[width=0.92\linewidth]{../outputs/general/gallery_contact_sheet.jpg}
+\caption{General study contact sheet (captions show tag, GT count, predicted
+count). The under-commit (one coarse box) and over-segment (box-spray) failure
+modes are both visible.}
+\end{figure}
+
+\clearpage
+
+% =========================================================================== %
+\section{Limitations and threats to validity}
+% =========================================================================== %
+
+\begin{description}[leftmargin=1.5em,style=nextline]
+  \item[Single machine, single quant.] All numbers are for one i7-1165G7 + Iris
+    Xe at Q4\_K\_M. The \emph{accuracy} results should be quant-robust (the
+    output is a few discrete tokens), but the \emph{efficiency} ratios are
+    specific to this shared-memory iGPU; a discrete GPU with private high-
+    bandwidth VRAM would change the decode roofline entirely and likely win
+    decode as well as prefill.
+  \item[Greedy single-box prompt under-counts.] The dog study deliberately uses a
+    singular prompt, so multi-dog recall is a prompt floor, not a model ceiling;
+    full enumeration needs the plural template at the cost of the occasional
+    full-image-box failure (sweep row H4m).
+  \item[Greedy IoU matching.] Algorithm~\ref{alg:iou} is a lower bound on the
+    optimal assignment. At these object densities the gap is negligible, but
+    recall@0.5 should be read as a mild under-estimate, not an upper bound.
+  \item[Label-agnostic general scoring.] Because every generic-prompt prediction
+    is \code{object}, the general study scores \emph{geometry only}; it cannot
+    distinguish a correctly-placed box with the wrong implied class. This is the
+    right choice given phrase-conditioning, but it means recall@0.5 there
+    measures localisation, not classification.
+  \item[Dataset provenance.] COCO val2017 was pulled from a Hugging Face mirror
+    because the canonical host was unreachable; image content is identical, but
+    we did not re-verify every annotation (and indeed found one mislabelled
+    dog/cat, which the model usefully exposed).
+\end{description}
+
+% =========================================================================== %
+\section{Conclusions}
+% =========================================================================== %
+
+\paragraph{Effectiveness.}
+A 3-billion-parameter grounding model is a \textbf{scalpel, not a dragnet}.
+Pointed at a named target it is strong: a dog is grounded in \textbf{58/60} hard
+in-the-wild COCO scenes (tiny, occluded, multiple, cluttered), the only genuine
+miss being near-invisible ($<$0.05\,\% area) dogs, with \textbf{zero
+hallucinations} and honest \code{None} abstention, and it even refuses to invent
+a dog where COCO mislabels a cat. Asked the open-ended question with a generic
+prompt, the same model recalls only $\sim$11--12\,\% of objects and degenerates
+to one box per image. Naming is vocabulary-driven, not emergent: the query
+phrase becomes the label, and per-object names require feeding a category list at
+4--8$\times$ the latency. \textbf{Deploy it on a specific, named task.}
+
+\paragraph{Efficiency.}
+The model runs comfortably on a laptop with no discrete GPU. The CPU/iGPU split
+is fully explained by a roofline argument: the compute-bound vision-encode and
+prefill stages run \textbf{4--5$\times$} faster on the Iris Xe, while the
+bandwidth-bound decode is \emph{slower} there because the iGPU shares the CPU's
+memory bus and adds dispatch overhead. The end-to-end win is therefore a blend
+weighted by generation length, ranging from \textbf{2.97$\times$} on short-output
+single-target prompts to \textbf{1.71$\times$} on box-spraying generic prompts.
+Grounding is prefill-heavy, so for the intended use \textbf{the Vulkan build is
+the right default}.
+
+\paragraph{Operational notes.}
+The model requires the \code{yuuko-eth} fork of \code{llama.cpp} because of its
+custom \code{locateanything} projector; stock loads the language model but not
+the vision tower. Greedy decoding is reproducible within a backend but not across
+CPU and Vulkan (a direct consequence of near-tied coordinate-token argmaxes
+under differing backend floating-point), so the two cannot be used as a mutual
+checksum.
+
+% =========================================================================== %
+\section*{Reproducing this report}
+\addcontentsline{toc}{section}{Reproducing this report}
+% =========================================================================== %
+
+\paragraph{Prerequisite: the fork must be built first.}
+None of the steps below will run on a stock \code{llama.cpp}; every experiment
+shells out to \code{llama-mtmd-cli}, which aborts at load with
+\code{unknown projector type: locateanything} unless the binary comes from the
+\code{yuuko-eth} fork (Section~\ref{sec:runtime}). Choose any directory for the
+fork, export it as \code{LLAMA\_CPP\_DIR} (the pipeline reads this variable), and
+build its two configurations \emph{before} anything else:
+
+\begin{lstlisting}
+# 0. Build the fork (required). Leaves any stock llama.cpp untouched.
+export LLAMA_CPP_DIR="$HOME/llama.cpp-grounders"   # any path you like
+git clone -b mtmd-grounders \
+    https://github.com/yuuko-eth/llama.cpp "$LLAMA_CPP_DIR"
+cd "$LLAMA_CPP_DIR"
+
+# CPU build -> build/bin/llama-mtmd-cli
+cmake -B build -DCMAKE_BUILD_TYPE=Release
+cmake --build build -j
+
+# Vulkan build -> build-vulkan/bin/llama-mtmd-cli
+cmake -B build-vulkan -DCMAKE_BUILD_TYPE=Release -DGGML_VULKAN=ON
+cmake --build build-vulkan -j
+\end{lstlisting}
+
+Once both binaries exist under \code{"\$LLAMA\_CPP\_DIR"} (the CPU one at
+\code{build/\allowbreak bin/\allowbreak llama-mtmd-cli} and the Vulkan one at
+\code{build-vulkan/\allowbreak bin/\allowbreak llama-mtmd-cli}), run the studies:
+
+\begin{lstlisting}
+source .venv/bin/activate
+./scripts/download_model.sh            # Q4_K_M language model + BF16 mmproj
+
+# single-target study
+python experiments/batch.py   --data data/dogs --task box --phrase dog --resume
+python experiments/analyze.py --mode dogs
+python experiments/gallery.py --mode dogs
+
+# class-agnostic study
+python experiments/extract_general.py
+python experiments/batch.py   --data data/general --task detect --phrase object --resume
+python experiments/analyze.py --mode general
+python experiments/gallery.py --mode general
+python experiments/probe_naming.py     # the naming prompt experiment
+\end{lstlisting}
+
+\noindent
+All artifacts behind the numbers above (120 annotated images + 120 raw CLI logs
+per study, per-run \code{results.json}/\code{results.csv}, and aggregate
+\code{stats.json}) are kept on disk under \code{outputs/}.
+
+\end{document}

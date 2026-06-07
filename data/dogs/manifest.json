@@ -1,0 +1,1426 @@
+[
+ {
+  "file": "dog_000000007386.jpg",
+  "image_id": 7386,
+  "width": 600,
+  "height": 400,
+  "n_obj": 5,
+  "n_dog": 1,
+  "min_dog_frac": 0.0073,
+  "max_dog_frac": 0.0073,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    180.9,
+    281.1,
+    219.3,
+    326.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000017029.jpg",
+  "image_id": 17029,
+  "width": 640,
+  "height": 640,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.2665,
+  "max_dog_frac": 0.2665,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    154.8,
+    105.8,
+    405.2,
+    541.9
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000022892.jpg",
+  "image_id": 22892,
+  "width": 500,
+  "height": 334,
+  "n_obj": 5,
+  "n_dog": 1,
+  "min_dog_frac": 0.3334,
+  "max_dog_frac": 0.3334,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    35.6,
+    76.0,
+    289.0,
+    295.8
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000029393.jpg",
+  "image_id": 29393,
+  "width": 500,
+  "height": 375,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.1911,
+  "max_dog_frac": 0.1911,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    170.0,
+    157.5,
+    365.1,
+    341.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000030494.jpg",
+  "image_id": 30494,
+  "width": 640,
+  "height": 480,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.1127,
+  "max_dog_frac": 0.1127,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    106.7,
+    29.1,
+    286.1,
+    222.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000052891.jpg",
+  "image_id": 52891,
+  "width": 640,
+  "height": 427,
+  "n_obj": 8,
+  "n_dog": 1,
+  "min_dog_frac": 0.4112,
+  "max_dog_frac": 0.4112,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    146.1,
+    125.3,
+    518.6,
+    427.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000057760.jpg",
+  "image_id": 57760,
+  "width": 500,
+  "height": 313,
+  "n_obj": 19,
+  "n_dog": 3,
+  "min_dog_frac": 0.0001,
+  "max_dog_frac": 0.0007,
+  "tags": [
+   "tiny",
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    115.9,
+    233.2,
+    129.1,
+    241.4
+   ],
+   [
+    452.8,
+    215.5,
+    458.4,
+    218.6
+   ],
+   [
+    291.2,
+    211.0,
+    300.4,
+    216.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000060835.jpg",
+  "image_id": 60835,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.3783,
+  "max_dog_frac": 0.3783,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    203.1,
+    44.2,
+    508.2,
+    425.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000061108.jpg",
+  "image_id": 61108,
+  "width": 640,
+  "height": 480,
+  "n_obj": 9,
+  "n_dog": 1,
+  "min_dog_frac": 0.0511,
+  "max_dog_frac": 0.0511,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    136.7,
+    179.5,
+    251.1,
+    316.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000061471.jpg",
+  "image_id": 61471,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.1384,
+  "max_dog_frac": 0.1384,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    272.1,
+    200.2,
+    424.1,
+    480.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000064868.jpg",
+  "image_id": 64868,
+  "width": 500,
+  "height": 375,
+  "n_obj": 6,
+  "n_dog": 1,
+  "min_dog_frac": 0.0766,
+  "max_dog_frac": 0.0766,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    179.2,
+    170.5,
+    343.2,
+    258.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000065485.jpg",
+  "image_id": 65485,
+  "width": 640,
+  "height": 364,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.0297,
+  "max_dog_frac": 0.0297,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    388.0,
+    97.4,
+    473.0,
+    178.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000067213.jpg",
+  "image_id": 67213,
+  "width": 640,
+  "height": 485,
+  "n_obj": 14,
+  "n_dog": 1,
+  "min_dog_frac": 0.1287,
+  "max_dog_frac": 0.1287,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    402.7,
+    58.8,
+    600.6,
+    260.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000068078.jpg",
+  "image_id": 68078,
+  "width": 360,
+  "height": 640,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.0424,
+  "max_dog_frac": 0.0424,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    29.0,
+    492.0,
+    101.5,
+    626.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000071226.jpg",
+  "image_id": 71226,
+  "width": 640,
+  "height": 426,
+  "n_obj": 6,
+  "n_dog": 2,
+  "min_dog_frac": 0.096,
+  "max_dog_frac": 0.337,
+  "tags": [
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    187.1,
+    147.4,
+    528.6,
+    416.5
+   ],
+   [
+    67.1,
+    53.6,
+    227.2,
+    217.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000072813.jpg",
+  "image_id": 72813,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.163,
+  "max_dog_frac": 0.163,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    228.8,
+    133.7,
+    496.6,
+    320.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000078565.jpg",
+  "image_id": 78565,
+  "width": 640,
+  "height": 499,
+  "n_obj": 25,
+  "n_dog": 1,
+  "min_dog_frac": 0.0016,
+  "max_dog_frac": 0.0016,
+  "tags": [
+   "tiny",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    201.8,
+    306.5,
+    233.0,
+    323.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000078823.jpg",
+  "image_id": 78823,
+  "width": 640,
+  "height": 480,
+  "n_obj": 5,
+  "n_dog": 1,
+  "min_dog_frac": 0.1232,
+  "max_dog_frac": 0.1232,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    198.0,
+    117.2,
+    368.4,
+    339.3
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000079229.jpg",
+  "image_id": 79229,
+  "width": 640,
+  "height": 426,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.0173,
+  "max_dog_frac": 0.0173,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    108.4,
+    291.8,
+    201.4,
+    342.5
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000080153.jpg",
+  "image_id": 80153,
+  "width": 428,
+  "height": 640,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.0571,
+  "max_dog_frac": 0.0571,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    204.2,
+    358.8,
+    291.0,
+    538.9
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000081766.jpg",
+  "image_id": 81766,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 3,
+  "min_dog_frac": 0.0295,
+  "max_dog_frac": 0.2607,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    472.4,
+    76.0,
+    601.6,
+    146.3
+   ],
+   [
+    31.0,
+    126.4,
+    199.3,
+    249.3
+   ],
+   [
+    231.0,
+    153.9,
+    495.4,
+    456.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000088951.jpg",
+  "image_id": 88951,
+  "width": 500,
+  "height": 374,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.0112,
+  "max_dog_frac": 0.0112,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    243.4,
+    295.9,
+    292.5,
+    338.5
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000089880.jpg",
+  "image_id": 89880,
+  "width": 500,
+  "height": 281,
+  "n_obj": 2,
+  "n_dog": 2,
+  "min_dog_frac": 0.1747,
+  "max_dog_frac": 0.1838,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    145.5,
+    13.2,
+    295.6,
+    185.2
+   ],
+   [
+    256.5,
+    43.0,
+    419.5,
+    193.5
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000090003.jpg",
+  "image_id": 90003,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 2,
+  "min_dog_frac": 0.0725,
+  "max_dog_frac": 0.1354,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    219.4,
+    213.8,
+    493.2,
+    365.8
+   ],
+   [
+    144.5,
+    205.6,
+    329.7,
+    325.8
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000107226.jpg",
+  "image_id": 107226,
+  "width": 480,
+  "height": 640,
+  "n_obj": 18,
+  "n_dog": 3,
+  "min_dog_frac": 0.0563,
+  "max_dog_frac": 0.0737,
+  "tags": [
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    146.6,
+    290.1,
+    253.6,
+    496.5
+   ],
+   [
+    57.8,
+    283.5,
+    156.9,
+    512.0
+   ],
+   [
+    1.4,
+    360.6,
+    77.1,
+    589.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000125405.jpg",
+  "image_id": 125405,
+  "width": 640,
+  "height": 428,
+  "n_obj": 3,
+  "n_dog": 2,
+  "min_dog_frac": 0.0795,
+  "max_dog_frac": 0.1758,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    220.9,
+    109.2,
+    383.1,
+    406.1
+   ],
+   [
+    450.1,
+    4.6,
+    580.8,
+    171.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000129756.jpg",
+  "image_id": 129756,
+  "width": 640,
+  "height": 480,
+  "n_obj": 9,
+  "n_dog": 2,
+  "min_dog_frac": 0.0029,
+  "max_dog_frac": 0.0066,
+  "tags": [
+   "tiny",
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    61.8,
+    324.8,
+    123.1,
+    357.9
+   ],
+   [
+    399.7,
+    339.4,
+    434.8,
+    364.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000139099.jpg",
+  "image_id": 139099,
+  "width": 640,
+  "height": 453,
+  "n_obj": 30,
+  "n_dog": 1,
+  "min_dog_frac": 0.0532,
+  "max_dog_frac": 0.0532,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    303.0,
+    164.9,
+    429.2,
+    287.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000140203.jpg",
+  "image_id": 140203,
+  "width": 640,
+  "height": 480,
+  "n_obj": 8,
+  "n_dog": 1,
+  "min_dog_frac": 0.0217,
+  "max_dog_frac": 0.0217,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    485.5,
+    42.9,
+    578.3,
+    114.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000143961.jpg",
+  "image_id": 143961,
+  "width": 640,
+  "height": 356,
+  "n_obj": 21,
+  "n_dog": 2,
+  "min_dog_frac": 0.0095,
+  "max_dog_frac": 0.0224,
+  "tags": [
+   "tiny",
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    150.1,
+    87.3,
+    233.0,
+    148.9
+   ],
+   [
+    232.8,
+    3.0,
+    288.5,
+    42.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000149568.jpg",
+  "image_id": 149568,
+  "width": 640,
+  "height": 549,
+  "n_obj": 4,
+  "n_dog": 2,
+  "min_dog_frac": 0.1294,
+  "max_dog_frac": 0.3459,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    125.1,
+    114.7,
+    453.8,
+    484.4
+   ],
+   [
+    102.7,
+    115.1,
+    355.6,
+    294.9
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000159458.jpg",
+  "image_id": 159458,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.0104,
+  "max_dog_frac": 0.0104,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    220.0,
+    217.2,
+    311.1,
+    252.4
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000161609.jpg",
+  "image_id": 161609,
+  "width": 640,
+  "height": 480,
+  "n_obj": 7,
+  "n_dog": 1,
+  "min_dog_frac": 0.0332,
+  "max_dog_frac": 0.0332,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    245.3,
+    270.1,
+    375.7,
+    348.4
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000169076.jpg",
+  "image_id": 169076,
+  "width": 612,
+  "height": 612,
+  "n_obj": 6,
+  "n_dog": 1,
+  "min_dog_frac": 0.2976,
+  "max_dog_frac": 0.2976,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    222.9,
+    293.2,
+    592.3,
+    594.9
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000170278.jpg",
+  "image_id": 170278,
+  "width": 640,
+  "height": 504,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.4964,
+  "max_dog_frac": 0.4964,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    122.2,
+    143.6,
+    598.7,
+    479.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000170893.jpg",
+  "image_id": 170893,
+  "width": 640,
+  "height": 480,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.471,
+  "max_dog_frac": 0.471,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    270.6,
+    80.5,
+    638.1,
+    474.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000171611.jpg",
+  "image_id": 171611,
+  "width": 640,
+  "height": 443,
+  "n_obj": 5,
+  "n_dog": 1,
+  "min_dog_frac": 0.0023,
+  "max_dog_frac": 0.0023,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    327.1,
+    263.4,
+    357.9,
+    284.3
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000179392.jpg",
+  "image_id": 179392,
+  "width": 480,
+  "height": 640,
+  "n_obj": 6,
+  "n_dog": 1,
+  "min_dog_frac": 0.5929,
+  "max_dog_frac": 0.5929,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    112.5,
+    49.1,
+    478.4,
+    546.9
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000182805.jpg",
+  "image_id": 182805,
+  "width": 640,
+  "height": 360,
+  "n_obj": 5,
+  "n_dog": 2,
+  "min_dog_frac": 0.0866,
+  "max_dog_frac": 0.1754,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    279.3,
+    132.4,
+    373.1,
+    345.1
+   ],
+   [
+    325.3,
+    185.3,
+    562.6,
+    355.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000185250.jpg",
+  "image_id": 185250,
+  "width": 399,
+  "height": 640,
+  "n_obj": 5,
+  "n_dog": 1,
+  "min_dog_frac": 0.0772,
+  "max_dog_frac": 0.0772,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    167.3,
+    387.0,
+    276.3,
+    568.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000189806.jpg",
+  "image_id": 189806,
+  "width": 500,
+  "height": 400,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.0933,
+  "max_dog_frac": 0.0933,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    263.6,
+    193.1,
+    443.7,
+    296.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000193162.jpg",
+  "image_id": 193162,
+  "width": 640,
+  "height": 428,
+  "n_obj": 5,
+  "n_dog": 2,
+  "min_dog_frac": 0.0192,
+  "max_dog_frac": 0.0266,
+  "tags": [
+   "tiny",
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    100.0,
+    219.6,
+    176.1,
+    288.7
+   ],
+   [
+    0.0,
+    249.4,
+    76.7,
+    344.3
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000209613.jpg",
+  "image_id": 209613,
+  "width": 640,
+  "height": 427,
+  "n_obj": 9,
+  "n_dog": 3,
+  "min_dog_frac": 0.0036,
+  "max_dog_frac": 0.0088,
+  "tags": [
+   "tiny",
+   "multi",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    555.9,
+    232.5,
+    606.5,
+    280.0
+   ],
+   [
+    130.7,
+    182.3,
+    161.9,
+    217.0
+   ],
+   [
+    168.5,
+    182.7,
+    201.6,
+    212.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000225184.jpg",
+  "image_id": 225184,
+  "width": 457,
+  "height": 640,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.0058,
+  "max_dog_frac": 0.0058,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    192.7,
+    353.2,
+    234.9,
+    393.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000225670.jpg",
+  "image_id": 225670,
+  "width": 640,
+  "height": 427,
+  "n_obj": 16,
+  "n_dog": 1,
+  "min_dog_frac": 0.0535,
+  "max_dog_frac": 0.0535,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    248.4,
+    141.5,
+    401.1,
+    237.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000235399.jpg",
+  "image_id": 235399,
+  "width": 500,
+  "height": 375,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.0336,
+  "max_dog_frac": 0.0336,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    162.9,
+    225.8,
+    231.1,
+    318.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000236166.jpg",
+  "image_id": 236166,
+  "width": 426,
+  "height": 640,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.3516,
+  "max_dog_frac": 0.3516,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    7.8,
+    327.1,
+    360.2,
+    599.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000236784.jpg",
+  "image_id": 236784,
+  "width": 500,
+  "height": 400,
+  "n_obj": 3,
+  "n_dog": 2,
+  "min_dog_frac": 0.1756,
+  "max_dog_frac": 0.1861,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    230.3,
+    193.0,
+    497.0,
+    324.7
+   ],
+   [
+    1.8,
+    194.3,
+    243.0,
+    348.5
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000237864.jpg",
+  "image_id": 237864,
+  "width": 640,
+  "height": 425,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.0139,
+  "max_dog_frac": 0.0139,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    436.4,
+    243.9,
+    484.2,
+    323.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000246454.jpg",
+  "image_id": 246454,
+  "width": 640,
+  "height": 640,
+  "n_obj": 5,
+  "n_dog": 2,
+  "min_dog_frac": 0.1253,
+  "max_dog_frac": 0.2909,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    0.0,
+    270.6,
+    318.3,
+    431.9
+   ],
+   [
+    2.8,
+    219.2,
+    324.1,
+    590.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000253386.jpg",
+  "image_id": 253386,
+  "width": 500,
+  "height": 333,
+  "n_obj": 3,
+  "n_dog": 1,
+  "min_dog_frac": 0.5752,
+  "max_dog_frac": 0.5752,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    145.4,
+    24.9,
+    461.6,
+    327.7
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000261161.jpg",
+  "image_id": 261161,
+  "width": 640,
+  "height": 426,
+  "n_obj": 2,
+  "n_dog": 1,
+  "min_dog_frac": 0.3983,
+  "max_dog_frac": 0.3983,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    324.4,
+    26.7,
+    596.4,
+    426.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000262938.jpg",
+  "image_id": 262938,
+  "width": 640,
+  "height": 480,
+  "n_obj": 5,
+  "n_dog": 4,
+  "min_dog_frac": 0.0609,
+  "max_dog_frac": 0.2559,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    434.8,
+    246.3,
+    602.1,
+    358.1
+   ],
+   [
+    116.4,
+    242.1,
+    292.5,
+    380.1
+   ],
+   [
+    1.1,
+    45.0,
+    312.8,
+    251.0
+   ],
+   [
+    255.6,
+    13.7,
+    582.5,
+    254.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000263463.jpg",
+  "image_id": 263463,
+  "width": 640,
+  "height": 427,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.0459,
+  "max_dog_frac": 0.0459,
+  "tags": [
+   "easy"
+  ],
+  "gt_dog_xyxy": [
+   [
+    297.6,
+    113.9,
+    389.0,
+    251.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000269113.jpg",
+  "image_id": 269113,
+  "width": 640,
+  "height": 457,
+  "n_obj": 4,
+  "n_dog": 4,
+  "min_dog_frac": 0.0236,
+  "max_dog_frac": 0.1297,
+  "tags": [
+   "multi"
+  ],
+  "gt_dog_xyxy": [
+   [
+    433.9,
+    150.8,
+    608.5,
+    368.1
+   ],
+   [
+    305.9,
+    93.6,
+    405.4,
+    210.6
+   ],
+   [
+    466.5,
+    194.3,
+    584.7,
+    252.8
+   ],
+   [
+    28.2,
+    78.4,
+    169.7,
+    284.4
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000273232.jpg",
+  "image_id": 273232,
+  "width": 640,
+  "height": 425,
+  "n_obj": 16,
+  "n_dog": 1,
+  "min_dog_frac": 0.0319,
+  "max_dog_frac": 0.0319,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    360.0,
+    278.5,
+    462.7,
+    363.1
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000279278.jpg",
+  "image_id": 279278,
+  "width": 640,
+  "height": 429,
+  "n_obj": 23,
+  "n_dog": 1,
+  "min_dog_frac": 0.0216,
+  "max_dog_frac": 0.0216,
+  "tags": [
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    506.1,
+    157.7,
+    578.9,
+    239.2
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000286422.jpg",
+  "image_id": 286422,
+  "width": 640,
+  "height": 425,
+  "n_obj": 6,
+  "n_dog": 1,
+  "min_dog_frac": 0.0035,
+  "max_dog_frac": 0.0035,
+  "tags": [
+   "tiny",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    394.6,
+    286.1,
+    441.8,
+    306.0
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000288685.jpg",
+  "image_id": 288685,
+  "width": 640,
+  "height": 436,
+  "n_obj": 23,
+  "n_dog": 1,
+  "min_dog_frac": 0.0105,
+  "max_dog_frac": 0.0105,
+  "tags": [
+   "tiny",
+   "cluttered"
+  ],
+  "gt_dog_xyxy": [
+   [
+    291.5,
+    285.8,
+    341.4,
+    344.6
+   ]
+  ]
+ },
+ {
+  "file": "dog_000000289343.jpg",
+  "image_id": 289343,
+  "width": 529,
+  "height": 640,
+  "n_obj": 4,
+  "n_dog": 1,
+  "min_dog_frac": 0.0033,
+  "max_dog_frac": 0.0033,
+  "tags": [
+   "tiny"
+  ],
+  "gt_dog_xyxy": [
+   [
+    473.1,
+    395.9,
+    511.7,
+    424.6
+   ]
+  ]
+ }
+]

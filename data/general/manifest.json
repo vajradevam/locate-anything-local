@@ -1,0 +1,8172 @@
+[
+ {
+  "file": "img_000000000139.jpg",
+  "image_id": 139,
+  "width": 640,
+  "height": 426,
+  "n_obj": 20,
+  "n_person": 2,
+  "n_distinct_cat": 10,
+  "biggest_frac": 0.0486,
+  "smallest_frac": 0.00033,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "potted plant": 1,
+   "tv": 2,
+   "chair": 5,
+   "person": 2,
+   "microwave": 1,
+   "refrigerator": 1,
+   "book": 2,
+   "clock": 1,
+   "vase": 4,
+   "dining table": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "potted plant",
+    "cat_id": 58,
+    "xyxy": [
+     237.0,
+     142.5,
+     261.7,
+     212.0
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     7.0,
+     167.8,
+     156.3,
+     262.6
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     557.2,
+     209.2,
+     638.6,
+     287.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     359.0,
+     218.1,
+     415.0,
+     320.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     290.7,
+     218.0,
+     352.5,
+     316.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     413.2,
+     223.0,
+     443.4,
+     304.4
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     317.4,
+     219.2,
+     339.0,
+     230.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     412.8,
+     157.6,
+     465.9,
+     295.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     384.4,
+     172.2,
+     399.6,
+     208.0
+    ]
+   },
+   {
+    "cat": "microwave",
+    "cat_id": 68,
+    "xyxy": [
+     512.2,
+     205.8,
+     527.0,
+     221.7
+    ]
+   },
+   {
+    "cat": "refrigerator",
+    "cat_id": 72,
+    "xyxy": [
+     493.1,
+     174.3,
+     513.4,
+     282.6
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     604.8,
+     305.9,
+     619.1,
+     351.6
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     613.2,
+     308.2,
+     626.1,
+     354.7
+    ]
+   },
+   {
+    "cat": "clock",
+    "cat_id": 74,
+    "xyxy": [
+     447.8,
+     121.1,
+     461.7,
+     143.0
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     549.1,
+     309.4,
+     585.7,
+     399.1
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     350.8,
+     208.8,
+     362.1,
+     231.4
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     412.2,
+     219.0,
+     421.9,
+     231.5
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     241.2,
+     195.0,
+     255.5,
+     212.6
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     336.8,
+     199.5,
+     346.5,
+     216.2
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     321.2,
+     231.2,
+     446.8,
+     320.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000000285.jpg",
+  "image_id": 285,
+  "width": 586,
+  "height": 640,
+  "n_obj": 1,
+  "n_person": 0,
+  "n_distinct_cat": 1,
+  "biggest_frac": 0.7351,
+  "smallest_frac": 0.73515,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "bear": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "bear",
+    "cat_id": 21,
+    "xyxy": [
+     1.4,
+     68.8,
+     586.0,
+     632.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000000724.jpg",
+  "image_id": 724,
+  "width": 375,
+  "height": 500,
+  "n_obj": 4,
+  "n_person": 0,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.0876,
+  "smallest_frac": 0.00042,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "stop sign": 2,
+   "truck": 1,
+   "car": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "stop sign",
+    "cat_id": 11,
+    "xyxy": [
+     120.1,
+     71.8,
+     254.6,
+     224.9
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     123.4,
+     279.4,
+     145.1,
+     309.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     128.3,
+     267.2,
+     141.1,
+     275.4
+    ]
+   },
+   {
+    "cat": "stop sign",
+    "cat_id": 11,
+    "xyxy": [
+     202.4,
+     259.9,
+     221.4,
+     286.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000000885.jpg",
+  "image_id": 885,
+  "width": 640,
+  "height": 427,
+  "n_obj": 9,
+  "n_person": 8,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0382,
+  "smallest_frac": 0.00102,
+  "tags": [
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 8,
+   "tennis racket": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     277.3,
+     190.0,
+     417.4,
+     398.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     281.0,
+     89.8,
+     392.8,
+     259.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     595.7,
+     25.8,
+     639.0,
+     253.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     434.7,
+     0.3,
+     467.5,
+     13.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     287.4,
+     0.2,
+     332.0,
+     11.7
+    ]
+   },
+   {
+    "cat": "tennis racket",
+    "cat_id": 38,
+    "xyxy": [
+     400.0,
+     268.6,
+     481.4,
+     308.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     541.9,
+     1.7,
+     607.7,
+     11.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     1.1,
+     0.6,
+     60.0,
+     9.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     499.5,
+     0.8,
+     574.6,
+     14.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000009590.jpg",
+  "image_id": 9590,
+  "width": 640,
+  "height": 427,
+  "n_obj": 29,
+  "n_person": 6,
+  "n_distinct_cat": 8,
+  "biggest_frac": 0.1775,
+  "smallest_frac": 0.00032,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "bottle": 1,
+   "clock": 1,
+   "dining table": 1,
+   "person": 6,
+   "cup": 10,
+   "spoon": 3,
+   "bowl": 6,
+   "chair": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     427.1,
+     227.7,
+     450.6,
+     276.5
+    ]
+   },
+   {
+    "cat": "clock",
+    "cat_id": 74,
+    "xyxy": [
+     178.8,
+     97.8,
+     199.3,
+     123.8
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     179.1,
+     253.7,
+     640.0,
+     417.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     136.4,
+     155.5,
+     231.2,
+     293.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     259.1,
+     177.5,
+     323.4,
+     253.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     52.8,
+     237.0,
+     427.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     347.2,
+     270.9,
+     385.8,
+     310.3
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     522.8,
+     237.5,
+     582.2,
+     292.0
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     363.1,
+     298.6,
+     415.6,
+     310.8
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     534.3,
+     368.1,
+     591.4,
+     427.0
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     424.1,
+     276.1,
+     472.1,
+     305.8
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     338.4,
+     256.6,
+     404.9,
+     272.8
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     287.6,
+     273.8,
+     323.9,
+     293.9
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     242.9,
+     258.1,
+     267.9,
+     272.9
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     384.0,
+     272.3,
+     419.5,
+     300.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     371.6,
+     168.8,
+     457.9,
+     266.5
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     541.2,
+     214.6,
+     567.7,
+     236.5
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     466.6,
+     262.7,
+     491.8,
+     300.1
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     184.6,
+     280.0,
+     207.8,
+     306.5
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     416.2,
+     256.6,
+     430.3,
+     273.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     130.6,
+     235.7,
+     143.7,
+     268.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     243.2,
+     348.2,
+     363.1,
+     421.3
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     423.4,
+     275.0,
+     471.7,
+     305.9
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     325.2,
+     251.2,
+     346.2,
+     266.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     478.5,
+     258.8,
+     522.6,
+     278.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     251.5,
+     250.1,
+     276.1,
+     270.2
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     551.6,
+     301.2,
+     580.3,
+     311.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     513.4,
+     109.9,
+     640.0,
+     286.6
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     301.7,
+     234.3,
+     327.8,
+     264.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000040471.jpg",
+  "image_id": 40471,
+  "width": 427,
+  "height": 640,
+  "n_obj": 20,
+  "n_person": 0,
+  "n_distinct_cat": 11,
+  "biggest_frac": 0.0584,
+  "smallest_frac": 0.00014,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "bottle": 4,
+   "refrigerator": 1,
+   "cup": 3,
+   "bowl": 1,
+   "microwave": 1,
+   "spoon": 3,
+   "banana": 1,
+   "apple": 1,
+   "sink": 1,
+   "knife": 3,
+   "oven": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     303.0,
+     325.7,
+     309.0,
+     339.3
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     309.1,
+     323.6,
+     317.9,
+     339.5
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     317.9,
+     319.6,
+     327.2,
+     340.1
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     327.0,
+     316.7,
+     338.8,
+     340.3
+    ]
+   },
+   {
+    "cat": "refrigerator",
+    "cat_id": 72,
+    "xyxy": [
+     335.9,
+     224.2,
+     387.9,
+     521.5
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     164.3,
+     317.5,
+     188.5,
+     337.6
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     186.5,
+     319.1,
+     221.5,
+     343.2
+    ]
+   },
+   {
+    "cat": "microwave",
+    "cat_id": 68,
+    "xyxy": [
+     31.5,
+     306.4,
+     96.9,
+     338.4
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     292.7,
+     251.3,
+     310.8,
+     266.9
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     216.3,
+     297.6,
+     232.2,
+     315.5
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     237.2,
+     303.7,
+     248.7,
+     316.4
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     194.1,
+     267.2,
+     222.5,
+     289.4
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     204.6,
+     217.1,
+     214.7,
+     225.8
+    ]
+   },
+   {
+    "cat": "sink",
+    "cat_id": 71,
+    "xyxy": [
+     0.6,
+     342.4,
+     75.3,
+     365.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     178.2,
+     325.9,
+     191.2,
+     348.2
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     16.1,
+     306.8,
+     36.4,
+     331.2
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     22.2,
+     318.6,
+     32.3,
+     331.0
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     15.6,
+     301.0,
+     31.2,
+     317.2
+    ]
+   },
+   {
+    "cat": "oven",
+    "cat_id": 69,
+    "xyxy": [
+     1.7,
+     384.0,
+     88.1,
+     608.4
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     237.5,
+     298.5,
+     243.8,
+     311.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000042296.jpg",
+  "image_id": 42296,
+  "width": 640,
+  "height": 425,
+  "n_obj": 4,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.1761,
+  "smallest_frac": 0.01796,
+  "tags": [
+   "moderate"
+  ],
+  "gt_categories": {
+   "sports ball": 3,
+   "bear": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     188.2,
+     218.1,
+     307.1,
+     322.4
+    ]
+   },
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     0.0,
+     271.5,
+     101.0,
+     346.3
+    ]
+   },
+   {
+    "cat": "bear",
+    "cat_id": 21,
+    "xyxy": [
+     148.0,
+     5.4,
+     588.3,
+     303.4
+    ]
+   },
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     97.7,
+     279.9,
+     210.5,
+     345.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000051008.jpg",
+  "image_id": 51008,
+  "width": 640,
+  "height": 480,
+  "n_obj": 2,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.4326,
+  "smallest_frac": 0.34302,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "cat": 1,
+   "laptop": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "cat",
+    "cat_id": 15,
+    "xyxy": [
+     0.0,
+     129.7,
+     402.8,
+     480.0
+    ]
+   },
+   {
+    "cat": "laptop",
+    "cat_id": 63,
+    "xyxy": [
+     236.3,
+     1.8,
+     639.6,
+     472.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000067213.jpg",
+  "image_id": 67213,
+  "width": 640,
+  "height": 485,
+  "n_obj": 14,
+  "n_person": 8,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.0506,
+  "smallest_frac": 0.00025,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "dog": 1,
+   "car": 5,
+   "person": 8
+  },
+  "gt_objects": [
+   {
+    "cat": "dog",
+    "cat_id": 16,
+    "xyxy": [
+     402.7,
+     58.8,
+     600.6,
+     260.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     220.4,
+     330.0,
+     459.8,
+     409.7
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     0.8,
+     305.2,
+     197.9,
+     412.3
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     141.7,
+     324.6,
+     242.0,
+     405.3
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     442.7,
+     340.7,
+     622.1,
+     409.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     446.9,
+     331.3,
+     507.6,
+     411.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     494.4,
+     331.4,
+     578.5,
+     410.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     1.6,
+     360.8,
+     54.8,
+     415.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     278.0,
+     371.1,
+     310.2,
+     409.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     598.0,
+     338.7,
+     640.0,
+     410.4
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     169.6,
+     307.8,
+     331.5,
+     339.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     5.0,
+     311.6,
+     20.2,
+     317.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     340.2,
+     22.3,
+     408.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     354.6,
+     366.2,
+     398.3,
+     409.9
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000073326.jpg",
+  "image_id": 73326,
+  "width": 640,
+  "height": 480,
+  "n_obj": 14,
+  "n_person": 0,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.7342,
+  "smallest_frac": 0.00081,
+  "tags": [
+   "cluttered",
+   "tiny"
+  ],
+  "gt_categories": {
+   "refrigerator": 1,
+   "bottle": 12,
+   "bowl": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "refrigerator",
+    "cat_id": 72,
+    "xyxy": [
+     53.9,
+     0.0,
+     638.6,
+     473.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     387.2,
+     205.1,
+     406.5,
+     244.3
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     408.0,
+     209.0,
+     428.9,
+     242.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     517.5,
+     267.5,
+     553.8,
+     335.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     455.8,
+     214.0,
+     484.2,
+     287.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     365.3,
+     210.2,
+     389.6,
+     264.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     492.5,
+     234.9,
+     532.1,
+     323.2
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     429.2,
+     181.6,
+     462.7,
+     265.8
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     563.8,
+     247.3,
+     618.4,
+     343.3
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     494.9,
+     357.0,
+     528.4,
+     410.6
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     391.5,
+     316.7,
+     412.7,
+     352.8
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     165.5,
+     83.4,
+     181.6,
+     106.6
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     191.7,
+     82.1,
+     206.4,
+     104.0
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     257.6,
+     277.0,
+     306.5,
+     302.5
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000085157.jpg",
+  "image_id": 85157,
+  "width": 640,
+  "height": 480,
+  "n_obj": 21,
+  "n_person": 7,
+  "n_distinct_cat": 7,
+  "biggest_frac": 0.2324,
+  "smallest_frac": 0.00017,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "chair": 4,
+   "dining table": 1,
+   "person": 7,
+   "cup": 6,
+   "bowl": 1,
+   "fork": 1,
+   "pizza": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     0.0,
+     377.2,
+     110.7,
+     480.0
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     493.8,
+     310.7,
+     599.5,
+     480.0
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     598.6,
+     223.3,
+     635.3,
+     313.9
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     211.5,
+     211.7,
+     374.8,
+     459.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     230.3,
+     113.1,
+     343.3,
+     261.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     411.8,
+     88.2,
+     639.2,
+     439.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     98.4,
+     258.4,
+     480.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     139.2,
+     124.0,
+     217.9,
+     284.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     267.8,
+     246.6,
+     306.3,
+     312.9
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     298.2,
+     242.1,
+     352.0,
+     276.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     304.6,
+     114.8,
+     545.2,
+     472.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     485.9,
+     93.2,
+     612.7,
+     251.4
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     293.4,
+     218.5,
+     323.0,
+     246.9
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     208.6,
+     244.8,
+     247.9,
+     303.9
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     347.2,
+     235.4,
+     381.5,
+     279.3
+    ]
+   },
+   {
+    "cat": "fork",
+    "cat_id": 42,
+    "xyxy": [
+     304.6,
+     302.8,
+     339.4,
+     309.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.9,
+     107.3,
+     49.4,
+     188.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     324.4,
+     216.8,
+     349.1,
+     241.1
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     340.7,
+     211.2,
+     364.6,
+     235.3
+    ]
+   },
+   {
+    "cat": "pizza",
+    "cat_id": 53,
+    "xyxy": [
+     300.7,
+     309.8,
+     343.6,
+     325.7
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     208.3,
+     222.4,
+     231.9,
+     254.3
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000088432.jpg",
+  "image_id": 88432,
+  "width": 480,
+  "height": 640,
+  "n_obj": 5,
+  "n_person": 0,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.0691,
+  "smallest_frac": 0.00088,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "traffic light": 3,
+   "fire hydrant": 1,
+   "truck": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     106.2,
+     75.5,
+     127.4,
+     120.4
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     169.5,
+     78.5,
+     195.2,
+     125.5
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     190.2,
+     99.4,
+     201.1,
+     126.9
+    ]
+   },
+   {
+    "cat": "fire hydrant",
+    "cat_id": 10,
+    "xyxy": [
+     130.4,
+     446.6,
+     222.0,
+     603.1
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     6.9,
+     266.4,
+     303.0,
+     400.5
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000091779.jpg",
+  "image_id": 91779,
+  "width": 640,
+  "height": 480,
+  "n_obj": 8,
+  "n_person": 0,
+  "n_distinct_cat": 6,
+  "biggest_frac": 0.301,
+  "smallest_frac": 0.00989,
+  "tags": [
+   "moderate",
+   "diverse"
+  ],
+  "gt_categories": {
+   "hot dog": 3,
+   "bowl": 1,
+   "cup": 1,
+   "chair": 1,
+   "dining table": 1,
+   "sandwich": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     0.0,
+     48.9,
+     328.1,
+     179.1
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     574.6,
+     75.3,
+     640.0,
+     151.1
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     211.4,
+     144.5,
+     640.0,
+     474.6
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     102.0,
+     100.4,
+     477.2,
+     326.4
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     406.4,
+     1.2,
+     499.9,
+     98.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     20.7,
+     0.7,
+     115.7,
+     97.9
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     1.2,
+     275.0,
+     177.5,
+     473.8
+    ]
+   },
+   {
+    "cat": "sandwich",
+    "cat_id": 48,
+    "xyxy": [
+     108.8,
+     99.5,
+     461.1,
+     326.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000099024.jpg",
+  "image_id": 99024,
+  "width": 640,
+  "height": 482,
+  "n_obj": 3,
+  "n_person": 1,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.2215,
+  "smallest_frac": 0.0047,
+  "tags": [
+   "easy",
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 1,
+   "kite": 1,
+   "scissors": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     1.1,
+     0.8,
+     340.6,
+     204.3
+    ]
+   },
+   {
+    "cat": "kite",
+    "cat_id": 33,
+    "xyxy": [
+     51.2,
+     118.4,
+     510.1,
+     408.8
+    ]
+   },
+   {
+    "cat": "scissors",
+    "cat_id": 76,
+    "xyxy": [
+     603.6,
+     359.9,
+     640.0,
+     460.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000128476.jpg",
+  "image_id": 128476,
+  "width": 640,
+  "height": 427,
+  "n_obj": 13,
+  "n_person": 2,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.1314,
+  "smallest_frac": 0.00148,
+  "tags": [
+   "cluttered",
+   "tiny"
+  ],
+  "gt_categories": {
+   "cup": 3,
+   "cake": 8,
+   "person": 2
+  },
+  "gt_objects": [
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     132.5,
+     51.8,
+     166.4,
+     87.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     172.8,
+     51.8,
+     207.2,
+     66.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     537.2,
+     60.6,
+     570.3,
+     95.2
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     502.0,
+     265.6,
+     640.0,
+     425.6
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     0.0,
+     250.4,
+     232.2,
+     421.2
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     244.1,
+     213.5,
+     492.1,
+     420.3
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     87.4,
+     176.5,
+     289.4,
+     317.2
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     297.1,
+     126.7,
+     590.8,
+     341.6
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     1.0,
+     150.7,
+     119.9,
+     261.0
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     574.8,
+     186.8,
+     640.0,
+     269.4
+    ]
+   },
+   {
+    "cat": "cake",
+    "cat_id": 55,
+    "xyxy": [
+     161.3,
+     114.2,
+     355.2,
+     239.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     182.2,
+     0.3,
+     375.7,
+     188.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     0.0,
+     147.5,
+     162.9
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000139099.jpg",
+  "image_id": 139099,
+  "width": 640,
+  "height": 453,
+  "n_obj": 30,
+  "n_person": 14,
+  "n_distinct_cat": 10,
+  "biggest_frac": 0.1435,
+  "smallest_frac": 6e-05,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "motorcycle": 1,
+   "person": 14,
+   "apple": 3,
+   "handbag": 6,
+   "bicycle": 1,
+   "dog": 1,
+   "backpack": 1,
+   "banana": 1,
+   "car": 1,
+   "umbrella": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "motorcycle",
+    "cat_id": 3,
+    "xyxy": [
+     218.8,
+     250.1,
+     640.0,
+     453.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     252.1,
+     106.5,
+     318.2,
+     321.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     498.5,
+     107.6,
+     547.8,
+     203.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     353.3,
+     95.8,
+     387.5,
+     180.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     171.6,
+     91.8,
+     219.8,
+     191.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     151.3,
+     210.7,
+     415.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     557.4,
+     90.4,
+     613.1,
+     235.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     303.0,
+     61.7,
+     545.8,
+     446.4
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     214.1,
+     220.4,
+     260.1,
+     247.1
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     557.0,
+     144.6,
+     568.3,
+     169.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     12.1,
+     158.8,
+     77.9,
+     223.6
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     156.8,
+     148.6,
+     247.4,
+     225.0
+    ]
+   },
+   {
+    "cat": "dog",
+    "cat_id": 16,
+    "xyxy": [
+     303.0,
+     164.9,
+     429.2,
+     287.1
+    ]
+   },
+   {
+    "cat": "backpack",
+    "cat_id": 24,
+    "xyxy": [
+     43.9,
+     196.4,
+     106.1,
+     287.2
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     171.8,
+     114.9,
+     188.8,
+     169.3
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     12.6,
+     197.1,
+     107.0,
+     284.9
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     351.7,
+     143.9,
+     359.6,
+     155.3
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     133.9,
+     130.7,
+     158.8,
+     179.8
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     177.1,
+     151.1,
+     201.5,
+     190.9
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     0.0,
+     386.6,
+     34.3,
+     437.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     117.0,
+     106.9,
+     172.7,
+     180.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     249.3,
+     88.5,
+     311.2,
+     183.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     215.4,
+     98.8,
+     239.5,
+     149.3
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     509.5,
+     98.1,
+     637.1,
+     206.9
+    ]
+   },
+   {
+    "cat": "umbrella",
+    "cat_id": 25,
+    "xyxy": [
+     0.0,
+     6.7,
+     133.0,
+     36.1
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     211.5,
+     236.5,
+     253.7,
+     253.7
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     221.1,
+     220.2,
+     230.9,
+     230.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     223.7,
+     102.0,
+     262.2,
+     160.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     48.8,
+     99.9,
+     127.2,
+     179.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     137.0,
+     85.0,
+     639.0,
+     203.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000144114.jpg",
+  "image_id": 144114,
+  "width": 600,
+  "height": 400,
+  "n_obj": 2,
+  "n_person": 1,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.1002,
+  "smallest_frac": 0.00253,
+  "tags": [
+   "easy",
+   "tiny"
+  ],
+  "gt_categories": {
+   "airplane": 1,
+   "person": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "airplane",
+    "cat_id": 4,
+    "xyxy": [
+     25.2,
+     188.8,
+     580.7,
+     344.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     284.1,
+     220.6,
+     319.4,
+     252.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000147338.jpg",
+  "image_id": 147338,
+  "width": 480,
+  "height": 640,
+  "n_obj": 6,
+  "n_person": 0,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.1928,
+  "smallest_frac": 0.00244,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "fire hydrant": 1,
+   "truck": 4,
+   "car": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "fire hydrant",
+    "cat_id": 10,
+    "xyxy": [
+     120.8,
+     93.5,
+     373.9,
+     560.9
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     1.4,
+     77.7,
+     187.0,
+     211.4
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     187.0,
+     40.3,
+     480.0,
+     221.5
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     409.0,
+     26.6,
+     480.0,
+     73.1
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     0.0,
+     100.6,
+     50.1,
+     119.2
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     0.0,
+     76.1,
+     185.1,
+     210.7
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000151629.jpg",
+  "image_id": 151629,
+  "width": 427,
+  "height": 640,
+  "n_obj": 6,
+  "n_person": 3,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.1576,
+  "smallest_frac": 0.00039,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 3,
+   "tennis racket": 2,
+   "sports ball": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     92.9,
+     466.9,
+     131.3,
+     573.7
+    ]
+   },
+   {
+    "cat": "tennis racket",
+    "cat_id": 38,
+    "xyxy": [
+     259.4,
+     364.7,
+     346.5,
+     431.4
+    ]
+   },
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     94.2,
+     487.0,
+     105.1,
+     499.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     38.7,
+     257.0,
+     364.5,
+     631.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     22.5,
+     463.8,
+     108.0,
+     605.0
+    ]
+   },
+   {
+    "cat": "tennis racket",
+    "cat_id": 38,
+    "xyxy": [
+     14.0,
+     538.0,
+     35.9,
+     589.5
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000163746.jpg",
+  "image_id": 163746,
+  "width": 640,
+  "height": 488,
+  "n_obj": 13,
+  "n_person": 11,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0594,
+  "smallest_frac": 0.00014,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "airplane": 2,
+   "person": 11
+  },
+  "gt_objects": [
+   {
+    "cat": "airplane",
+    "cat_id": 4,
+    "xyxy": [
+     174.1,
+     0.9,
+     230.0,
+     59.1
+    ]
+   },
+   {
+    "cat": "airplane",
+    "cat_id": 4,
+    "xyxy": [
+     517.5,
+     0.0,
+     574.8,
+     61.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     126.9,
+     159.6,
+     249.7,
+     478.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     450.7,
+     161.2,
+     574.6,
+     477.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     58.4,
+     217.4,
+     109.8,
+     396.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     343.4,
+     251.0,
+     374.9,
+     295.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     248.5,
+     31.0,
+     295.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     386.9,
+     218.4,
+     447.4,
+     400.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     370.8,
+     253.4,
+     380.9,
+     265.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     360.9,
+     246.2,
+     370.9,
+     258.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     17.4,
+     245.5,
+     26.6,
+     257.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     27.4,
+     253.4,
+     37.9,
+     265.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     328.5,
+     252.6,
+     339.2,
+     260.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000181753.jpg",
+  "image_id": 181753,
+  "width": 640,
+  "height": 423,
+  "n_obj": 14,
+  "n_person": 0,
+  "n_distinct_cat": 8,
+  "biggest_frac": 0.1203,
+  "smallest_frac": 0.00021,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "couch": 2,
+   "vase": 1,
+   "horse": 1,
+   "book": 5,
+   "chair": 2,
+   "cup": 1,
+   "dining table": 1,
+   "bowl": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "couch",
+    "cat_id": 57,
+    "xyxy": [
+     332.9,
+     229.5,
+     594.9,
+     391.4
+    ]
+   },
+   {
+    "cat": "couch",
+    "cat_id": 57,
+    "xyxy": [
+     49.2,
+     241.1,
+     303.6,
+     418.9
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     299.4,
+     256.5,
+     316.7,
+     285.1
+    ]
+   },
+   {
+    "cat": "horse",
+    "cat_id": 17,
+    "xyxy": [
+     33.4,
+     91.5,
+     104.4,
+     201.7
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     257.1,
+     288.9,
+     280.1,
+     291.9
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     254.4,
+     292.9,
+     284.3,
+     297.4
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     251.0,
+     297.0,
+     287.9,
+     304.0
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     261.5,
+     283.0,
+     275.1,
+     289.3
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     45.5,
+     241.0,
+     304.3,
+     422.2
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     515.6,
+     272.2,
+     639.6,
+     423.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     359.2,
+     347.9,
+     390.8,
+     375.6
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     234.3,
+     338.6,
+     490.7,
+     416.1
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     258.8,
+     291.4,
+     281.2,
+     295.5
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     355.9,
+     345.3,
+     391.8,
+     377.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000185950.jpg",
+  "image_id": 185950,
+  "width": 337,
+  "height": 500,
+  "n_obj": 2,
+  "n_person": 1,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.1093,
+  "smallest_frac": 0.0072,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "person": 1,
+   "skateboard": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     66.8,
+     64.8,
+     260.2,
+     317.5
+    ]
+   },
+   {
+    "cat": "skateboard",
+    "cat_id": 36,
+    "xyxy": [
+     153.6,
+     309.3,
+     196.2,
+     355.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000196141.jpg",
+  "image_id": 196141,
+  "width": 640,
+  "height": 429,
+  "n_obj": 13,
+  "n_person": 5,
+  "n_distinct_cat": 5,
+  "biggest_frac": 0.0787,
+  "smallest_frac": 0.00104,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "sports ball": 1,
+   "car": 5,
+   "person": 5,
+   "baseball bat": 1,
+   "baseball glove": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     0.0,
+     112.0,
+     22.3,
+     130.1
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     76.4,
+     62.3,
+     150.4,
+     105.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     247.8,
+     74.2,
+     417.4,
+     375.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     555.6,
+     99.8,
+     603.9,
+     212.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     440.9,
+     73.1,
+     457.6,
+     105.6
+    ]
+   },
+   {
+    "cat": "baseball bat",
+    "cat_id": 34,
+    "xyxy": [
+     158.8,
+     151.1,
+     254.7,
+     183.0
+    ]
+   },
+   {
+    "cat": "baseball glove",
+    "cat_id": 35,
+    "xyxy": [
+     452.2,
+     208.0,
+     495.3,
+     251.5
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     166.3,
+     72.3,
+     234.1,
+     115.3
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     243.8,
+     75.5,
+     300.4,
+     118.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     453.8,
+     206.8,
+     631.0,
+     417.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     36.1,
+     67.6,
+     66.5,
+     163.7
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     468.5,
+     72.3,
+     583.7,
+     136.9
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     357.6,
+     81.6,
+     398.5,
+     123.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000200961.jpg",
+  "image_id": 200961,
+  "width": 640,
+  "height": 427,
+  "n_obj": 8,
+  "n_person": 2,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.0287,
+  "smallest_frac": 0.00089,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "frisbee": 1,
+   "person": 2,
+   "car": 1,
+   "truck": 4
+  },
+  "gt_objects": [
+   {
+    "cat": "frisbee",
+    "cat_id": 29,
+    "xyxy": [
+     229.2,
+     210.5,
+     263.3,
+     253.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     253.7,
+     197.2,
+     349.2,
+     358.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     288.5,
+     158.5,
+     305.9,
+     185.7
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     515.4,
+     158.0,
+     545.6,
+     171.6
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     350.1,
+     135.6,
+     441.4,
+     175.5
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     298.6,
+     154.9,
+     361.1,
+     184.2
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     456.1,
+     147.2,
+     510.9,
+     176.7
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     435.2,
+     140.7,
+     465.8,
+     159.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000203389.jpg",
+  "image_id": 203389,
+  "width": 640,
+  "height": 480,
+  "n_obj": 15,
+  "n_person": 9,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.1042,
+  "smallest_frac": 0.00098,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "motorcycle": 2,
+   "person": 9,
+   "backpack": 4
+  },
+  "gt_objects": [
+   {
+    "cat": "motorcycle",
+    "cat_id": 3,
+    "xyxy": [
+     202.7,
+     330.8,
+     402.7,
+     480.0
+    ]
+   },
+   {
+    "cat": "motorcycle",
+    "cat_id": 3,
+    "xyxy": [
+     144.2,
+     319.2,
+     214.2,
+     450.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     32.4,
+     235.2,
+     166.1,
+     418.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     177.3,
+     204.9,
+     253.9,
+     316.3
+    ]
+   },
+   {
+    "cat": "backpack",
+    "cat_id": 24,
+    "xyxy": [
+     227.8,
+     257.1,
+     314.1,
+     315.8
+    ]
+   },
+   {
+    "cat": "backpack",
+    "cat_id": 24,
+    "xyxy": [
+     178.6,
+     245.7,
+     220.4,
+     274.4
+    ]
+   },
+   {
+    "cat": "backpack",
+    "cat_id": 24,
+    "xyxy": [
+     408.9,
+     232.3,
+     526.2,
+     300.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     329.3,
+     149.6,
+     608.1,
+     409.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     182.0,
+     199.0,
+     366.1,
+     480.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     228.7,
+     181.2,
+     472.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     81.5,
+     255.2,
+     136.6,
+     340.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     543.0,
+     183.3,
+     640.0,
+     480.0
+    ]
+   },
+   {
+    "cat": "backpack",
+    "cat_id": 24,
+    "xyxy": [
+     37.6,
+     298.3,
+     95.3,
+     379.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     47.6,
+     343.7,
+     101.8,
+     393.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     356.3,
+     250.0,
+     582.8,
+     479.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000219271.jpg",
+  "image_id": 219271,
+  "width": 350,
+  "height": 500,
+  "n_obj": 19,
+  "n_person": 14,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.1042,
+  "smallest_frac": 0.0005,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "truck": 5,
+   "person": 14
+  },
+  "gt_objects": [
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     2.8,
+     350.8,
+     132.5,
+     468.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     129.9,
+     426.4,
+     196.8,
+     500.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     245.9,
+     358.6,
+     267.7,
+     421.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     262.9,
+     354.6,
+     283.6,
+     413.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     299.9,
+     331.7,
+     327.1,
+     375.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     323.0,
+     316.8,
+     350.0,
+     370.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     113.1,
+     424.9,
+     136.6,
+     447.6
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     318.6,
+     263.7,
+     342.8,
+     298.6
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     190.6,
+     281.3,
+     298.3,
+     392.6
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     262.5,
+     274.9,
+     323.4,
+     333.4
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     332.3,
+     260.1,
+     350.0,
+     288.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     55.6,
+     468.8,
+     81.1,
+     499.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     31.2,
+     352.6,
+     41.7,
+     366.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     73.2,
+     484.9,
+     103.3,
+     500.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     38.0,
+     357.5,
+     49.7,
+     389.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     163.6,
+     423.8,
+     173.6,
+     443.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.3,
+     377.1,
+     13.6,
+     422.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     217.4,
+     388.1,
+     242.0,
+     477.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     83.0,
+     46.0,
+     349.0,
+     499.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000231237.jpg",
+  "image_id": 231237,
+  "width": 334,
+  "height": 500,
+  "n_obj": 2,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.2249,
+  "smallest_frac": 0.13522,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "potted plant": 1,
+   "vase": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "potted plant",
+    "cat_id": 58,
+    "xyxy": [
+     65.2,
+     18.0,
+     310.1,
+     369.7
+    ]
+   },
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     86.5,
+     250.6,
+     256.2,
+     458.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000246968.jpg",
+  "image_id": 246968,
+  "width": 640,
+  "height": 428,
+  "n_obj": 22,
+  "n_person": 1,
+  "n_distinct_cat": 12,
+  "biggest_frac": 0.0483,
+  "smallest_frac": 0.00035,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "potted plant": 1,
+   "bottle": 8,
+   "chair": 1,
+   "person": 1,
+   "microwave": 1,
+   "wine glass": 1,
+   "cup": 2,
+   "spoon": 1,
+   "banana": 2,
+   "oven": 1,
+   "sink": 2,
+   "remote": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "potted plant",
+    "cat_id": 58,
+    "xyxy": [
+     2.0,
+     191.3,
+     56.4,
+     340.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     398.5,
+     240.2,
+     426.0,
+     318.6
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     437.9,
+     243.1,
+     451.6,
+     294.9
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     423.1,
+     243.0,
+     441.4,
+     311.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     130.9,
+     218.5,
+     142.7,
+     250.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     124.7,
+     231.6,
+     137.4,
+     269.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     326.8,
+     389.3,
+     477.7,
+     423.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     183.3,
+     135.2,
+     303.7,
+     316.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     90.6,
+     238.4,
+     100.6,
+     266.2
+    ]
+   },
+   {
+    "cat": "microwave",
+    "cat_id": 68,
+    "xyxy": [
+     297.4,
+     159.1,
+     381.1,
+     222.4
+    ]
+   },
+   {
+    "cat": "wine glass",
+    "cat_id": 40,
+    "xyxy": [
+     68.0,
+     280.1,
+     91.7,
+     335.5
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     88.7,
+     267.5,
+     146.5,
+     345.0
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     138.6,
+     282.6,
+     163.7,
+     328.4
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     363.3,
+     232.6,
+     396.4,
+     253.7
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     350.1,
+     235.1,
+     377.3,
+     252.9
+    ]
+   },
+   {
+    "cat": "oven",
+    "cat_id": 69,
+    "xyxy": [
+     299.1,
+     157.5,
+     384.6,
+     301.3
+    ]
+   },
+   {
+    "cat": "sink",
+    "cat_id": 71,
+    "xyxy": [
+     122.3,
+     273.0,
+     167.1,
+     303.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     379.8,
+     253.7,
+     397.3,
+     290.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     383.6,
+     287.8,
+     392.2,
+     308.6
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     146.5,
+     302.8,
+     168.4,
+     331.3
+    ]
+   },
+   {
+    "cat": "remote",
+    "cat_id": 65,
+    "xyxy": [
+     89.2,
+     341.4,
+     130.4,
+     355.0
+    ]
+   },
+   {
+    "cat": "sink",
+    "cat_id": 71,
+    "xyxy": [
+     145.0,
+     293.4,
+     160.6,
+     304.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000248284.jpg",
+  "image_id": 248284,
+  "width": 427,
+  "height": 640,
+  "n_obj": 6,
+  "n_person": 2,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.0701,
+  "smallest_frac": 0.00128,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "umbrella": 1,
+   "person": 2,
+   "traffic light": 2,
+   "handbag": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "umbrella",
+    "cat_id": 25,
+    "xyxy": [
+     283.7,
+     80.9,
+     426.4,
+     159.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     255.2,
+     150.8,
+     382.8,
+     411.1
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     300.1,
+     141.8,
+     320.9,
+     161.1
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     176.2,
+     30.1,
+     202.3,
+     68.9
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     256.1,
+     231.2,
+     308.4,
+     318.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     358.1,
+     120.7,
+     427.0,
+     313.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000275727.jpg",
+  "image_id": 275727,
+  "width": 640,
+  "height": 475,
+  "n_obj": 2,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.2421,
+  "smallest_frac": 0.00226,
+  "tags": [
+   "easy",
+   "tiny"
+  ],
+  "gt_categories": {
+   "train": 1,
+   "traffic light": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "train",
+    "cat_id": 6,
+    "xyxy": [
+     25.1,
+     143.1,
+     557.6,
+     388.2
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     6.0,
+     202.7,
+     24.1,
+     245.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000275749.jpg",
+  "image_id": 275749,
+  "width": 500,
+  "height": 375,
+  "n_obj": 19,
+  "n_person": 6,
+  "n_distinct_cat": 8,
+  "biggest_frac": 0.0664,
+  "smallest_frac": 0.00127,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "tv": 4,
+   "bottle": 3,
+   "chair": 1,
+   "person": 6,
+   "dining table": 1,
+   "cup": 2,
+   "laptop": 1,
+   "mouse": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     108.0,
+     223.5,
+     189.8,
+     371.6
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     12.3,
+     233.1,
+     64.7,
+     314.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     280.4,
+     319.7,
+     298.3,
+     375.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     216.7,
+     309.0,
+     236.7,
+     358.5
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     216.1,
+     263.2,
+     229.1,
+     307.1
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     259.5,
+     225.9,
+     281.1,
+     306.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     312.0,
+     125.4,
+     399.9,
+     352.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     269.8,
+     192.8,
+     328.7,
+     339.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     60.7,
+     96.9,
+     153.4,
+     239.3
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     160.1,
+     337.1,
+     367.4,
+     370.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     238.8,
+     328.4,
+     263.5,
+     364.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     235.3,
+     287.6,
+     248.5,
+     312.3
+    ]
+   },
+   {
+    "cat": "laptop",
+    "cat_id": 63,
+    "xyxy": [
+     0.0,
+     342.1,
+     74.2,
+     370.8
+    ]
+   },
+   {
+    "cat": "mouse",
+    "cat_id": 64,
+    "xyxy": [
+     249.1,
+     357.0,
+     281.0,
+     371.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     158.5,
+     72.9,
+     204.7,
+     123.5
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     0.4,
+     291.5,
+     13.0,
+     353.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     124.7,
+     93.5,
+     221.6,
+     295.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     166.8,
+     95.2,
+     227.5,
+     238.5
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     45.2,
+     233.8,
+     114.0,
+     375.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000289938.jpg",
+  "image_id": 289938,
+  "width": 640,
+  "height": 426,
+  "n_obj": 28,
+  "n_person": 5,
+  "n_distinct_cat": 6,
+  "biggest_frac": 0.0361,
+  "smallest_frac": 9e-05,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "umbrella": 1,
+   "car": 3,
+   "hot dog": 4,
+   "bottle": 14,
+   "person": 5,
+   "handbag": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "umbrella",
+    "cat_id": 25,
+    "xyxy": [
+     1.9,
+     117.8,
+     212.5,
+     188.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     575.2,
+     214.6,
+     640.0,
+     276.9
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     551.1,
+     217.8,
+     582.4,
+     259.4
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     226.7,
+     258.9,
+     247.7,
+     274.2
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     0.0,
+     217.7,
+     62.2,
+     240.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     214.2,
+     181.9,
+     222.1,
+     201.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     231.8,
+     177.4,
+     239.9,
+     201.9
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     227.0,
+     185.1,
+     231.9,
+     201.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     257.2,
+     182.8,
+     264.2,
+     200.9
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     288.4,
+     181.6,
+     297.7,
+     204.6
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     251.1,
+     216.8,
+     258.0,
+     235.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     204.7,
+     181.6,
+     210.9,
+     193.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     226.8,
+     214.8,
+     233.6,
+     235.1
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     239.0,
+     182.7,
+     244.7,
+     201.1
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     224.6,
+     275.3,
+     257.4,
+     295.5
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     221.0,
+     312.3,
+     252.8,
+     330.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     375.8,
+     218.1,
+     386.6,
+     242.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     361.0,
+     216.2,
+     367.2,
+     242.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     93.2,
+     216.8,
+     99.9,
+     231.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     84.7,
+     214.2,
+     93.3,
+     230.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     328.0,
+     219.0,
+     337.0,
+     248.5
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     270.4,
+     181.7,
+     277.5,
+     200.5
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     277.1,
+     180.9,
+     284.8,
+     201.0
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     186.9,
+     184.5,
+     193.6,
+     202.8
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     192.0,
+     184.3,
+     199.3,
+     202.7
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     335.7,
+     228.5,
+     339.7,
+     237.4
+    ]
+   },
+   {
+    "cat": "hot dog",
+    "cat_id": 52,
+    "xyxy": [
+     154.2,
+     294.0,
+     180.2,
+     315.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     117.0,
+     176.0,
+     332.0,
+     239.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000292060.jpg",
+  "image_id": 292060,
+  "width": 428,
+  "height": 640,
+  "n_obj": 17,
+  "n_person": 0,
+  "n_distinct_cat": 7,
+  "biggest_frac": 0.1594,
+  "smallest_frac": 0.00011,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "refrigerator": 1,
+   "cup": 4,
+   "sink": 1,
+   "bottle": 1,
+   "knife": 8,
+   "oven": 1,
+   "microwave": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "refrigerator",
+    "cat_id": 72,
+    "xyxy": [
+     397.3,
+     227.8,
+     428.0,
+     630.3
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     298.0,
+     271.8,
+     323.0,
+     298.9
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     271.3,
+     271.8,
+     296.1,
+     298.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     179.2,
+     269.9,
+     205.0,
+     300.0
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     207.5,
+     272.0,
+     232.9,
+     300.8
+    ]
+   },
+   {
+    "cat": "sink",
+    "cat_id": 71,
+    "xyxy": [
+     170.8,
+     384.8,
+     348.4,
+     413.7
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     202.5,
+     359.6,
+     217.0,
+     393.3
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     312.3,
+     343.7,
+     322.7,
+     356.2
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     315.7,
+     344.1,
+     326.8,
+     358.1
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     322.8,
+     343.6,
+     333.5,
+     355.4
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     325.1,
+     350.7,
+     337.1,
+     364.0
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     320.8,
+     350.6,
+     331.4,
+     363.1
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     315.1,
+     364.5,
+     324.4,
+     377.1
+    ]
+   },
+   {
+    "cat": "oven",
+    "cat_id": 69,
+    "xyxy": [
+     0.0,
+     351.7,
+     172.2,
+     637.6
+    ]
+   },
+   {
+    "cat": "microwave",
+    "cat_id": 68,
+    "xyxy": [
+     358.3,
+     350.5,
+     408.4,
+     394.4
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     318.8,
+     364.8,
+     327.3,
+     376.4
+    ]
+   },
+   {
+    "cat": "knife",
+    "cat_id": 43,
+    "xyxy": [
+     321.3,
+     363.9,
+     334.2,
+     375.9
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000293474.jpg",
+  "image_id": 293474,
+  "width": 500,
+  "height": 333,
+  "n_obj": 6,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0318,
+  "smallest_frac": 0.00048,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "fire hydrant": 1,
+   "book": 5
+  },
+  "gt_objects": [
+   {
+    "cat": "fire hydrant",
+    "cat_id": 10,
+    "xyxy": [
+     211.6,
+     149.8,
+     289.8,
+     275.0
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     379.9,
+     28.4,
+     391.6,
+     52.3
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     345.5,
+     27.1,
+     353.2,
+     43.5
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     351.1,
+     27.9,
+     361.1,
+     52.2
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     353.4,
+     28.0,
+     385.6,
+     52.5
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     385.4,
+     38.3,
+     396.1,
+     54.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000327617.jpg",
+  "image_id": 327617,
+  "width": 379,
+  "height": 640,
+  "n_obj": 2,
+  "n_person": 1,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.2713,
+  "smallest_frac": 0.03097,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "person": 1,
+   "tennis racket": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     63.3,
+     106.4,
+     251.7,
+     629.9
+    ]
+   },
+   {
+    "cat": "tennis racket",
+    "cat_id": 38,
+    "xyxy": [
+     144.7,
+     300.0,
+     240.4,
+     509.9
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000333745.jpg",
+  "image_id": 333745,
+  "width": 427,
+  "height": 640,
+  "n_obj": 11,
+  "n_person": 1,
+  "n_distinct_cat": 5,
+  "biggest_frac": 0.4771,
+  "smallest_frac": 0.0015,
+  "tags": [
+   "cluttered",
+   "tiny"
+  ],
+  "gt_categories": {
+   "umbrella": 2,
+   "bus": 1,
+   "person": 1,
+   "handbag": 1,
+   "chair": 6
+  },
+  "gt_objects": [
+   {
+    "cat": "umbrella",
+    "cat_id": 25,
+    "xyxy": [
+     40.1,
+     88.9,
+     277.8,
+     146.2
+    ]
+   },
+   {
+    "cat": "umbrella",
+    "cat_id": 25,
+    "xyxy": [
+     1.0,
+     62.0,
+     98.2,
+     139.0
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     0.0,
+     0.0,
+     427.0,
+     447.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     54.5,
+     144.3,
+     192.3,
+     503.2
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     157.4,
+     246.6,
+     183.1,
+     286.6
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     199.3,
+     35.6,
+     256.2,
+     124.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     150.4,
+     33.7,
+     206.8,
+     95.2
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     97.3,
+     42.1,
+     158.6,
+     95.7
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     385.6,
+     105.1,
+     407.1,
+     138.3
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     279.0,
+     104.9,
+     331.5,
+     138.6
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     329.2,
+     104.1,
+     390.2,
+     139.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000343149.jpg",
+  "image_id": 343149,
+  "width": 480,
+  "height": 640,
+  "n_obj": 6,
+  "n_person": 4,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.0135,
+  "smallest_frac": 0.00314,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "clock": 1,
+   "person": 4,
+   "cell phone": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "clock",
+    "cat_id": 74,
+    "xyxy": [
+     277.8,
+     136.2,
+     341.1,
+     207.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     487.8,
+     22.5,
+     618.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     260.0,
+     465.5,
+     301.7,
+     564.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     428.6,
+     446.7,
+     479.4,
+     593.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     50.1,
+     474.8,
+     101.4,
+     623.8
+    ]
+   },
+   {
+    "cat": "cell phone",
+    "cat_id": 67,
+    "xyxy": [
+     5.0,
+     471.6,
+     33.4,
+     518.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000344029.jpg",
+  "image_id": 344029,
+  "width": 640,
+  "height": 480,
+  "n_obj": 12,
+  "n_person": 6,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.3892,
+  "smallest_frac": 0.0002,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "car": 3,
+   "bus": 2,
+   "person": 6,
+   "tie": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     27.4,
+     226.7,
+     47.5,
+     267.0
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     1.4,
+     223.7,
+     40.0,
+     271.0
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     92.0,
+     112.2,
+     595.0,
+     404.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     188.4,
+     241.8,
+     210.4,
+     267.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     212.6,
+     243.9,
+     227.6,
+     257.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     257.9,
+     220.4,
+     296.6,
+     272.5
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     376.1,
+     227.1,
+     381.5,
+     250.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     183.3,
+     231.8,
+     195.1,
+     254.1
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     40.6,
+     228.9,
+     68.5,
+     264.5
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     39.6,
+     214.2,
+     95.8,
+     248.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     241.3,
+     250.3,
+     251.9,
+     267.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     345.4,
+     199.7,
+     415.5,
+     265.6
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000365095.jpg",
+  "image_id": 365095,
+  "width": 640,
+  "height": 427,
+  "n_obj": 2,
+  "n_person": 1,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0451,
+  "smallest_frac": 0.00221,
+  "tags": [
+   "tiny"
+  ],
+  "gt_categories": {
+   "sports ball": 1,
+   "person": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     485.0,
+     232.1,
+     519.3,
+     260.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     352.1,
+     73.8,
+     534.5,
+     271.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000366199.jpg",
+  "image_id": 366199,
+  "width": 640,
+  "height": 427,
+  "n_obj": 2,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.3773,
+  "smallest_frac": 0.03683,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "cat": 1,
+   "bed": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "cat",
+    "cat_id": 15,
+    "xyxy": [
+     237.0,
+     171.8,
+     414.5,
+     252.4
+    ]
+   },
+   {
+    "cat": "bed",
+    "cat_id": 59,
+    "xyxy": [
+     1.0,
+     221.1,
+     638.6,
+     412.6
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000374545.jpg",
+  "image_id": 374545,
+  "width": 549,
+  "height": 640,
+  "n_obj": 16,
+  "n_person": 14,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.0027,
+  "smallest_frac": 0.0001,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 14,
+   "bicycle": 1,
+   "kite": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     247.9,
+     566.3,
+     273.4,
+     603.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     174.4,
+     521.5,
+     187.8,
+     557.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     208.1,
+     527.9,
+     225.4,
+     562.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     168.5,
+     526.4,
+     175.1,
+     543.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     521.7,
+     546.3,
+     544.7,
+     581.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     126.5,
+     531.1,
+     134.6,
+     544.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     479.1,
+     583.1,
+     497.6,
+     614.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     45.1,
+     533.0,
+     54.9,
+     559.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     116.2,
+     531.8,
+     120.6,
+     543.6
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     471.4,
+     590.9,
+     506.3,
+     623.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     61.7,
+     531.2,
+     72.2,
+     557.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     287.9,
+     547.2,
+     297.2,
+     560.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     144.7,
+     531.3,
+     154.6,
+     543.3
+    ]
+   },
+   {
+    "cat": "kite",
+    "cat_id": 33,
+    "xyxy": [
+     177.1,
+     265.9,
+     216.7,
+     283.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     54.0,
+     532.2,
+     61.7,
+     557.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     12.0,
+     524.0,
+     393.0,
+     557.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000376307.jpg",
+  "image_id": 376307,
+  "width": 375,
+  "height": 500,
+  "n_obj": 27,
+  "n_person": 3,
+  "n_distinct_cat": 8,
+  "biggest_frac": 0.101,
+  "smallest_frac": 0.00077,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "chair": 1,
+   "person": 3,
+   "apple": 4,
+   "orange": 2,
+   "banana": 13,
+   "dining table": 1,
+   "cup": 1,
+   "carrot": 2
+  },
+  "gt_objects": [
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     3.4,
+     224.7,
+     69.2,
+     293.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     139.6,
+     190.1,
+     199.1,
+     269.5
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     109.4,
+     306.7,
+     142.2,
+     343.5
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     190.5,
+     303.7,
+     229.4,
+     340.6
+    ]
+   },
+   {
+    "cat": "orange",
+    "cat_id": 49,
+    "xyxy": [
+     99.7,
+     263.1,
+     142.0,
+     292.8
+    ]
+   },
+   {
+    "cat": "orange",
+    "cat_id": 49,
+    "xyxy": [
+     175.8,
+     227.1,
+     207.7,
+     258.8
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     11.5,
+     309.4,
+     39.1,
+     328.7
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     69.5,
+     341.6,
+     130.8,
+     412.6
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     219.5,
+     370.1,
+     248.1,
+     424.6
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     237.2,
+     370.9,
+     297.3,
+     427.2
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     40.9,
+     302.5,
+     78.1,
+     333.6
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     51.1,
+     332.7,
+     121.0,
+     390.6
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     156.0,
+     324.8,
+     190.9,
+     380.3
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     184.0,
+     369.5,
+     220.2,
+     453.6
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     255.5,
+     355.5,
+     336.0,
+     439.4
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     241.5,
+     384.8,
+     268.6,
+     434.8
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     208.0,
+     386.9,
+     240.7,
+     453.8
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     165.8,
+     349.0,
+     190.0,
+     399.9
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     73.7,
+     289.0,
+     101.2,
+     311.3
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     0.0,
+     279.5,
+     361.6,
+     500.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     247.0,
+     148.4,
+     375.0,
+     421.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     195.8,
+     153.4,
+     265.9,
+     250.3
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     316.9,
+     443.9,
+     354.0,
+     484.7
+    ]
+   },
+   {
+    "cat": "carrot",
+    "cat_id": 51,
+    "xyxy": [
+     151.4,
+     299.0,
+     201.7,
+     338.4
+    ]
+   },
+   {
+    "cat": "carrot",
+    "cat_id": 51,
+    "xyxy": [
+     31.0,
+     292.2,
+     51.1,
+     311.5
+    ]
+   },
+   {
+    "cat": "banana",
+    "cat_id": 46,
+    "xyxy": [
+     128.6,
+     326.6,
+     169.4,
+     386.4
+    ]
+   },
+   {
+    "cat": "apple",
+    "cat_id": 47,
+    "xyxy": [
+     136.8,
+     287.2,
+     170.9,
+     325.5
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000401991.jpg",
+  "image_id": 401991,
+  "width": 640,
+  "height": 379,
+  "n_obj": 4,
+  "n_person": 0,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.7247,
+  "smallest_frac": 0.06197,
+  "tags": [
+   "moderate"
+  ],
+  "gt_categories": {
+   "dog": 2,
+   "cat": 1,
+   "bed": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "dog",
+    "cat_id": 16,
+    "xyxy": [
+     190.7,
+     130.5,
+     578.0,
+     353.6
+    ]
+   },
+   {
+    "cat": "cat",
+    "cat_id": 15,
+    "xyxy": [
+     26.9,
+     37.2,
+     218.1,
+     140.1
+    ]
+   },
+   {
+    "cat": "bed",
+    "cat_id": 59,
+    "xyxy": [
+     1.0,
+     0.0,
+     638.8,
+     379.0
+    ]
+   },
+   {
+    "cat": "dog",
+    "cat_id": 16,
+    "xyxy": [
+     27.0,
+     37.2,
+     217.1,
+     147.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000410650.jpg",
+  "image_id": 410650,
+  "width": 640,
+  "height": 480,
+  "n_obj": 30,
+  "n_person": 14,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.1356,
+  "smallest_frac": 0.0002,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "sports ball": 1,
+   "chair": 14,
+   "tennis racket": 1,
+   "person": 14
+  },
+  "gt_objects": [
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     303.8,
+     19.6,
+     312.7,
+     28.6
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     493.7,
+     94.1,
+     530.1,
+     114.1
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     557.8,
+     130.7,
+     586.4,
+     146.5
+    ]
+   },
+   {
+    "cat": "tennis racket",
+    "cat_id": 38,
+    "xyxy": [
+     179.7,
+     125.8,
+     233.8,
+     177.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     171.0,
+     113.1,
+     260.8,
+     381.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     73.2,
+     141.1,
+     122.5,
+     182.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     175.4,
+     144.1,
+     205.6,
+     181.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     116.8,
+     103.5,
+     148.3,
+     154.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     171.6,
+     108.3,
+     202.5,
+     153.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     169.7,
+     89.2,
+     205.3,
+     140.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     201.8,
+     108.2,
+     235.5,
+     143.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     187.8,
+     63.2,
+     241.3,
+     142.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     315.0,
+     100.3,
+     349.5,
+     156.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     437.1,
+     125.6,
+     471.6,
+     156.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     160.4,
+     45.9,
+     182.8,
+     81.8
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     539.6,
+     151.0,
+     566.9,
+     170.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     355.5,
+     110.7,
+     384.7,
+     132.8
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     570.3,
+     150.1,
+     601.7,
+     170.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     600.0,
+     151.2,
+     629.4,
+     169.2
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     585.8,
+     129.5,
+     615.8,
+     159.6
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     518.9,
+     93.2,
+     549.6,
+     113.1
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     480.5,
+     76.1,
+     507.7,
+     105.7
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     530.5,
+     75.4,
+     561.0,
+     94.2
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     412.1,
+     112.0,
+     440.5,
+     131.0
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     556.9,
+     75.7,
+     580.0,
+     90.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     103.5,
+     48.0,
+     135.8,
+     97.4
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     390.7,
+     38.5,
+     415.0,
+     43.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     121.1,
+     143.6,
+     150.4,
+     181.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     1.0,
+     2.0,
+     632.0,
+     168.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     5.0,
+     0.0,
+     639.0,
+     178.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000410880.jpg",
+  "image_id": 410880,
+  "width": 500,
+  "height": 375,
+  "n_obj": 10,
+  "n_person": 1,
+  "n_distinct_cat": 6,
+  "biggest_frac": 0.21,
+  "smallest_frac": 0.0008,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "bench": 1,
+   "teddy bear": 1,
+   "person": 1,
+   "car": 3,
+   "sports ball": 2,
+   "chair": 2
+  },
+  "gt_objects": [
+   {
+    "cat": "bench",
+    "cat_id": 13,
+    "xyxy": [
+     0.8,
+     203.5,
+     77.4,
+     369.1
+    ]
+   },
+   {
+    "cat": "teddy bear",
+    "cat_id": 77,
+    "xyxy": [
+     88.5,
+     75.8,
+     320.2,
+     374.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     291.4,
+     30.8,
+     316.7,
+     127.7
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     266.6,
+     62.9,
+     298.0,
+     86.1
+    ]
+   },
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     125.2,
+     44.3,
+     159.8,
+     82.5
+    ]
+   },
+   {
+    "cat": "sports ball",
+    "cat_id": 32,
+    "xyxy": [
+     84.3,
+     40.0,
+     119.8,
+     76.0
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     375.4,
+     66.5,
+     389.4,
+     80.4
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     102.4,
+     65.6,
+     139.5,
+     100.5
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     303.1,
+     184.4,
+     314.2,
+     212.7
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     155.6,
+     220.4,
+     310.2,
+     350.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000420472.jpg",
+  "image_id": 420472,
+  "width": 640,
+  "height": 373,
+  "n_obj": 2,
+  "n_person": 0,
+  "n_distinct_cat": 1,
+  "biggest_frac": 0.1329,
+  "smallest_frac": 0.08849,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "giraffe": 2
+  },
+  "gt_objects": [
+   {
+    "cat": "giraffe",
+    "cat_id": 23,
+    "xyxy": [
+     331.0,
+     209.6,
+     640.0,
+     369.2
+    ]
+   },
+   {
+    "cat": "giraffe",
+    "cat_id": 23,
+    "xyxy": [
+     4.2,
+     47.8,
+     312.6,
+     368.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000435206.jpg",
+  "image_id": 435206,
+  "width": 640,
+  "height": 427,
+  "n_obj": 15,
+  "n_person": 3,
+  "n_distinct_cat": 5,
+  "biggest_frac": 0.0055,
+  "smallest_frac": 0.00012,
+  "tags": [
+   "cluttered",
+   "tiny"
+  ],
+  "gt_categories": {
+   "sheep": 1,
+   "cow": 9,
+   "boat": 1,
+   "person": 3,
+   "elephant": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "sheep",
+    "cat_id": 18,
+    "xyxy": [
+     382.9,
+     167.5,
+     387.9,
+     179.0
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     301.7,
+     157.3,
+     329.4,
+     184.1
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     426.6,
+     147.2,
+     439.9,
+     166.2
+    ]
+   },
+   {
+    "cat": "boat",
+    "cat_id": 8,
+    "xyxy": [
+     206.0,
+     159.9,
+     261.0,
+     169.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     424.4,
+     199.7,
+     452.9,
+     275.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     344.0,
+     195.9,
+     370.4,
+     241.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     302.7,
+     187.4,
+     320.4,
+     238.7
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     338.6,
+     146.5,
+     361.5,
+     163.1
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     352.7,
+     137.2,
+     366.1,
+     146.3
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     365.8,
+     135.3,
+     382.5,
+     145.5
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     316.6,
+     146.1,
+     339.2,
+     156.4
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     449.9,
+     144.2,
+     459.5,
+     149.2
+    ]
+   },
+   {
+    "cat": "elephant",
+    "cat_id": 20,
+    "xyxy": [
+     238.7,
+     147.9,
+     256.6,
+     159.8
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     294.6,
+     142.1,
+     304.8,
+     157.1
+    ]
+   },
+   {
+    "cat": "cow",
+    "cat_id": 19,
+    "xyxy": [
+     239.2,
+     148.4,
+     256.1,
+     160.3
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000445846.jpg",
+  "image_id": 445846,
+  "width": 640,
+  "height": 427,
+  "n_obj": 4,
+  "n_person": 0,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.0688,
+  "smallest_frac": 0.00153,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "refrigerator": 1,
+   "oven": 1,
+   "sink": 1,
+   "microwave": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "refrigerator",
+    "cat_id": 72,
+    "xyxy": [
+     568.0,
+     119.0,
+     638.1,
+     422.3
+    ]
+   },
+   {
+    "cat": "oven",
+    "cat_id": 69,
+    "xyxy": [
+     62.0,
+     252.8,
+     164.9,
+     408.3
+    ]
+   },
+   {
+    "cat": "sink",
+    "cat_id": 71,
+    "xyxy": [
+     296.2,
+     266.6,
+     395.9,
+     271.8
+    ]
+   },
+   {
+    "cat": "microwave",
+    "cat_id": 68,
+    "xyxy": [
+     64.4,
+     170.1,
+     93.5,
+     214.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000455937.jpg",
+  "image_id": 455937,
+  "width": 640,
+  "height": 480,
+  "n_obj": 14,
+  "n_person": 1,
+  "n_distinct_cat": 11,
+  "biggest_frac": 0.141,
+  "smallest_frac": 7e-05,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "tv": 1,
+   "couch": 2,
+   "person": 1,
+   "laptop": 1,
+   "book": 2,
+   "suitcase": 1,
+   "cup": 1,
+   "chair": 2,
+   "remote": 1,
+   "clock": 1,
+   "handbag": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     331.5,
+     102.2,
+     468.2,
+     205.5
+    ]
+   },
+   {
+    "cat": "couch",
+    "cat_id": 57,
+    "xyxy": [
+     342.7,
+     287.8,
+     585.3,
+     474.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     119.7,
+     148.8,
+     254.6,
+     357.0
+    ]
+   },
+   {
+    "cat": "laptop",
+    "cat_id": 63,
+    "xyxy": [
+     102.3,
+     176.4,
+     151.4,
+     215.5
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     222.1,
+     191.6,
+     296.8,
+     241.7
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     491.8,
+     237.4,
+     540.1,
+     276.1
+    ]
+   },
+   {
+    "cat": "suitcase",
+    "cat_id": 28,
+    "xyxy": [
+     79.1,
+     315.9,
+     164.2,
+     401.8
+    ]
+   },
+   {
+    "cat": "cup",
+    "cat_id": 41,
+    "xyxy": [
+     63.8,
+     204.2,
+     77.3,
+     225.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     333.4,
+     276.4,
+     583.6,
+     480.0
+    ]
+   },
+   {
+    "cat": "couch",
+    "cat_id": 57,
+    "xyxy": [
+     30.2,
+     215.7,
+     129.4,
+     274.0
+    ]
+   },
+   {
+    "cat": "remote",
+    "cat_id": 65,
+    "xyxy": [
+     244.8,
+     227.4,
+     251.3,
+     233.5
+    ]
+   },
+   {
+    "cat": "clock",
+    "cat_id": 74,
+    "xyxy": [
+     599.2,
+     9.3,
+     619.4,
+     37.1
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     58.2,
+     316.1,
+     184.2,
+     424.9
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     0.0,
+     200.9,
+     180.6,
+     368.9
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000472678.jpg",
+  "image_id": 472678,
+  "width": 640,
+  "height": 480,
+  "n_obj": 14,
+  "n_person": 4,
+  "n_distinct_cat": 9,
+  "biggest_frac": 0.0746,
+  "smallest_frac": 0.00021,
+  "tags": [
+   "cluttered",
+   "tiny",
+   "diverse"
+  ],
+  "gt_categories": {
+   "tv": 2,
+   "bottle": 1,
+   "chair": 1,
+   "keyboard": 1,
+   "mouse": 1,
+   "cell phone": 1,
+   "book": 2,
+   "person": 4,
+   "remote": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     140.6,
+     146.8,
+     319.7,
+     287.8
+    ]
+   },
+   {
+    "cat": "tv",
+    "cat_id": 62,
+    "xyxy": [
+     305.5,
+     153.4,
+     479.0,
+     290.4
+    ]
+   },
+   {
+    "cat": "bottle",
+    "cat_id": 39,
+    "xyxy": [
+     125.8,
+     286.0,
+     154.6,
+     369.7
+    ]
+   },
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     594.6,
+     366.4,
+     639.0,
+     473.8
+    ]
+   },
+   {
+    "cat": "keyboard",
+    "cat_id": 66,
+    "xyxy": [
+     150.8,
+     332.8,
+     309.5,
+     358.4
+    ]
+   },
+   {
+    "cat": "mouse",
+    "cat_id": 64,
+    "xyxy": [
+     495.1,
+     375.3,
+     534.9,
+     402.1
+    ]
+   },
+   {
+    "cat": "cell phone",
+    "cat_id": 67,
+    "xyxy": [
+     225.2,
+     372.1,
+     260.9,
+     388.6
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     238.1,
+     355.9,
+     335.6,
+     395.2
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     108.9,
+     359.0,
+     351.1,
+     413.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     223.6,
+     245.1,
+     234.7,
+     255.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     240.7,
+     244.8,
+     251.8,
+     256.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     244.1,
+     208.2,
+     254.8,
+     219.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     243.9,
+     190.6,
+     255.6,
+     201.6
+    ]
+   },
+   {
+    "cat": "remote",
+    "cat_id": 65,
+    "xyxy": [
+     224.2,
+     372.4,
+     259.8,
+     387.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000473237.jpg",
+  "image_id": 473237,
+  "width": 640,
+  "height": 426,
+  "n_obj": 3,
+  "n_person": 1,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.507,
+  "smallest_frac": 0.04221,
+  "tags": [
+   "easy"
+  ],
+  "gt_categories": {
+   "chair": 1,
+   "person": 1,
+   "pizza": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     417.3,
+     179.8,
+     580.4,
+     347.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     48.8,
+     0.0,
+     619.4,
+     420.3
+    ]
+   },
+   {
+    "cat": "pizza",
+    "cat_id": 53,
+    "xyxy": [
+     128.3,
+     265.2,
+     354.2,
+     385.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000484029.jpg",
+  "image_id": 484029,
+  "width": 480,
+  "height": 640,
+  "n_obj": 8,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0718,
+  "smallest_frac": 0.00076,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "stop sign": 2,
+   "car": 6
+  },
+  "gt_objects": [
+   {
+    "cat": "stop sign",
+    "cat_id": 11,
+    "xyxy": [
+     0.0,
+     159.1,
+     156.1,
+     336.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     252.2,
+     512.3,
+     305.0,
+     542.4
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     290.8,
+     508.3,
+     324.9,
+     538.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     225.0,
+     504.3,
+     262.7,
+     523.8
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     370.1,
+     511.2,
+     389.2,
+     530.1
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     340.1,
+     512.3,
+     376.1,
+     532.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     397.8,
+     513.9,
+     408.9,
+     546.6
+    ]
+   },
+   {
+    "cat": "stop sign",
+    "cat_id": 11,
+    "xyxy": [
+     117.8,
+     445.9,
+     140.4,
+     468.4
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000489842.jpg",
+  "image_id": 489842,
+  "width": 640,
+  "height": 566,
+  "n_obj": 22,
+  "n_person": 14,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.3809,
+  "smallest_frac": 0.00025,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "vase": 1,
+   "person": 14,
+   "tie": 7
+  },
+  "gt_objects": [
+   {
+    "cat": "vase",
+    "cat_id": 75,
+    "xyxy": [
+     49.5,
+     26.1,
+     91.1,
+     109.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     413.4,
+     337.1,
+     567.3,
+     566.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     344.2,
+     93.9,
+     398.2,
+     184.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     243.2,
+     38.1,
+     324.4,
+     167.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     283.6,
+     369.7,
+     450.3,
+     556.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     146.3,
+     386.7,
+     296.4,
+     559.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     114.7,
+     123.6,
+     205.9,
+     242.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     196.8,
+     128.4,
+     289.6,
+     254.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     250.3,
+     116.5,
+     299.6,
+     206.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     317.1,
+     121.0,
+     367.6,
+     174.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     119.1,
+     221.9,
+     215.6,
+     548.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     7.6,
+     204.8,
+     139.9,
+     559.6
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     289.4,
+     216.5,
+     408.9,
+     450.9
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     144.2,
+     74.8,
+     167.7,
+     124.8
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     197.1,
+     77.4,
+     215.7,
+     109.2
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     278.6,
+     103.3,
+     291.0,
+     121.4
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     454.9,
+     181.2,
+     467.4,
+     200.9
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     348.9,
+     91.1,
+     358.3,
+     116.0
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     470.4,
+     266.6,
+     497.1,
+     336.5
+    ]
+   },
+   {
+    "cat": "tie",
+    "cat_id": 27,
+    "xyxy": [
+     423.3,
+     287.0,
+     440.8,
+     327.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     532.2,
+     372.8,
+     640.0,
+     560.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     19.0,
+     5.0,
+     620.0,
+     532.0
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000492077.jpg",
+  "image_id": 492077,
+  "width": 640,
+  "height": 480,
+  "n_obj": 26,
+  "n_person": 11,
+  "n_distinct_cat": 5,
+  "biggest_frac": 0.1447,
+  "smallest_frac": 9e-05,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "car": 4,
+   "bus": 1,
+   "bicycle": 4,
+   "traffic light": 6,
+   "person": 11
+  },
+  "gt_objects": [
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     357.5,
+     181.6,
+     368.8,
+     187.5
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     356.7,
+     179.1,
+     367.8,
+     184.4
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     323.1,
+     177.1,
+     342.2,
+     198.4
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     0.0,
+     0.0,
+     183.8,
+     250.1
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     186.5,
+     292.0,
+     269.1,
+     457.9
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     266.7,
+     239.3,
+     300.9,
+     333.9
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     274.8,
+     0.2,
+     305.4,
+     33.7
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     441.7,
+     80.0,
+     458.8,
+     115.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     485.4,
+     167.0,
+     514.6,
+     225.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     173.9,
+     157.1,
+     276.0,
+     445.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     247.9,
+     158.5,
+     311.9,
+     316.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     318.7,
+     178.6,
+     336.7,
+     235.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     295.0,
+     169.5,
+     329.7,
+     295.8
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     316.9,
+     244.5,
+     323.4,
+     268.0
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     346.9,
+     182.5,
+     356.2,
+     188.0
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     408.9,
+     124.0,
+     416.0,
+     138.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     1.1,
+     112.2,
+     204.9,
+     478.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     504.9,
+     170.7,
+     514.4,
+     191.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     512.1,
+     168.4,
+     521.9,
+     194.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     466.3,
+     171.4,
+     472.7,
+     188.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     437.6,
+     179.8,
+     443.0,
+     195.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     512.6,
+     172.4,
+     516.5,
+     185.2
+    ]
+   },
+   {
+    "cat": "bicycle",
+    "cat_id": 1,
+    "xyxy": [
+     45.9,
+     411.4,
+     95.2,
+     480.0
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     225.5,
+     133.9,
+     235.4,
+     149.2
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     466.1,
+     149.5,
+     472.5,
+     156.6
+    ]
+   },
+   {
+    "cat": "traffic light",
+    "cat_id": 9,
+    "xyxy": [
+     365.2,
+     162.7,
+     370.1,
+     169.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000505789.jpg",
+  "image_id": 505789,
+  "width": 480,
+  "height": 640,
+  "n_obj": 11,
+  "n_person": 8,
+  "n_distinct_cat": 4,
+  "biggest_frac": 0.0533,
+  "smallest_frac": 0.00083,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "clock": 1,
+   "person": 8,
+   "handbag": 1,
+   "potted plant": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "clock",
+    "cat_id": 74,
+    "xyxy": [
+     272.7,
+     61.6,
+     300.3,
+     99.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     118.1,
+     345.9,
+     190.9,
+     584.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     181.2,
+     377.8,
+     292.0,
+     629.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     200.2,
+     363.4,
+     219.9,
+     393.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     258.8,
+     367.9,
+     297.3,
+     495.7
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     175.3,
+     373.6,
+     202.4,
+     413.8
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     316.4,
+     378.8,
+     345.8,
+     470.8
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     284.4,
+     398.3,
+     299.1,
+     428.2
+    ]
+   },
+   {
+    "cat": "potted plant",
+    "cat_id": 58,
+    "xyxy": [
+     354.5,
+     477.1,
+     480.0,
+     640.0
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     334.9,
+     363.8,
+     378.4,
+     510.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     321.1,
+     390.1,
+     339.5,
+     439.2
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000523782.jpg",
+  "image_id": 523782,
+  "width": 640,
+  "height": 480,
+  "n_obj": 3,
+  "n_person": 0,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.7069,
+  "smallest_frac": 0.00205,
+  "tags": [
+   "easy",
+   "tiny"
+  ],
+  "gt_categories": {
+   "bird": 1,
+   "truck": 2
+  },
+  "gt_objects": [
+   {
+    "cat": "bird",
+    "cat_id": 14,
+    "xyxy": [
+     260.3,
+     223.5,
+     327.8,
+     244.5
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     207.9,
+     0.6,
+     640.0,
+     185.9
+    ]
+   },
+   {
+    "cat": "truck",
+    "cat_id": 7,
+    "xyxy": [
+     3.6,
+     30.4,
+     640.0,
+     472.5
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000531036.jpg",
+  "image_id": 531036,
+  "width": 480,
+  "height": 640,
+  "n_obj": 4,
+  "n_person": 1,
+  "n_distinct_cat": 3,
+  "biggest_frac": 0.2689,
+  "smallest_frac": 0.0005,
+  "tags": [
+   "moderate",
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 1,
+   "bus": 2,
+   "book": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     381.6,
+     281.0,
+     455.2,
+     465.1
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     151.3,
+     54.9,
+     477.1,
+     447.2
+    ]
+   },
+   {
+    "cat": "bus",
+    "cat_id": 5,
+    "xyxy": [
+     0.0,
+     220.2,
+     157.3,
+     406.8
+    ]
+   },
+   {
+    "cat": "book",
+    "cat_id": 73,
+    "xyxy": [
+     387.2,
+     348.5,
+     411.7,
+     360.1
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000538364.jpg",
+  "image_id": 538364,
+  "width": 640,
+  "height": 480,
+  "n_obj": 17,
+  "n_person": 10,
+  "n_distinct_cat": 5,
+  "biggest_frac": 0.1032,
+  "smallest_frac": 0.00012,
+  "tags": [
+   "cluttered",
+   "crowd",
+   "tiny"
+  ],
+  "gt_categories": {
+   "car": 4,
+   "motorcycle": 1,
+   "person": 10,
+   "bench": 1,
+   "handbag": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     519.2,
+     145.6,
+     587.4,
+     234.3
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     261.5,
+     138.4,
+     400.4,
+     268.6
+    ]
+   },
+   {
+    "cat": "motorcycle",
+    "cat_id": 3,
+    "xyxy": [
+     300.9,
+     173.7,
+     579.2,
+     390.5
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     45.3,
+     122.3,
+     84.2,
+     268.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     593.5,
+     120.9,
+     640.0,
+     339.0
+    ]
+   },
+   {
+    "cat": "bench",
+    "cat_id": 13,
+    "xyxy": [
+     102.6,
+     167.5,
+     156.0,
+     199.8
+    ]
+   },
+   {
+    "cat": "handbag",
+    "cat_id": 26,
+    "xyxy": [
+     34.3,
+     142.3,
+     62.4,
+     217.4
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     270.5,
+     127.4,
+     292.7,
+     179.9
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     356.7,
+     123.9,
+     365.5,
+     138.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     371.1,
+     127.6,
+     376.9,
+     138.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     385.1,
+     130.7,
+     393.9,
+     140.3
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     400.4,
+     128.4,
+     409.7,
+     137.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     347.8,
+     127.9,
+     354.7,
+     137.2
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     375.2,
+     140.8,
+     509.5,
+     382.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     0.0,
+     111.8,
+     43.2,
+     272.6
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     483.3,
+     143.7,
+     516.4,
+     155.9
+    ]
+   },
+   {
+    "cat": "car",
+    "cat_id": 2,
+    "xyxy": [
+     480.2,
+     155.6,
+     556.3,
+     240.7
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000578871.jpg",
+  "image_id": 578871,
+  "width": 480,
+  "height": 640,
+  "n_obj": 11,
+  "n_person": 1,
+  "n_distinct_cat": 6,
+  "biggest_frac": 0.599,
+  "smallest_frac": 0.00799,
+  "tags": [
+   "cluttered",
+   "diverse"
+  ],
+  "gt_categories": {
+   "chair": 1,
+   "dining table": 2,
+   "motorcycle": 1,
+   "person": 1,
+   "spoon": 2,
+   "bowl": 4
+  },
+  "gt_objects": [
+   {
+    "cat": "chair",
+    "cat_id": 56,
+    "xyxy": [
+     284.1,
+     166.2,
+     374.2,
+     243.7
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     1.5,
+     240.0,
+     478.1,
+     632.6
+    ]
+   },
+   {
+    "cat": "dining table",
+    "cat_id": 60,
+    "xyxy": [
+     94.6,
+     36.9,
+     389.9,
+     117.7
+    ]
+   },
+   {
+    "cat": "motorcycle",
+    "cat_id": 3,
+    "xyxy": [
+     330.4,
+     1.1,
+     396.6,
+     63.1
+    ]
+   },
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     73.2,
+     1.4,
+     289.9,
+     295.5
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     194.2,
+     500.5,
+     386.9,
+     572.4
+    ]
+   },
+   {
+    "cat": "spoon",
+    "cat_id": 44,
+    "xyxy": [
+     268.8,
+     327.1,
+     382.7,
+     398.5
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     160.3,
+     459.8,
+     385.1,
+     600.8
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     276.0,
+     222.8,
+     354.2,
+     284.5
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     170.7,
+     120.7,
+     274.0,
+     194.6
+    ]
+   },
+   {
+    "cat": "bowl",
+    "cat_id": 45,
+    "xyxy": [
+     139.5,
+     327.9,
+     336.5,
+     458.8
+    ]
+   }
+  ]
+ },
+ {
+  "file": "img_000000581062.jpg",
+  "image_id": 581062,
+  "width": 500,
+  "height": 375,
+  "n_obj": 2,
+  "n_person": 1,
+  "n_distinct_cat": 2,
+  "biggest_frac": 0.0132,
+  "smallest_frac": 0.00194,
+  "tags": [
+   "tiny"
+  ],
+  "gt_categories": {
+   "person": 1,
+   "skateboard": 1
+  },
+  "gt_objects": [
+   {
+    "cat": "person",
+    "cat_id": 0,
+    "xyxy": [
+     131.7,
+     51.3,
+     194.4,
+     164.8
+    ]
+   },
+   {
+    "cat": "skateboard",
+    "cat_id": 36,
+    "xyxy": [
+     128.8,
+     152.7,
+     178.8,
+     169.9
+    ]
+   }
+  ]
+ }
+]

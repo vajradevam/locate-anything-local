@@ -1,0 +1,28 @@
+##### BENCHMARK (verbose timings) #####
+image : data/cats_remote.jpg
+prompt: Locate the cats.
+
+============================================================
+>> CPU build   (ngl=0 --no-mmproj-offload)
+============================================================
+load: control token: 151672 '<ref>' is not marked as EOG
+load: control token: 151672 '<ref>' is not marked as EOG
+image slice encoded in 21421 ms
+<ref>Locate the cats</ref><box><13><112><494><986></box><box><541><52><1000><776></box>
+llama_perf_context_print:        load time =     866.05 ms
+llama_perf_context_print: prompt eval time =   28792.55 ms /   406 tokens (   70.92 ms per token,    14.10 tokens per second)
+llama_perf_context_print:        eval time =    1461.90 ms /    18 runs   (   81.22 ms per token,    12.31 tokens per second)
+llama_perf_context_print:       total time =   30662.05 ms /   424 tokens
+
+============================================================
+>> Vulkan build (IrisXe)   (ngl=99 )
+============================================================
+load: control token: 151672 '<ref>' is not marked as EOG
+load: control token: 151672 '<ref>' is not marked as EOG
+image slice encoded in 4469 ms
+<ref>Locate the cats</ref><box><13><112><494><986></box><box><541><52><1000><776></box>
+llama_perf_context_print:        load time =    1417.58 ms
+llama_perf_context_print: prompt eval time =    7196.73 ms /   406 tokens (   17.73 ms per token,    56.41 tokens per second)
+llama_perf_context_print:        eval time =    2273.25 ms /    18 runs   (  126.29 ms per token,     7.92 tokens per second)
+llama_perf_context_print:       total time =   10049.26 ms /   424 tokens
+

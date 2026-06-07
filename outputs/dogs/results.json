@@ -1,0 +1,7770 @@
+[
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><302><700><366><812></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     302,
+     700,
+     366,
+     812
+    ],
+    "pixels": [
+     181.2,
+     280.0,
+     219.6,
+     324.8
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000007386.jpg",
+  "timing_ms": {
+   "load_time_ms": 790.65,
+   "prompt_eval_time_ms": 16733.69,
+   "prompt_eval_time_tokens": 309,
+   "prompt_eval_time_tok_per_s": 18.47,
+   "total_time_ms": 17811.88,
+   "total_time_tokens": 321,
+   "total_time_tok_per_s": 18.02,
+   "image_encode_ms": 12108.0,
+   "wall_ms": 18986.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000007386.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000007386__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000007386__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><302><700><366><814></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     302,
+     700,
+     366,
+     814
+    ],
+    "pixels": [
+     181.2,
+     280.0,
+     219.6,
+     325.59999999999997
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000007386.jpg",
+  "timing_ms": {
+   "load_time_ms": 1154.44,
+   "prompt_eval_time_ms": 5101.28,
+   "prompt_eval_time_tokens": 309,
+   "prompt_eval_time_tok_per_s": 60.57,
+   "total_time_ms": 6741.85,
+   "total_time_tokens": 318,
+   "total_time_tok_per_s": 47.17,
+   "image_encode_ms": 3054.0,
+   "wall_ms": 8344.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000007386.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000007386__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000007386__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><241><188><645><839></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     241,
+     188,
+     645,
+     839
+    ],
+    "pixels": [
+     154.24,
+     120.32,
+     412.8,
+     536.96
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000017029.jpg",
+  "timing_ms": {
+   "load_time_ms": 839.7,
+   "prompt_eval_time_ms": 51779.54,
+   "prompt_eval_time_tokens": 544,
+   "prompt_eval_time_tok_per_s": 10.51,
+   "total_time_ms": 52780.17,
+   "total_time_tokens": 553,
+   "total_time_tok_per_s": 10.48,
+   "image_encode_ms": 41316.0,
+   "wall_ms": 54073.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000017029.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000017029__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000017029__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>the dog</ref><box><76><231><580><877></box>",
+  "detections": [
+   {
+    "label": "the dog",
+    "norm": [
+     76,
+     231,
+     580,
+     877
+    ],
+    "pixels": [
+     38.0,
+     77.15400000000001,
+     290.0,
+     292.918
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000022892.jpg",
+  "timing_ms": {
+   "load_time_ms": 926.95,
+   "prompt_eval_time_ms": 15511.85,
+   "prompt_eval_time_tokens": 231,
+   "prompt_eval_time_tok_per_s": 14.89,
+   "total_time_ms": 16632.99,
+   "total_time_tokens": 241,
+   "total_time_tok_per_s": 14.49,
+   "image_encode_ms": 10858.0,
+   "wall_ms": 18028.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000022892.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000022892__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000022892__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><360><419><728><901></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     360,
+     419,
+     728,
+     901
+    ],
+    "pixels": [
+     180.0,
+     157.125,
+     364.0,
+     337.875
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000029393.jpg",
+  "timing_ms": {
+   "load_time_ms": 883.84,
+   "prompt_eval_time_ms": 15280.41,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 16.3,
+   "total_time_ms": 16210.14,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 15.92,
+   "image_encode_ms": 10697.0,
+   "wall_ms": 17564.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000029393.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000029393__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000029393__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><166><52><450><472></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     166,
+     52,
+     450,
+     472
+    ],
+    "pixels": [
+     106.24000000000001,
+     24.959999999999997,
+     288.0,
+     226.56
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000030494.jpg",
+  "timing_ms": {
+   "load_time_ms": 856.81,
+   "prompt_eval_time_ms": 32521.29,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.48,
+   "total_time_ms": 33452.69,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.41,
+   "image_encode_ms": 25053.0,
+   "wall_ms": 34763.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000030494.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000030494__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000030494__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><212><295><811><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     212,
+     295,
+     811,
+     998
+    ],
+    "pixels": [
+     135.68,
+     125.96499999999999,
+     519.0400000000001,
+     426.146
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000052891.jpg",
+  "timing_ms": {
+   "load_time_ms": 874.85,
+   "prompt_eval_time_ms": 26996.89,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.33,
+   "total_time_ms": 27926.6,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.21,
+   "image_encode_ms": 20346.0,
+   "wall_ms": 29251.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000052891.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000052891__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000052891__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box>None</box>",
+  "detections": [],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000057760.jpg",
+  "timing_ms": {
+   "load_time_ms": 850.81,
+   "prompt_eval_time_ms": 12101.26,
+   "prompt_eval_time_tokens": 213,
+   "prompt_eval_time_tok_per_s": 17.6,
+   "total_time_ms": 12800.73,
+   "total_time_tokens": 219,
+   "total_time_tok_per_s": 17.11,
+   "image_encode_ms": 8153.0,
+   "wall_ms": 14093.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000057760.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 0,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000057760__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000057760__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><319><93><791><883></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     319,
+     93,
+     791,
+     883
+    ],
+    "pixels": [
+     204.16,
+     44.64,
+     506.24,
+     423.84000000000003
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000060835.jpg",
+  "timing_ms": {
+   "load_time_ms": 854.9,
+   "prompt_eval_time_ms": 33291.01,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.2,
+   "total_time_ms": 34290.32,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.1,
+   "image_encode_ms": 25507.0,
+   "wall_ms": 35595.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000060835.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000060835__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000060835__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><208><372><386><672></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     208,
+     372,
+     386,
+     672
+    ],
+    "pixels": [
+     133.12,
+     178.56,
+     247.04000000000002,
+     322.56
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000061108.jpg",
+  "timing_ms": {
+   "load_time_ms": 907.87,
+   "prompt_eval_time_ms": 33961.07,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.95,
+   "total_time_ms": 34928.87,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 11.88,
+   "image_encode_ms": 26156.0,
+   "wall_ms": 36322.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000061108.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000061108__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000061108__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><422><415><662><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     422,
+     415,
+     662,
+     998
+    ],
+    "pixels": [
+     270.08,
+     199.2,
+     423.68,
+     479.04
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000061471.jpg",
+  "timing_ms": {
+   "load_time_ms": 855.87,
+   "prompt_eval_time_ms": 34068.17,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.92,
+   "total_time_ms": 35044.66,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 11.84,
+   "image_encode_ms": 25954.0,
+   "wall_ms": 36358.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000061471.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000061471__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000061471__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><356><475><644><692></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     356,
+     475,
+     644,
+     692
+    ],
+    "pixels": [
+     178.0,
+     178.125,
+     322.0,
+     259.5
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000064868.jpg",
+  "timing_ms": {
+   "load_time_ms": 901.13,
+   "prompt_eval_time_ms": 15870.92,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 15.69,
+   "total_time_ms": 16860.66,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 15.3,
+   "image_encode_ms": 11144.0,
+   "wall_ms": 18233.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000064868.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000064868__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000064868__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><606><269><738><489></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     606,
+     269,
+     738,
+     489
+    ],
+    "pixels": [
+     387.84,
+     97.91600000000001,
+     472.32,
+     177.996
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000065485.jpg",
+  "timing_ms": {
+   "load_time_ms": 920.29,
+   "prompt_eval_time_ms": 25593.98,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 12.27,
+   "total_time_ms": 26728.75,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 12.08,
+   "image_encode_ms": 19665.0,
+   "wall_ms": 28144.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000065485.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000065485__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000065485__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><627><126><947><538></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     627,
+     126,
+     947,
+     538
+    ],
+    "pixels": [
+     401.28,
+     61.11,
+     606.0799999999999,
+     260.93
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000067213.jpg",
+  "timing_ms": {
+   "load_time_ms": 1038.79,
+   "prompt_eval_time_ms": 34773.24,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.68,
+   "total_time_ms": 35886.7,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 11.56,
+   "image_encode_ms": 26659.0,
+   "wall_ms": 37402.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000067213.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000067213__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000067213__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><81><767><289><980></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     81,
+     767,
+     289,
+     980
+    ],
+    "pixels": [
+     29.16,
+     490.88,
+     104.03999999999999,
+     627.2
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000068078.jpg",
+  "timing_ms": {
+   "load_time_ms": 1024.04,
+   "prompt_eval_time_ms": 22602.0,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 13.89,
+   "total_time_ms": 23600.8,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 13.69,
+   "image_encode_ms": 16737.0,
+   "wall_ms": 25099.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000068078.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000068078__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000068078__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><109><132><358><510></box><box><297><348><827><972></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     109,
+     132,
+     358,
+     510
+    ],
+    "pixels": [
+     69.76,
+     56.232,
+     229.12,
+     217.26
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     297,
+     348,
+     827,
+     972
+    ],
+    "pixels": [
+     190.07999999999998,
+     148.248,
+     529.28,
+     414.072
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000071226.jpg",
+  "timing_ms": {
+   "load_time_ms": 869.3,
+   "prompt_eval_time_ms": 27038.04,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.31,
+   "total_time_ms": 28400.01,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 13.2,
+   "image_encode_ms": 20355.0,
+   "wall_ms": 29726.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000071226.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000071226__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000071226__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><356><278><777><665></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     356,
+     278,
+     777,
+     665
+    ],
+    "pixels": [
+     227.83999999999997,
+     133.44,
+     497.28000000000003,
+     319.20000000000005
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000072813.jpg",
+  "timing_ms": {
+   "load_time_ms": 853.2,
+   "prompt_eval_time_ms": 32889.74,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.34,
+   "total_time_ms": 33826.44,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.27,
+   "image_encode_ms": 25336.0,
+   "wall_ms": 35135.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000072813.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000072813__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000072813__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><311><615><367><651></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     311,
+     615,
+     367,
+     651
+    ],
+    "pixels": [
+     199.04,
+     306.885,
+     234.88,
+     324.849
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000078565.jpg",
+  "timing_ms": {
+   "load_time_ms": 856.62,
+   "prompt_eval_time_ms": 36014.46,
+   "prompt_eval_time_tokens": 429,
+   "prompt_eval_time_tok_per_s": 11.91,
+   "total_time_ms": 36946.35,
+   "total_time_tokens": 438,
+   "total_time_tok_per_s": 11.86,
+   "image_encode_ms": 28024.0,
+   "wall_ms": 38262.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000078565.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000078565__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000078565__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><306><244><570><706></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     306,
+     244,
+     570,
+     706
+    ],
+    "pixels": [
+     195.84,
+     117.12,
+     364.79999999999995,
+     338.88
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000078823.jpg",
+  "timing_ms": {
+   "load_time_ms": 884.54,
+   "prompt_eval_time_ms": 32818.73,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.37,
+   "total_time_ms": 33754.39,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.29,
+   "image_encode_ms": 25258.0,
+   "wall_ms": 35110.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000078823.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000078823__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000078823__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><169><688><311><802></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     169,
+     688,
+     311,
+     802
+    ],
+    "pixels": [
+     108.16000000000001,
+     293.08799999999997,
+     199.04,
+     341.65200000000004
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000079229.jpg",
+  "timing_ms": {
+   "load_time_ms": 940.11,
+   "prompt_eval_time_ms": 28711.71,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 12.54,
+   "total_time_ms": 29691.97,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 12.43,
+   "image_encode_ms": 21762.0,
+   "wall_ms": 31112.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000079229.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000079229__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000079229__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><477><562><681><841></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     477,
+     562,
+     681,
+     841
+    ],
+    "pixels": [
+     204.15599999999998,
+     359.68000000000006,
+     291.468,
+     538.24
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000080153.jpg",
+  "timing_ms": {
+   "load_time_ms": 893.95,
+   "prompt_eval_time_ms": 28170.52,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 12.78,
+   "total_time_ms": 29382.32,
+   "total_time_tokens": 372,
+   "total_time_tok_per_s": 12.66,
+   "image_encode_ms": 20871.0,
+   "wall_ms": 30772.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000080153.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000080153__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000080153__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><50><267><305><521></box><box><362><314><772><953></box><box><734><161><939><302></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     50,
+     267,
+     305,
+     521
+    ],
+    "pixels": [
+     32.0,
+     128.16,
+     195.2,
+     250.08
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     362,
+     314,
+     772,
+     953
+    ],
+    "pixels": [
+     231.68,
+     150.72,
+     494.08000000000004,
+     457.44
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     734,
+     161,
+     939,
+     302
+    ],
+    "pixels": [
+     469.76,
+     77.28,
+     600.9599999999999,
+     144.96
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000081766.jpg",
+  "timing_ms": {
+   "load_time_ms": 929.27,
+   "prompt_eval_time_ms": 38321.15,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 10.59,
+   "total_time_ms": 40901.82,
+   "total_time_tokens": 430,
+   "total_time_tok_per_s": 10.51,
+   "image_encode_ms": 29232.0,
+   "wall_ms": 42405.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000081766.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000081766__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000081766__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><484><793><584><904></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     484,
+     793,
+     584,
+     904
+    ],
+    "pixels": [
+     242.0,
+     296.582,
+     292.0,
+     338.096
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000088951.jpg",
+  "timing_ms": {
+   "load_time_ms": 1089.38,
+   "prompt_eval_time_ms": 16463.18,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 15.12,
+   "total_time_ms": 17637.09,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 14.63,
+   "image_encode_ms": 11605.0,
+   "wall_ms": 19305.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000088951.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000088951__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000088951__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><294><57><598><654></box><box><510><152><838><694></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     294,
+     57,
+     598,
+     654
+    ],
+    "pixels": [
+     147.0,
+     16.017,
+     299.0,
+     183.774
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     510,
+     152,
+     838,
+     694
+    ],
+    "pixels": [
+     255.0,
+     42.711999999999996,
+     419.0,
+     195.01399999999998
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000089880.jpg",
+  "timing_ms": {
+   "load_time_ms": 946.87,
+   "prompt_eval_time_ms": 11055.83,
+   "prompt_eval_time_tokens": 195,
+   "prompt_eval_time_tok_per_s": 17.64,
+   "total_time_ms": 12620.18,
+   "total_time_tokens": 213,
+   "total_time_tok_per_s": 16.88,
+   "image_encode_ms": 7445.0,
+   "wall_ms": 14033.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000089880.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000089880__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000089880__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><216><420><512><684></box><box><341><444><770><764></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     216,
+     420,
+     512,
+     684
+    ],
+    "pixels": [
+     138.24,
+     201.6,
+     327.68,
+     328.32000000000005
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     444,
+     770,
+     764
+    ],
+    "pixels": [
+     218.24,
+     213.12,
+     492.8,
+     366.72
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000090003.jpg",
+  "timing_ms": {
+   "load_time_ms": 921.62,
+   "prompt_eval_time_ms": 33375.1,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.16,
+   "total_time_ms": 34774.35,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 12.11,
+   "image_encode_ms": 25792.0,
+   "wall_ms": 36214.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000090003.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000090003__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000090003__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><439><330><917></box><box><312><455><525><775></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     439,
+     330,
+     917
+    ],
+    "pixels": [
+     0.0,
+     280.96,
+     158.4,
+     586.88
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     312,
+     455,
+     525,
+     775
+    ],
+    "pixels": [
+     149.76,
+     291.2,
+     252.0,
+     496.0
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000107226.jpg",
+  "timing_ms": {
+   "load_time_ms": 1074.68,
+   "prompt_eval_time_ms": 36160.23,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.23,
+   "total_time_ms": 37725.92,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 11.16,
+   "image_encode_ms": 27090.0,
+   "wall_ms": 39466.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000107226.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000107226__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000107226__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><345><265><598><946></box><box><698><15><902><398></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     345,
+     265,
+     598,
+     946
+    ],
+    "pixels": [
+     220.79999999999998,
+     113.42,
+     382.71999999999997,
+     404.888
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     698,
+     15,
+     902,
+     398
+    ],
+    "pixels": [
+     446.71999999999997,
+     6.42,
+     577.28,
+     170.34400000000002
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000125405.jpg",
+  "timing_ms": {
+   "load_time_ms": 892.77,
+   "prompt_eval_time_ms": 28391.83,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 12.68,
+   "total_time_ms": 29941.71,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 12.52,
+   "image_encode_ms": 21493.0,
+   "wall_ms": 31351.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000125405.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000125405__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000125405__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><97><678><194><747></box><box><623><705><680><762></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     97,
+     678,
+     194,
+     747
+    ],
+    "pixels": [
+     62.08,
+     325.44,
+     124.16,
+     358.56
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     623,
+     705,
+     680,
+     762
+    ],
+    "pixels": [
+     398.72,
+     338.4,
+     435.20000000000005,
+     365.76
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000129756.jpg",
+  "timing_ms": {
+   "load_time_ms": 974.31,
+   "prompt_eval_time_ms": 34897.11,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.63,
+   "total_time_ms": 36288.37,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 11.6,
+   "image_encode_ms": 27091.0,
+   "wall_ms": 37762.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000129756.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000129756__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000129756__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><470><366><672><627></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     470,
+     366,
+     672,
+     627
+    ],
+    "pixels": [
+     300.79999999999995,
+     165.798,
+     430.08000000000004,
+     284.031
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000139099.jpg",
+  "timing_ms": {
+   "load_time_ms": 891.87,
+   "prompt_eval_time_ms": 30749.47,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 12.46,
+   "total_time_ms": 31914.85,
+   "total_time_tokens": 395,
+   "total_time_tok_per_s": 12.38,
+   "image_encode_ms": 23542.0,
+   "wall_ms": 33269.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000139099.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000139099__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000139099__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><758><90><825><212></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     758,
+     90,
+     825,
+     212
+    ],
+    "pixels": [
+     485.12,
+     43.199999999999996,
+     528.0,
+     101.75999999999999
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000140203.jpg",
+  "timing_ms": {
+   "load_time_ms": 896.94,
+   "prompt_eval_time_ms": 33219.14,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.22,
+   "total_time_ms": 34154.38,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.15,
+   "image_encode_ms": 25572.0,
+   "wall_ms": 35517.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000140203.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000140203__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000140203__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><238><250><355><406></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     238,
+     250,
+     355,
+     406
+    ],
+    "pixels": [
+     152.32,
+     89.0,
+     227.2,
+     144.536
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000143961.jpg",
+  "timing_ms": {
+   "load_time_ms": 897.88,
+   "prompt_eval_time_ms": 21922.33,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 14.32,
+   "total_time_ms": 22856.62,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 14.13,
+   "image_encode_ms": 16079.0,
+   "wall_ms": 24225.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000143961.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000143961__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000143961__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><164><212><548><520></box><box><200><212><714><878></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     164,
+     212,
+     548,
+     520
+    ],
+    "pixels": [
+     104.96000000000001,
+     116.38799999999999,
+     350.72,
+     285.48
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     200,
+     212,
+     714,
+     878
+    ],
+    "pixels": [
+     128.0,
+     116.38799999999999,
+     456.96,
+     482.022
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000149568.jpg",
+  "timing_ms": {
+   "load_time_ms": 917.04,
+   "prompt_eval_time_ms": 42448.04,
+   "prompt_eval_time_tokens": 475,
+   "prompt_eval_time_tok_per_s": 11.19,
+   "total_time_ms": 43827.7,
+   "total_time_tokens": 490,
+   "total_time_tok_per_s": 11.18,
+   "image_encode_ms": 33588.0,
+   "wall_ms": 45217.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000149568.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000149568__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000149568__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><341><453><486><529></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     453,
+     486,
+     529
+    ],
+    "pixels": [
+     218.24,
+     217.44,
+     311.03999999999996,
+     253.92000000000002
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000159458.jpg",
+  "timing_ms": {
+   "load_time_ms": 930.94,
+   "prompt_eval_time_ms": 32845.32,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.36,
+   "total_time_ms": 33788.75,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.28,
+   "image_encode_ms": 25264.0,
+   "wall_ms": 35201.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000159458.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000159458__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000159458__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><384><526><591><726></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     384,
+     526,
+     591,
+     726
+    ],
+    "pixels": [
+     245.76,
+     252.48000000000002,
+     378.24,
+     348.48
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000161609.jpg",
+  "timing_ms": {
+   "load_time_ms": 872.65,
+   "prompt_eval_time_ms": 32986.32,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.31,
+   "total_time_ms": 33918.52,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.24,
+   "image_encode_ms": 25381.0,
+   "wall_ms": 35254.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000161609.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000161609__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000161609__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><366><477><967><967></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     366,
+     477,
+     967,
+     967
+    ],
+    "pixels": [
+     223.992,
+     291.924,
+     591.804,
+     591.804
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000169076.jpg",
+  "timing_ms": {
+   "load_time_ms": 902.41,
+   "prompt_eval_time_ms": 47586.73,
+   "prompt_eval_time_tokens": 499,
+   "prompt_eval_time_tok_per_s": 10.49,
+   "total_time_ms": 48741.99,
+   "total_time_tokens": 511,
+   "total_time_tok_per_s": 10.48,
+   "image_encode_ms": 37676.0,
+   "wall_ms": 50116.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000169076.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000169076__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000169076__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><195><283><930><962></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     195,
+     283,
+     930,
+     962
+    ],
+    "pixels": [
+     124.80000000000001,
+     142.63199999999998,
+     595.2,
+     484.84799999999996
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000170278.jpg",
+  "timing_ms": {
+   "load_time_ms": 915.37,
+   "prompt_eval_time_ms": 38275.78,
+   "prompt_eval_time_tokens": 429,
+   "prompt_eval_time_tok_per_s": 11.21,
+   "total_time_ms": 39435.61,
+   "total_time_tokens": 438,
+   "total_time_tok_per_s": 11.11,
+   "image_encode_ms": 29739.0,
+   "wall_ms": 40837.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000170278.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000170278__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000170278__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><427><169><998><998></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     427,
+     169,
+     998,
+     998
+    ],
+    "pixels": [
+     273.28,
+     81.12,
+     638.72,
+     479.04
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000170893.jpg",
+  "timing_ms": {
+   "load_time_ms": 908.26,
+   "prompt_eval_time_ms": 35213.48,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.53,
+   "total_time_ms": 36395.72,
+   "total_time_tokens": 418,
+   "total_time_tok_per_s": 11.48,
+   "image_encode_ms": 27306.0,
+   "wall_ms": 37789.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000170893.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000170893__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000170893__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><509><592><558><642></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     509,
+     592,
+     558,
+     642
+    ],
+    "pixels": [
+     325.76,
+     262.256,
+     357.12,
+     284.406
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000171611.jpg",
+  "timing_ms": {
+   "load_time_ms": 896.9,
+   "prompt_eval_time_ms": 30212.18,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 12.68,
+   "total_time_ms": 31162.6,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 12.58,
+   "image_encode_ms": 23098.0,
+   "wall_ms": 32549.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000171611.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000171611__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000171611__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box>None</box>",
+  "detections": [],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000179392.jpg",
+  "timing_ms": {
+   "load_time_ms": 881.95,
+   "prompt_eval_time_ms": 35072.69,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 11.58,
+   "total_time_ms": 35808.48,
+   "total_time_tokens": 412,
+   "total_time_tok_per_s": 11.51,
+   "image_encode_ms": 26701.0,
+   "wall_ms": 37181.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000179392.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 0,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000179392__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000179392__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><439><369><584><950></box><box><511><528><919><997></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     439,
+     369,
+     584,
+     950
+    ],
+    "pixels": [
+     280.96,
+     132.84,
+     373.76,
+     342.0
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     511,
+     528,
+     919,
+     997
+    ],
+    "pixels": [
+     327.04,
+     190.08,
+     588.1600000000001,
+     358.92
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000182805.jpg",
+  "timing_ms": {
+   "load_time_ms": 919.93,
+   "prompt_eval_time_ms": 24602.99,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 12.76,
+   "total_time_ms": 26046.37,
+   "total_time_tokens": 329,
+   "total_time_tok_per_s": 12.63,
+   "image_encode_ms": 18164.0,
+   "wall_ms": 27446.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000182805.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000182805__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000182805__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><417><606><698><888></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     417,
+     606,
+     698,
+     888
+    ],
+    "pixels": [
+     166.38299999999998,
+     387.84,
+     278.502,
+     568.32
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000185250.jpg",
+  "timing_ms": {
+   "load_time_ms": 970.48,
+   "prompt_eval_time_ms": 25464.3,
+   "prompt_eval_time_tokens": 337,
+   "prompt_eval_time_tok_per_s": 13.23,
+   "total_time_ms": 26621.9,
+   "total_time_tokens": 349,
+   "total_time_tok_per_s": 13.11,
+   "image_encode_ms": 18982.0,
+   "wall_ms": 28072.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000185250.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000185250__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000185250__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><526><477><868><747></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     526,
+     477,
+     868,
+     747
+    ],
+    "pixels": [
+     263.0,
+     190.79999999999998,
+     434.0,
+     298.8
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000189806.jpg",
+  "timing_ms": {
+   "load_time_ms": 918.03,
+   "prompt_eval_time_ms": 17134.8,
+   "prompt_eval_time_tokens": 267,
+   "prompt_eval_time_tok_per_s": 15.58,
+   "total_time_ms": 18073.16,
+   "total_time_tokens": 276,
+   "total_time_tok_per_s": 15.27,
+   "image_encode_ms": 12188.0,
+   "wall_ms": 19470.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000189806.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000189806__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000189806__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><580><119><800></box><box><161><515><272><678></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     580,
+     119,
+     800
+    ],
+    "pixels": [
+     0.0,
+     248.23999999999998,
+     76.16,
+     342.40000000000003
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     161,
+     515,
+     272,
+     678
+    ],
+    "pixels": [
+     103.04,
+     220.42000000000002,
+     174.08,
+     290.184
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000193162.jpg",
+  "timing_ms": {
+   "load_time_ms": 883.01,
+   "prompt_eval_time_ms": 27260.17,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.21,
+   "total_time_ms": 28624.18,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 13.1,
+   "image_encode_ms": 20565.0,
+   "wall_ms": 29984.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000193162.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000193162__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000193162__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><202><429><256><512></box><box><270><429><311><495></box><box><870><544><948><648></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     202,
+     429,
+     256,
+     512
+    ],
+    "pixels": [
+     129.28,
+     183.183,
+     163.84,
+     218.624
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     270,
+     429,
+     311,
+     495
+    ],
+    "pixels": [
+     172.8,
+     183.183,
+     199.04,
+     211.365
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     870,
+     544,
+     948,
+     648
+    ],
+    "pixels": [
+     556.8,
+     232.288,
+     606.72,
+     276.696
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000209613.jpg",
+  "timing_ms": {
+   "load_time_ms": 964.28,
+   "prompt_eval_time_ms": 27219.85,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.23,
+   "total_time_ms": 29012.94,
+   "total_time_tokens": 381,
+   "total_time_tok_per_s": 13.13,
+   "image_encode_ms": 20519.0,
+   "wall_ms": 30449.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000209613.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000209613__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000209613__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><419><552><513><614></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     419,
+     552,
+     513,
+     614
+    ],
+    "pixels": [
+     191.483,
+     353.28000000000003,
+     234.441,
+     392.96
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000225184.jpg",
+  "timing_ms": {
+   "load_time_ms": 916.62,
+   "prompt_eval_time_ms": 30525.81,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 12.55,
+   "total_time_ms": 31526.66,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 12.43,
+   "image_encode_ms": 22988.0,
+   "wall_ms": 32933.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000225184.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000225184__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000225184__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><397><335><627><545></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     397,
+     335,
+     627,
+     545
+    ],
+    "pixels": [
+     254.08,
+     143.04500000000002,
+     401.28,
+     232.715
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000225670.jpg",
+  "timing_ms": {
+   "load_time_ms": 890.33,
+   "prompt_eval_time_ms": 28741.7,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 12.53,
+   "total_time_ms": 29947.08,
+   "total_time_tokens": 372,
+   "total_time_tok_per_s": 12.42,
+   "image_encode_ms": 21737.0,
+   "wall_ms": 31318.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000225670.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000225670__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000225670__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><326><601><450><849></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     326,
+     601,
+     450,
+     849
+    ],
+    "pixels": [
+     163.0,
+     225.375,
+     225.0,
+     318.375
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000235399.jpg",
+  "timing_ms": {
+   "load_time_ms": 922.18,
+   "prompt_eval_time_ms": 15435.31,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 16.13,
+   "total_time_ms": 16381.08,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 15.75,
+   "image_encode_ms": 10763.0,
+   "wall_ms": 17787.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000235399.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000235399__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000235399__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><514><830><967></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     514,
+     830,
+     967
+    ],
+    "pixels": [
+     0.0,
+     328.96000000000004,
+     353.58,
+     618.88
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000236166.jpg",
+  "timing_ms": {
+   "load_time_ms": 895.29,
+   "prompt_eval_time_ms": 27363.81,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.16,
+   "total_time_ms": 28318.48,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.03,
+   "image_encode_ms": 20634.0,
+   "wall_ms": 29690.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000236166.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000236166__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000236166__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><483><488><872></box><box><472><480><992><811></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     483,
+     488,
+     872
+    ],
+    "pixels": [
+     0.0,
+     193.2,
+     244.0,
+     348.8
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     472,
+     480,
+     992,
+     811
+    ],
+    "pixels": [
+     236.0,
+     192.0,
+     496.0,
+     324.40000000000003
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000236784.jpg",
+  "timing_ms": {
+   "load_time_ms": 907.52,
+   "prompt_eval_time_ms": 17151.39,
+   "prompt_eval_time_tokens": 267,
+   "prompt_eval_time_tok_per_s": 15.57,
+   "total_time_ms": 18531.63,
+   "total_time_tokens": 282,
+   "total_time_tok_per_s": 15.22,
+   "image_encode_ms": 12197.0,
+   "wall_ms": 19914.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000236784.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000236784__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000236784__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><683><582><753><755></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     683,
+     582,
+     753,
+     755
+    ],
+    "pixels": [
+     437.12,
+     247.35,
+     481.92,
+     320.875
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000237864.jpg",
+  "timing_ms": {
+   "load_time_ms": 880.62,
+   "prompt_eval_time_ms": 27282.36,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.2,
+   "total_time_ms": 28229.62,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.07,
+   "image_encode_ms": 20553.0,
+   "wall_ms": 29583.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000237864.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000237864__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000237864__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><345><511><923></box><box><0><434><494><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     345,
+     511,
+     923
+    ],
+    "pixels": [
+     0.0,
+     220.79999999999998,
+     327.04,
+     590.72
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     434,
+     494,
+     998
+    ],
+    "pixels": [
+     0.0,
+     277.76,
+     316.15999999999997,
+     638.72
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000246454.jpg",
+  "timing_ms": {
+   "load_time_ms": 913.7,
+   "prompt_eval_time_ms": 53516.72,
+   "prompt_eval_time_tokens": 544,
+   "prompt_eval_time_tok_per_s": 10.17,
+   "total_time_ms": 54930.92,
+   "total_time_tokens": 559,
+   "total_time_tok_per_s": 10.18,
+   "image_encode_ms": 43218.0,
+   "wall_ms": 56328.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000246454.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000246454__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000246454__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><286><69><918><997></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     286,
+     69,
+     918,
+     997
+    ],
+    "pixels": [
+     143.0,
+     22.977,
+     459.0,
+     332.001
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000253386.jpg",
+  "timing_ms": {
+   "load_time_ms": 916.9,
+   "prompt_eval_time_ms": 13774.43,
+   "prompt_eval_time_tokens": 231,
+   "prompt_eval_time_tok_per_s": 16.77,
+   "total_time_ms": 14698.3,
+   "total_time_tokens": 240,
+   "total_time_tok_per_s": 16.33,
+   "image_encode_ms": 9470.0,
+   "wall_ms": 16085.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000253386.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000253386__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000253386__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><500><75><964><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     500,
+     75,
+     964,
+     998
+    ],
+    "pixels": [
+     320.0,
+     31.95,
+     616.96,
+     425.148
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000261161.jpg",
+  "timing_ms": {
+   "load_time_ms": 903.67,
+   "prompt_eval_time_ms": 27383.42,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.15,
+   "total_time_ms": 28328.2,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.03,
+   "image_encode_ms": 20615.0,
+   "wall_ms": 29715.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000261161.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000261161__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000261161__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><81><489><519></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     81,
+     489,
+     519
+    ],
+    "pixels": [
+     0.0,
+     38.88,
+     312.96,
+     249.12
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000262938.jpg",
+  "timing_ms": {
+   "load_time_ms": 907.92,
+   "prompt_eval_time_ms": 33116.2,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 12.26,
+   "total_time_ms": 34064.68,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 12.18,
+   "image_encode_ms": 25498.0,
+   "wall_ms": 35452.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000262938.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000262938__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000262938__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><341><383><567><582></box><box><480><262><605><402></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     383,
+     567,
+     582
+    ],
+    "pixels": [
+     218.24,
+     163.541,
+     362.88,
+     248.51399999999998
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     480,
+     262,
+     605,
+     402
+    ],
+    "pixels": [
+     307.2,
+     111.87400000000001,
+     387.2,
+     171.654
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000263463.jpg",
+  "timing_ms": {
+   "load_time_ms": 894.44,
+   "prompt_eval_time_ms": 27257.34,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.21,
+   "total_time_ms": 28639.56,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 13.09,
+   "image_encode_ms": 20531.0,
+   "wall_ms": 30008.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000263463.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000263463__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000263463__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><47><169><262><628></box><box><475><213><630><466></box><box><673><337><958><806></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     47,
+     169,
+     262,
+     628
+    ],
+    "pixels": [
+     30.08,
+     77.233,
+     167.68,
+     286.996
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     475,
+     213,
+     630,
+     466
+    ],
+    "pixels": [
+     304.0,
+     97.341,
+     403.2,
+     212.96200000000002
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     673,
+     337,
+     958,
+     806
+    ],
+    "pixels": [
+     430.72,
+     154.00900000000001,
+     613.12,
+     368.34200000000004
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000269113.jpg",
+  "timing_ms": {
+   "load_time_ms": 885.97,
+   "prompt_eval_time_ms": 30075.09,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 12.73,
+   "total_time_ms": 31888.93,
+   "total_time_tokens": 404,
+   "total_time_tok_per_s": 12.67,
+   "image_encode_ms": 22971.0,
+   "wall_ms": 33248.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000269113.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000269113__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000269113__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><562><654><723><854></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     562,
+     654,
+     723,
+     854
+    ],
+    "pixels": [
+     359.68000000000006,
+     277.95,
+     462.71999999999997,
+     362.95
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000273232.jpg",
+  "timing_ms": {
+   "load_time_ms": 912.61,
+   "prompt_eval_time_ms": 27382.11,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.15,
+   "total_time_ms": 28325.18,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.03,
+   "image_encode_ms": 20654.0,
+   "wall_ms": 29713.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000273232.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000273232__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000273232__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><788><367><900><560></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     788,
+     367,
+     900,
+     560
+    ],
+    "pixels": [
+     504.32000000000005,
+     157.44299999999998,
+     576.0,
+     240.24
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000279278.jpg",
+  "timing_ms": {
+   "load_time_ms": 913.52,
+   "prompt_eval_time_ms": 27303.78,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.18,
+   "total_time_ms": 28246.03,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.06,
+   "image_encode_ms": 20571.0,
+   "wall_ms": 29661.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000279278.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000279278__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000279278__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><634><672><689><720></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     634,
+     672,
+     689,
+     720
+    ],
+    "pixels": [
+     405.76,
+     285.6,
+     440.96,
+     306.0
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000286422.jpg",
+  "timing_ms": {
+   "load_time_ms": 881.49,
+   "prompt_eval_time_ms": 27393.76,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 13.14,
+   "total_time_ms": 28336.22,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 13.02,
+   "image_encode_ms": 20634.0,
+   "wall_ms": 29690.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000286422.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000286422__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000286422__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><452><649><534><787></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     452,
+     649,
+     534,
+     787
+    ],
+    "pixels": [
+     289.28000000000003,
+     282.964,
+     341.76,
+     343.132
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000288685.jpg",
+  "timing_ms": {
+   "load_time_ms": 861.94,
+   "prompt_eval_time_ms": 30176.84,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 12.69,
+   "total_time_ms": 31128.58,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 12.59,
+   "image_encode_ms": 23080.0,
+   "wall_ms": 32461.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000288685.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000288685__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000288685__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><893><616><971><662></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     893,
+     616,
+     971,
+     662
+    ],
+    "pixels": [
+     472.397,
+     394.24,
+     513.659,
+     423.68
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "cpu",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000289343.jpg",
+  "timing_ms": {
+   "load_time_ms": 905.52,
+   "prompt_eval_time_ms": 39644.91,
+   "prompt_eval_time_tokens": 452,
+   "prompt_eval_time_tok_per_s": 11.4,
+   "total_time_ms": 40630.16,
+   "total_time_tokens": 461,
+   "total_time_tok_per_s": 11.35,
+   "image_encode_ms": 31082.0,
+   "wall_ms": 42017.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000289343.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "0",
+   "-v",
+   "--no-mmproj-offload"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000289343__cpu.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000289343__cpu.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><241><188><645><839></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     241,
+     188,
+     645,
+     839
+    ],
+    "pixels": [
+     154.24,
+     120.32,
+     412.8,
+     536.96
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000017029.jpg",
+  "timing_ms": {
+   "load_time_ms": 1288.79,
+   "prompt_eval_time_ms": 11552.48,
+   "prompt_eval_time_tokens": 544,
+   "prompt_eval_time_tok_per_s": 47.09,
+   "total_time_ms": 13274.23,
+   "total_time_tokens": 553,
+   "total_time_tok_per_s": 41.66,
+   "image_encode_ms": 7804.0,
+   "wall_ms": 15105.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000017029.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000017029__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000017029__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>the dog</ref><box><76><231><580><877></box>",
+  "detections": [
+   {
+    "label": "the dog",
+    "norm": [
+     76,
+     231,
+     580,
+     877
+    ],
+    "pixels": [
+     38.0,
+     77.15400000000001,
+     290.0,
+     292.918
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000022892.jpg",
+  "timing_ms": {
+   "load_time_ms": 1199.51,
+   "prompt_eval_time_ms": 4086.63,
+   "prompt_eval_time_tokens": 231,
+   "prompt_eval_time_tok_per_s": 56.53,
+   "total_time_ms": 5867.8,
+   "total_time_tokens": 241,
+   "total_time_tok_per_s": 41.07,
+   "image_encode_ms": 2242.0,
+   "wall_ms": 7591.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000022892.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000022892__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000022892__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><360><419><728><901></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     360,
+     419,
+     728,
+     901
+    ],
+    "pixels": [
+     180.0,
+     157.125,
+     364.0,
+     337.875
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000029393.jpg",
+  "timing_ms": {
+   "load_time_ms": 1297.14,
+   "prompt_eval_time_ms": 4287.69,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 58.07,
+   "total_time_ms": 5945.84,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 43.39,
+   "image_encode_ms": 2428.0,
+   "wall_ms": 7815.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000029393.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000029393__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000029393__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><166><52><450><472></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     166,
+     52,
+     450,
+     472
+    ],
+    "pixels": [
+     106.24000000000001,
+     24.959999999999997,
+     288.0,
+     226.56
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000030494.jpg",
+  "timing_ms": {
+   "load_time_ms": 1238.92,
+   "prompt_eval_time_ms": 7763.43,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.3,
+   "total_time_ms": 9515.62,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.61,
+   "image_encode_ms": 4901.0,
+   "wall_ms": 11279.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000030494.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000030494__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000030494__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><212><295><811><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     212,
+     295,
+     811,
+     998
+    ],
+    "pixels": [
+     135.68,
+     125.96499999999999,
+     519.0400000000001,
+     426.146
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000052891.jpg",
+  "timing_ms": {
+   "load_time_ms": 1348.16,
+   "prompt_eval_time_ms": 6904.68,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 52.14,
+   "total_time_ms": 8512.87,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 43.35,
+   "image_encode_ms": 4097.0,
+   "wall_ms": 10468.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000052891.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000052891__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000052891__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box>None</box>",
+  "detections": [],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000057760.jpg",
+  "timing_ms": {
+   "load_time_ms": 1307.29,
+   "prompt_eval_time_ms": 3817.45,
+   "prompt_eval_time_tokens": 213,
+   "prompt_eval_time_tok_per_s": 55.8,
+   "total_time_ms": 5078.78,
+   "total_time_tokens": 219,
+   "total_time_tok_per_s": 43.12,
+   "image_encode_ms": 2005.0,
+   "wall_ms": 6919.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000057760.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 0,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000057760__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000057760__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><319><93><791><883></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     319,
+     93,
+     791,
+     883
+    ],
+    "pixels": [
+     204.16,
+     44.64,
+     506.24,
+     423.84000000000003
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000060835.jpg",
+  "timing_ms": {
+   "load_time_ms": 1528.4,
+   "prompt_eval_time_ms": 8423.25,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 48.2,
+   "total_time_ms": 10233.71,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 40.55,
+   "image_encode_ms": 5095.0,
+   "wall_ms": 12395.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000060835.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000060835__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000060835__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><208><372><386><672></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     208,
+     372,
+     386,
+     672
+    ],
+    "pixels": [
+     133.12,
+     178.56,
+     247.04000000000002,
+     322.56
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000061108.jpg",
+  "timing_ms": {
+   "load_time_ms": 1334.19,
+   "prompt_eval_time_ms": 7833.76,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 51.83,
+   "total_time_ms": 9626.21,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.11,
+   "image_encode_ms": 5026.0,
+   "wall_ms": 11501.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000061108.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000061108__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000061108__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><422><415><662><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     422,
+     415,
+     662,
+     998
+    ],
+    "pixels": [
+     270.08,
+     199.2,
+     423.68,
+     479.04
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000061471.jpg",
+  "timing_ms": {
+   "load_time_ms": 1284.96,
+   "prompt_eval_time_ms": 7759.02,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.33,
+   "total_time_ms": 9487.24,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.74,
+   "image_encode_ms": 4959.0,
+   "wall_ms": 11323.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000061471.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000061471__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000061471__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><356><475><644><692></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     356,
+     475,
+     644,
+     692
+    ],
+    "pixels": [
+     178.0,
+     178.125,
+     322.0,
+     259.5
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000064868.jpg",
+  "timing_ms": {
+   "load_time_ms": 1308.21,
+   "prompt_eval_time_ms": 4446.33,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 56.0,
+   "total_time_ms": 6230.84,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 41.41,
+   "image_encode_ms": 2472.0,
+   "wall_ms": 8058.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000064868.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000064868__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000064868__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><606><269><738><489></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     606,
+     269,
+     738,
+     489
+    ],
+    "pixels": [
+     387.84,
+     97.91600000000001,
+     472.32,
+     177.996
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000065485.jpg",
+  "timing_ms": {
+   "load_time_ms": 1350.91,
+   "prompt_eval_time_ms": 5540.7,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 56.67,
+   "total_time_ms": 7226.18,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 44.7,
+   "image_encode_ms": 3363.0,
+   "wall_ms": 9111.0
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000065485.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000065485__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000065485__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><627><126><947><539></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     627,
+     126,
+     947,
+     539
+    ],
+    "pixels": [
+     401.28,
+     61.11,
+     606.0799999999999,
+     261.415
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000067213.jpg",
+  "timing_ms": {
+   "load_time_ms": 1314.23,
+   "prompt_eval_time_ms": 7727.22,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.54,
+   "total_time_ms": 9457.07,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.88,
+   "image_encode_ms": 4777.0,
+   "wall_ms": 11315.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000067213.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000067213__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000067213__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><83><769><289><980></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     83,
+     769,
+     289,
+     980
+    ],
+    "pixels": [
+     29.880000000000003,
+     492.16,
+     104.03999999999999,
+     627.2
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000068078.jpg",
+  "timing_ms": {
+   "load_time_ms": 1293.16,
+   "prompt_eval_time_ms": 5531.26,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 56.77,
+   "total_time_ms": 7225.64,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 44.7,
+   "image_encode_ms": 3328.0,
+   "wall_ms": 9131.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000068078.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000068078__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000068078__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><109><132><358><510></box><box><297><348><827><972></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     109,
+     132,
+     358,
+     510
+    ],
+    "pixels": [
+     69.76,
+     56.232,
+     229.12,
+     217.26
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     297,
+     348,
+     827,
+     972
+    ],
+    "pixels": [
+     190.07999999999998,
+     148.248,
+     529.28,
+     414.072
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000071226.jpg",
+  "timing_ms": {
+   "load_time_ms": 1317.74,
+   "prompt_eval_time_ms": 6539.61,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 55.05,
+   "total_time_ms": 8887.1,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 42.2,
+   "image_encode_ms": 4058.0,
+   "wall_ms": 10721.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000071226.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000071226__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000071226__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><356><278><777><665></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     356,
+     278,
+     777,
+     665
+    ],
+    "pixels": [
+     227.83999999999997,
+     133.44,
+     497.28000000000003,
+     319.20000000000005
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000072813.jpg",
+  "timing_ms": {
+   "load_time_ms": 1319.13,
+   "prompt_eval_time_ms": 7678.27,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.88,
+   "total_time_ms": 9405.91,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 44.12,
+   "image_encode_ms": 4863.0,
+   "wall_ms": 11260.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000072813.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000072813__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000072813__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><311><616><367><651></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     311,
+     616,
+     367,
+     651
+    ],
+    "pixels": [
+     199.04,
+     307.384,
+     234.88,
+     324.849
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000078565.jpg",
+  "timing_ms": {
+   "load_time_ms": 1250.4,
+   "prompt_eval_time_ms": 8175.94,
+   "prompt_eval_time_tokens": 429,
+   "prompt_eval_time_tok_per_s": 52.47,
+   "total_time_ms": 9967.2,
+   "total_time_tokens": 438,
+   "total_time_tok_per_s": 43.94,
+   "image_encode_ms": 5321.0,
+   "wall_ms": 11854.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000078565.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000078565__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000078565__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><306><245><570><706></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     306,
+     245,
+     570,
+     706
+    ],
+    "pixels": [
+     195.84,
+     117.6,
+     364.79999999999995,
+     338.88
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000078823.jpg",
+  "timing_ms": {
+   "load_time_ms": 1170.84,
+   "prompt_eval_time_ms": 7547.1,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.8,
+   "total_time_ms": 9181.05,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 45.2,
+   "image_encode_ms": 4774.0,
+   "wall_ms": 10953.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000078823.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000078823__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000078823__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><169><688><311><802></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     169,
+     688,
+     311,
+     802
+    ],
+    "pixels": [
+     108.16000000000001,
+     293.08799999999997,
+     199.04,
+     341.65200000000004
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000079229.jpg",
+  "timing_ms": {
+   "load_time_ms": 1159.93,
+   "prompt_eval_time_ms": 6481.38,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 55.54,
+   "total_time_ms": 8092.69,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 45.6,
+   "image_encode_ms": 4030.0,
+   "wall_ms": 9756.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000079229.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000079229__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000079229__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><477><562><681><841></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     477,
+     562,
+     681,
+     841
+    ],
+    "pixels": [
+     204.15599999999998,
+     359.68000000000006,
+     291.468,
+     538.24
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000080153.jpg",
+  "timing_ms": {
+   "load_time_ms": 1208.99,
+   "prompt_eval_time_ms": 6474.53,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 55.6,
+   "total_time_ms": 8395.37,
+   "total_time_tokens": 372,
+   "total_time_tok_per_s": 44.31,
+   "image_encode_ms": 4037.0,
+   "wall_ms": 10068.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000080153.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000080153__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000080153__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><50><268><305><521></box><box><361><314><770><953></box><box><734><161><939><302></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     50,
+     268,
+     305,
+     521
+    ],
+    "pixels": [
+     32.0,
+     128.64000000000001,
+     195.2,
+     250.08
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     361,
+     314,
+     770,
+     953
+    ],
+    "pixels": [
+     231.04,
+     150.72,
+     492.8,
+     457.44
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     734,
+     161,
+     939,
+     302
+    ],
+    "pixels": [
+     469.76,
+     77.28,
+     600.9599999999999,
+     144.96
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000081766.jpg",
+  "timing_ms": {
+   "load_time_ms": 1229.42,
+   "prompt_eval_time_ms": 7536.74,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.87,
+   "total_time_ms": 10957.52,
+   "total_time_tokens": 430,
+   "total_time_tok_per_s": 39.24,
+   "image_encode_ms": 4775.0,
+   "wall_ms": 12679.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000081766.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000081766__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000081766__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><484><793><584><904></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     484,
+     793,
+     584,
+     904
+    ],
+    "pixels": [
+     242.0,
+     296.582,
+     292.0,
+     338.096
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000088951.jpg",
+  "timing_ms": {
+   "load_time_ms": 1194.76,
+   "prompt_eval_time_ms": 4240.61,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 58.72,
+   "total_time_ms": 5851.02,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 44.09,
+   "image_encode_ms": 2439.0,
+   "wall_ms": 7528.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000088951.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000088951__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000088951__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><294><57><598><654></box><box><510><149><838><694></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     294,
+     57,
+     598,
+     654
+    ],
+    "pixels": [
+     147.0,
+     16.017,
+     299.0,
+     183.774
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "Locate the dog",
+    "norm": [
+     510,
+     149,
+     838,
+     694
+    ],
+    "pixels": [
+     255.0,
+     41.869,
+     419.0,
+     195.01399999999998
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000089880.jpg",
+  "timing_ms": {
+   "load_time_ms": 1206.82,
+   "prompt_eval_time_ms": 3264.62,
+   "prompt_eval_time_tokens": 195,
+   "prompt_eval_time_tok_per_s": 59.73,
+   "total_time_ms": 5933.74,
+   "total_time_tokens": 213,
+   "total_time_tok_per_s": 35.9,
+   "image_encode_ms": 1795.0,
+   "wall_ms": 7633.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000089880.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000089880__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000089880__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><216><420><512><684></box><box><341><444><770><764></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     216,
+     420,
+     512,
+     684
+    ],
+    "pixels": [
+     138.24,
+     201.6,
+     327.68,
+     328.32000000000005
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     444,
+     770,
+     764
+    ],
+    "pixels": [
+     218.24,
+     213.12,
+     492.8,
+     366.72
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000090003.jpg",
+  "timing_ms": {
+   "load_time_ms": 1211.8,
+   "prompt_eval_time_ms": 7551.07,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.77,
+   "total_time_ms": 9907.58,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 42.49,
+   "image_encode_ms": 4782.0,
+   "wall_ms": 11596.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000090003.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000090003__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000090003__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><439><330><917></box><box><312><455><527><775></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     439,
+     330,
+     917
+    ],
+    "pixels": [
+     0.0,
+     280.96,
+     158.4,
+     586.88
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     312,
+     455,
+     527,
+     775
+    ],
+    "pixels": [
+     149.76,
+     291.2,
+     252.96,
+     496.0
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000107226.jpg",
+  "timing_ms": {
+   "load_time_ms": 1216.57,
+   "prompt_eval_time_ms": 7663.58,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.98,
+   "total_time_ms": 10047.07,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 41.9,
+   "image_encode_ms": 4793.0,
+   "wall_ms": 11740.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000107226.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000107226__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000107226__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><345><265><598><946></box><box><698><15><902><398></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     345,
+     265,
+     598,
+     946
+    ],
+    "pixels": [
+     220.79999999999998,
+     113.42,
+     382.71999999999997,
+     404.888
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     698,
+     15,
+     902,
+     398
+    ],
+    "pixels": [
+     446.71999999999997,
+     6.42,
+     577.28,
+     170.34400000000002
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000125405.jpg",
+  "timing_ms": {
+   "load_time_ms": 1230.49,
+   "prompt_eval_time_ms": 6638.89,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 54.23,
+   "total_time_ms": 9039.48,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 41.48,
+   "image_encode_ms": 4114.0,
+   "wall_ms": 10780.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000125405.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000125405__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000125405__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><97><678><194><747></box><box><623><705><680><762></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     97,
+     678,
+     194,
+     747
+    ],
+    "pixels": [
+     62.08,
+     325.44,
+     124.16,
+     358.56
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     623,
+     705,
+     680,
+     762
+    ],
+    "pixels": [
+     398.72,
+     338.4,
+     435.20000000000005,
+     365.76
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000129756.jpg",
+  "timing_ms": {
+   "load_time_ms": 1233.31,
+   "prompt_eval_time_ms": 7742.38,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.44,
+   "total_time_ms": 10122.58,
+   "total_time_tokens": 421,
+   "total_time_tok_per_s": 41.59,
+   "image_encode_ms": 4840.0,
+   "wall_ms": 11879.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000129756.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000129756__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000129756__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><470><366><672><627></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     470,
+     366,
+     672,
+     627
+    ],
+    "pixels": [
+     300.79999999999995,
+     165.798,
+     430.08000000000004,
+     284.031
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000139099.jpg",
+  "timing_ms": {
+   "load_time_ms": 1283.0,
+   "prompt_eval_time_ms": 9278.9,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 41.28,
+   "total_time_ms": 11376.72,
+   "total_time_tokens": 395,
+   "total_time_tok_per_s": 34.72,
+   "image_encode_ms": 6543.0,
+   "wall_ms": 13226.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000139099.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000139099__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000139099__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><758><90><825><212></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     758,
+     90,
+     825,
+     212
+    ],
+    "pixels": [
+     485.12,
+     43.199999999999996,
+     528.0,
+     101.75999999999999
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000140203.jpg",
+  "timing_ms": {
+   "load_time_ms": 1272.67,
+   "prompt_eval_time_ms": 7912.62,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 51.31,
+   "total_time_ms": 9533.7,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.53,
+   "image_encode_ms": 4983.0,
+   "wall_ms": 11307.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000140203.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000140203__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000140203__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><238><250><355><397></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     238,
+     250,
+     355,
+     397
+    ],
+    "pixels": [
+     152.32,
+     89.0,
+     227.2,
+     141.332
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000143961.jpg",
+  "timing_ms": {
+   "load_time_ms": 1188.07,
+   "prompt_eval_time_ms": 5521.63,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 56.87,
+   "total_time_ms": 7145.24,
+   "total_time_tokens": 323,
+   "total_time_tok_per_s": 45.2,
+   "image_encode_ms": 3361.0,
+   "wall_ms": 8804.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000143961.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000143961__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000143961__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><164><212><548><520></box><box><200><212><714><878></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     164,
+     212,
+     548,
+     520
+    ],
+    "pixels": [
+     104.96000000000001,
+     116.38799999999999,
+     350.72,
+     285.48
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     200,
+     212,
+     714,
+     878
+    ],
+    "pixels": [
+     128.0,
+     116.38799999999999,
+     456.96,
+     482.022
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000149568.jpg",
+  "timing_ms": {
+   "load_time_ms": 1188.05,
+   "prompt_eval_time_ms": 9260.8,
+   "prompt_eval_time_tokens": 475,
+   "prompt_eval_time_tok_per_s": 51.29,
+   "total_time_ms": 11597.0,
+   "total_time_tokens": 490,
+   "total_time_tok_per_s": 42.25,
+   "image_encode_ms": 6087.0,
+   "wall_ms": 13259.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000149568.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000149568__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000149568__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><341><453><484><529></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     453,
+     484,
+     529
+    ],
+    "pixels": [
+     218.24,
+     217.44,
+     309.76,
+     253.92000000000002
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000159458.jpg",
+  "timing_ms": {
+   "load_time_ms": 1215.95,
+   "prompt_eval_time_ms": 7652.52,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.05,
+   "total_time_ms": 9220.57,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 45.01,
+   "image_encode_ms": 4860.0,
+   "wall_ms": 10919.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000159458.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000159458__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000159458__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><384><526><591><726></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     384,
+     526,
+     591,
+     726
+    ],
+    "pixels": [
+     245.76,
+     252.48000000000002,
+     378.24,
+     348.48
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000161609.jpg",
+  "timing_ms": {
+   "load_time_ms": 1182.69,
+   "prompt_eval_time_ms": 7675.02,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 52.9,
+   "total_time_ms": 9274.74,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 44.75,
+   "image_encode_ms": 4859.0,
+   "wall_ms": 10942.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000161609.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000161609__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000161609__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><366><477><967><967></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     366,
+     477,
+     967,
+     967
+    ],
+    "pixels": [
+     223.992,
+     291.924,
+     591.804,
+     591.804
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000169076.jpg",
+  "timing_ms": {
+   "load_time_ms": 1213.44,
+   "prompt_eval_time_ms": 9813.42,
+   "prompt_eval_time_tokens": 499,
+   "prompt_eval_time_tok_per_s": 50.85,
+   "total_time_ms": 11858.23,
+   "total_time_tokens": 511,
+   "total_time_tok_per_s": 43.09,
+   "image_encode_ms": 6618.0,
+   "wall_ms": 13539.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000169076.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000169076__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000169076__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><195><283><930><962></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     195,
+     283,
+     930,
+     962
+    ],
+    "pixels": [
+     124.80000000000001,
+     142.63199999999998,
+     595.2,
+     484.84799999999996
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000170278.jpg",
+  "timing_ms": {
+   "load_time_ms": 1180.65,
+   "prompt_eval_time_ms": 8039.22,
+   "prompt_eval_time_tokens": 429,
+   "prompt_eval_time_tok_per_s": 53.36,
+   "total_time_ms": 9621.31,
+   "total_time_tokens": 438,
+   "total_time_tok_per_s": 45.52,
+   "image_encode_ms": 5201.0,
+   "wall_ms": 11272.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000170278.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000170278__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000170278__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><427><169><998><998></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     427,
+     169,
+     998,
+     998
+    ],
+    "pixels": [
+     273.28,
+     81.12,
+     638.72,
+     479.04
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000170893.jpg",
+  "timing_ms": {
+   "load_time_ms": 1213.43,
+   "prompt_eval_time_ms": 7652.26,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.06,
+   "total_time_ms": 9604.09,
+   "total_time_tokens": 418,
+   "total_time_tok_per_s": 43.52,
+   "image_encode_ms": 4852.0,
+   "wall_ms": 11278.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000170893.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000170893__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000170893__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><509><592><558><642></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     509,
+     592,
+     558,
+     642
+    ],
+    "pixels": [
+     325.76,
+     262.256,
+     357.12,
+     284.406
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000171611.jpg",
+  "timing_ms": {
+   "load_time_ms": 1147.09,
+   "prompt_eval_time_ms": 8149.07,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 47.0,
+   "total_time_ms": 9736.24,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 40.26,
+   "image_encode_ms": 5656.0,
+   "wall_ms": 11351.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000171611.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000171611__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000171611__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box>None</box>",
+  "detections": [],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000179392.jpg",
+  "timing_ms": {
+   "load_time_ms": 1157.64,
+   "prompt_eval_time_ms": 7641.55,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 53.13,
+   "total_time_ms": 8874.67,
+   "total_time_tokens": 412,
+   "total_time_tok_per_s": 46.42,
+   "image_encode_ms": 4844.0,
+   "wall_ms": 10498.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000179392.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 0,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000179392__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000179392__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><439><369><584><950></box><box><511><528><919><997></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     439,
+     369,
+     584,
+     950
+    ],
+    "pixels": [
+     280.96,
+     132.84,
+     373.76,
+     342.0
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     511,
+     528,
+     919,
+     997
+    ],
+    "pixels": [
+     327.04,
+     190.08,
+     588.1600000000001,
+     358.92
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000182805.jpg",
+  "timing_ms": {
+   "load_time_ms": 1215.88,
+   "prompt_eval_time_ms": 5512.76,
+   "prompt_eval_time_tokens": 314,
+   "prompt_eval_time_tok_per_s": 56.96,
+   "total_time_ms": 7932.27,
+   "total_time_tokens": 329,
+   "total_time_tok_per_s": 41.48,
+   "image_encode_ms": 3356.0,
+   "wall_ms": 9640.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000182805.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000182805__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000182805__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><417><606><698><888></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     417,
+     606,
+     698,
+     888
+    ],
+    "pixels": [
+     166.38299999999998,
+     387.84,
+     278.502,
+     568.32
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000185250.jpg",
+  "timing_ms": {
+   "load_time_ms": 1320.46,
+   "prompt_eval_time_ms": 6205.73,
+   "prompt_eval_time_tokens": 337,
+   "prompt_eval_time_tok_per_s": 54.3,
+   "total_time_ms": 8255.36,
+   "total_time_tokens": 349,
+   "total_time_tok_per_s": 42.28,
+   "image_encode_ms": 3773.0,
+   "wall_ms": 10123.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000185250.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000185250__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000185250__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><526><477><868><747></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     526,
+     477,
+     868,
+     747
+    ],
+    "pixels": [
+     263.0,
+     190.79999999999998,
+     434.0,
+     298.8
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000189806.jpg",
+  "timing_ms": {
+   "load_time_ms": 1210.99,
+   "prompt_eval_time_ms": 4614.54,
+   "prompt_eval_time_tokens": 267,
+   "prompt_eval_time_tok_per_s": 57.86,
+   "total_time_ms": 6203.77,
+   "total_time_tokens": 276,
+   "total_time_tok_per_s": 44.49,
+   "image_encode_ms": 2752.0,
+   "wall_ms": 7897.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000189806.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000189806__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000189806__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><580><119><800></box><box><161><515><272><678></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     580,
+     119,
+     800
+    ],
+    "pixels": [
+     0.0,
+     248.23999999999998,
+     76.16,
+     342.40000000000003
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     161,
+     515,
+     272,
+     678
+    ],
+    "pixels": [
+     103.04,
+     220.42000000000002,
+     174.08,
+     290.184
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000193162.jpg",
+  "timing_ms": {
+   "load_time_ms": 1194.91,
+   "prompt_eval_time_ms": 6624.88,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 54.34,
+   "total_time_ms": 8958.33,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 41.86,
+   "image_encode_ms": 4112.0,
+   "wall_ms": 10628.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000193162.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000193162__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000193162__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><202><429><256><512></box><box><270><429><311><495></box><box><870><544><948><648></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     202,
+     429,
+     256,
+     512
+    ],
+    "pixels": [
+     129.28,
+     183.183,
+     163.84,
+     218.624
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     270,
+     429,
+     311,
+     495
+    ],
+    "pixels": [
+     172.8,
+     183.183,
+     199.04,
+     211.365
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     870,
+     544,
+     948,
+     648
+    ],
+    "pixels": [
+     556.8,
+     232.288,
+     606.72,
+     276.696
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000209613.jpg",
+  "timing_ms": {
+   "load_time_ms": 1174.55,
+   "prompt_eval_time_ms": 6570.98,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 54.79,
+   "total_time_ms": 9723.06,
+   "total_time_tokens": 381,
+   "total_time_tok_per_s": 39.19,
+   "image_encode_ms": 4085.0,
+   "wall_ms": 11396.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000209613.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000209613__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000209613__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><419><552><513><616></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     419,
+     552,
+     513,
+     616
+    ],
+    "pixels": [
+     191.483,
+     353.28000000000003,
+     234.441,
+     394.24
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000225184.jpg",
+  "timing_ms": {
+   "load_time_ms": 1271.08,
+   "prompt_eval_time_ms": 9202.39,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 41.62,
+   "total_time_ms": 10918.15,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 35.9,
+   "image_encode_ms": 6581.0,
+   "wall_ms": 12694.6
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000225184.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000225184__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000225184__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>Locate the dog</ref><box><397><335><627><545></box>",
+  "detections": [
+   {
+    "label": "Locate the dog",
+    "norm": [
+     397,
+     335,
+     627,
+     545
+    ],
+    "pixels": [
+     254.08,
+     143.04500000000002,
+     401.28,
+     232.715
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000225670.jpg",
+  "timing_ms": {
+   "load_time_ms": 1271.67,
+   "prompt_eval_time_ms": 6702.06,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 53.71,
+   "total_time_ms": 8712.75,
+   "total_time_tokens": 372,
+   "total_time_tok_per_s": 42.7,
+   "image_encode_ms": 4183.0,
+   "wall_ms": 10475.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000225670.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000225670__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000225670__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><326><601><450><849></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     326,
+     601,
+     450,
+     849
+    ],
+    "pixels": [
+     163.0,
+     225.375,
+     225.0,
+     318.375
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000235399.jpg",
+  "timing_ms": {
+   "load_time_ms": 1263.3,
+   "prompt_eval_time_ms": 4348.02,
+   "prompt_eval_time_tokens": 249,
+   "prompt_eval_time_tok_per_s": 57.27,
+   "total_time_ms": 6009.38,
+   "total_time_tokens": 258,
+   "total_time_tok_per_s": 42.93,
+   "image_encode_ms": 2500.0,
+   "wall_ms": 7772.5
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000235399.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000235399__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000235399__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><514><830><967></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     514,
+     830,
+     967
+    ],
+    "pixels": [
+     0.0,
+     328.96000000000004,
+     353.58,
+     618.88
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000236166.jpg",
+  "timing_ms": {
+   "load_time_ms": 1238.0,
+   "prompt_eval_time_ms": 6631.64,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 54.29,
+   "total_time_ms": 8280.53,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 44.56,
+   "image_encode_ms": 4126.0,
+   "wall_ms": 9992.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000236166.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000236166__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000236166__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><483><488><872></box><box><472><480><992><811></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     483,
+     488,
+     872
+    ],
+    "pixels": [
+     0.0,
+     193.2,
+     244.0,
+     348.8
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     472,
+     480,
+     992,
+     811
+    ],
+    "pixels": [
+     236.0,
+     192.0,
+     496.0,
+     324.40000000000003
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000236784.jpg",
+  "timing_ms": {
+   "load_time_ms": 1195.37,
+   "prompt_eval_time_ms": 4562.0,
+   "prompt_eval_time_tokens": 267,
+   "prompt_eval_time_tok_per_s": 58.53,
+   "total_time_ms": 6968.53,
+   "total_time_tokens": 282,
+   "total_time_tok_per_s": 40.47,
+   "image_encode_ms": 2708.0,
+   "wall_ms": 8624.3
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000236784.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000236784__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000236784__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><683><580><753><756></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     683,
+     580,
+     753,
+     756
+    ],
+    "pixels": [
+     437.12,
+     246.49999999999997,
+     481.92,
+     321.3
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000237864.jpg",
+  "timing_ms": {
+   "load_time_ms": 1213.68,
+   "prompt_eval_time_ms": 6671.41,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 53.96,
+   "total_time_ms": 8308.9,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 44.41,
+   "image_encode_ms": 4149.0,
+   "wall_ms": 10012.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000237864.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000237864__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000237864__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><345><511><923></box><box><0><434><494><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     345,
+     511,
+     923
+    ],
+    "pixels": [
+     0.0,
+     220.79999999999998,
+     327.04,
+     590.72
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     434,
+     494,
+     998
+    ],
+    "pixels": [
+     0.0,
+     277.76,
+     316.15999999999997,
+     638.72
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000246454.jpg",
+  "timing_ms": {
+   "load_time_ms": 1292.5,
+   "prompt_eval_time_ms": 11370.54,
+   "prompt_eval_time_tokens": 544,
+   "prompt_eval_time_tok_per_s": 47.84,
+   "total_time_ms": 13774.95,
+   "total_time_tokens": 559,
+   "total_time_tok_per_s": 40.58,
+   "image_encode_ms": 7695.0,
+   "wall_ms": 15557.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000246454.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000246454__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000246454__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><286><69><918><997></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     286,
+     69,
+     918,
+     997
+    ],
+    "pixels": [
+     143.0,
+     22.977,
+     459.0,
+     332.001
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000253386.jpg",
+  "timing_ms": {
+   "load_time_ms": 1195.81,
+   "prompt_eval_time_ms": 4104.22,
+   "prompt_eval_time_tokens": 231,
+   "prompt_eval_time_tok_per_s": 56.28,
+   "total_time_ms": 5793.17,
+   "total_time_tokens": 240,
+   "total_time_tok_per_s": 41.43,
+   "image_encode_ms": 2255.0,
+   "wall_ms": 7474.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000253386.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000253386__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000253386__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><500><75><961><998></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     500,
+     75,
+     961,
+     998
+    ],
+    "pixels": [
+     320.0,
+     31.95,
+     615.04,
+     425.148
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000261161.jpg",
+  "timing_ms": {
+   "load_time_ms": 1318.16,
+   "prompt_eval_time_ms": 6714.46,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 53.62,
+   "total_time_ms": 8335.8,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 44.27,
+   "image_encode_ms": 4203.0,
+   "wall_ms": 10162.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000261161.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000261161__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000261161__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><0><81><489><519></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     0,
+     81,
+     489,
+     519
+    ],
+    "pixels": [
+     0.0,
+     38.88,
+     312.96,
+     249.12
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000262938.jpg",
+  "timing_ms": {
+   "load_time_ms": 1278.61,
+   "prompt_eval_time_ms": 7888.68,
+   "prompt_eval_time_tokens": 406,
+   "prompt_eval_time_tok_per_s": 51.47,
+   "total_time_ms": 9492.98,
+   "total_time_tokens": 415,
+   "total_time_tok_per_s": 43.72,
+   "image_encode_ms": 5048.0,
+   "wall_ms": 11251.1
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000262938.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000262938__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000262938__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><341><383><566><582></box><box><480><262><605><402></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     341,
+     383,
+     566,
+     582
+    ],
+    "pixels": [
+     218.24,
+     163.541,
+     362.23999999999995,
+     248.51399999999998
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     480,
+     262,
+     605,
+     402
+    ],
+    "pixels": [
+     307.2,
+     111.87400000000001,
+     387.2,
+     171.654
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000263463.jpg",
+  "timing_ms": {
+   "load_time_ms": 1194.27,
+   "prompt_eval_time_ms": 6904.38,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 52.14,
+   "total_time_ms": 9297.84,
+   "total_time_tokens": 375,
+   "total_time_tok_per_s": 40.33,
+   "image_encode_ms": 4241.0,
+   "wall_ms": 10969.8
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000263463.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 2,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000263463__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000263463__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><47><169><262><628></box><box><475><213><630><466></box><box><673><337><958><806></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     47,
+     169,
+     262,
+     628
+    ],
+    "pixels": [
+     30.08,
+     77.233,
+     167.68,
+     286.996
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     475,
+     213,
+     630,
+     466
+    ],
+    "pixels": [
+     304.0,
+     97.341,
+     403.2,
+     212.96200000000002
+    ],
+    "kind": "box"
+   },
+   {
+    "label": "dog",
+    "norm": [
+     673,
+     337,
+     958,
+     806
+    ],
+    "pixels": [
+     430.72,
+     154.00900000000001,
+     613.12,
+     368.34200000000004
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000269113.jpg",
+  "timing_ms": {
+   "load_time_ms": 1252.01,
+   "prompt_eval_time_ms": 8347.21,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 45.88,
+   "total_time_ms": 11593.08,
+   "total_time_tokens": 404,
+   "total_time_tok_per_s": 34.85,
+   "image_encode_ms": 5788.0,
+   "wall_ms": 13339.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000269113.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 3,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000269113__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000269113__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><562><654><723><854></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     562,
+     654,
+     723,
+     854
+    ],
+    "pixels": [
+     359.68000000000006,
+     277.95,
+     462.71999999999997,
+     362.95
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000273232.jpg",
+  "timing_ms": {
+   "load_time_ms": 1316.15,
+   "prompt_eval_time_ms": 7115.25,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 50.6,
+   "total_time_ms": 8893.83,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 41.49,
+   "image_encode_ms": 4473.0,
+   "wall_ms": 10719.4
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000273232.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000273232__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000273232__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><788><367><900><560></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     788,
+     367,
+     900,
+     560
+    ],
+    "pixels": [
+     504.32000000000005,
+     157.44299999999998,
+     576.0,
+     240.24
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000279278.jpg",
+  "timing_ms": {
+   "load_time_ms": 1306.59,
+   "prompt_eval_time_ms": 6742.64,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 53.39,
+   "total_time_ms": 8429.75,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 43.77,
+   "image_encode_ms": 4240.0,
+   "wall_ms": 10230.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000279278.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000279278__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000279278__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><634><672><689><720></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     634,
+     672,
+     689,
+     720
+    ],
+    "pixels": [
+     405.76,
+     285.6,
+     440.96,
+     306.0
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000286422.jpg",
+  "timing_ms": {
+   "load_time_ms": 1219.9,
+   "prompt_eval_time_ms": 6827.19,
+   "prompt_eval_time_tokens": 360,
+   "prompt_eval_time_tok_per_s": 52.73,
+   "total_time_ms": 8555.41,
+   "total_time_tokens": 369,
+   "total_time_tok_per_s": 43.13,
+   "image_encode_ms": 4317.0,
+   "wall_ms": 10253.7
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000286422.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000286422__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000286422__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><452><649><534><787></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     452,
+     649,
+     534,
+     787
+    ],
+    "pixels": [
+     289.28000000000003,
+     282.964,
+     341.76,
+     343.132
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000288685.jpg",
+  "timing_ms": {
+   "load_time_ms": 1238.46,
+   "prompt_eval_time_ms": 8324.53,
+   "prompt_eval_time_tokens": 383,
+   "prompt_eval_time_tok_per_s": 46.01,
+   "total_time_ms": 9948.39,
+   "total_time_tokens": 392,
+   "total_time_tok_per_s": 39.4,
+   "image_encode_ms": 5782.0,
+   "wall_ms": 11684.9
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000288685.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000288685__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000288685__vulkan.log"
+ },
+ {
+  "prompt": "Locate the dog.",
+  "raw_output": "<ref>dog</ref><box><893><616><971><662></box>",
+  "detections": [
+   {
+    "label": "dog",
+    "norm": [
+     893,
+     616,
+     971,
+     662
+    ],
+    "pixels": [
+     472.397,
+     394.24,
+     513.659,
+     423.68
+    ],
+    "kind": "box"
+   }
+  ],
+  "build": "vulkan",
+  "quant": "Q4_K_M",
+  "image": "data/dogs/dog_000000289343.jpg",
+  "timing_ms": {
+   "load_time_ms": 1225.76,
+   "prompt_eval_time_ms": 8695.7,
+   "prompt_eval_time_tokens": 452,
+   "prompt_eval_time_tok_per_s": 51.98,
+   "total_time_ms": 10349.79,
+   "total_time_tokens": 461,
+   "total_time_tok_per_s": 44.54,
+   "image_encode_ms": 5786.0,
+   "wall_ms": 12052.2
+  },
+  "cmd": [
+   "/home/apathak/Code/llama.cpp-grounders/build-vulkan/bin/llama-mtmd-cli",
+   "-m",
+   "/home/apathak/myc/locate-anything/models/LocateAnything-3B-Q4_K_M.gguf",
+   "--mmproj",
+   "/home/apathak/myc/locate-anything/models/mmproj-LocateAnything-3B-BF16.gguf",
+   "--image",
+   "data/dogs/dog_000000289343.jpg",
+   "-p",
+   "Locate the dog.",
+   "--temp",
+   "0.0",
+   "-n",
+   "2048",
+   "-c",
+   "8192",
+   "-ngl",
+   "99",
+   "-v"
+  ],
+  "returncode": 0,
+  "n_det": 1,
+  "out_image": "/home/apathak/myc/locate-anything/outputs/dogs/dog_000000289343__vulkan.jpg",
+  "log": "/home/apathak/myc/locate-anything/outputs/dogs/logs/dog_000000289343__vulkan.log"
+ }
+]

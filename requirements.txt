@@ -1,0 +1,8 @@
+# Runtime dependencies for the Python pipeline (Python 3.13).
+# Floors are conservative; the trailing comment notes the version this study ran on.
+# Note: the model itself runs in llama.cpp (the yuuko-eth fork), not Python --
+# see the README "Setup" section. These packages only cover the pipeline glue.
+
+pillow>=10.0           # tested 12.2.0  -- image load / draw (locate/core.py)
+pyarrow>=15.0          # tested 24.0.0  -- read COCO parquet shards (experiments/extract_general.py)
+huggingface_hub>=0.24  # tested 0.36.2  -- stream dataset files (experiments/extract_general.py)

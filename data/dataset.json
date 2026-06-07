@@ -1,0 +1,75 @@
+{
+  "_about": "Small grounding test set. Images are from COCO val2017 (well-known content). Each case names a task template (see config.TASK_TEMPLATES), the phrase to ground, and what we expect, so outputs can be sanity-checked by eye.",
+  "cases": [
+    {
+      "id": "cats-box",
+      "image": "cats_remote.jpg",
+      "task": "box",
+      "phrase": "the cats",
+      "expect": "one or two boxes around the cats lying on the pink couch"
+    },
+    {
+      "id": "cats-multi",
+      "image": "cats_remote.jpg",
+      "task": "multi",
+      "phrase": "cat",
+      "expect": "two boxes, one per cat"
+    },
+    {
+      "id": "cats-remote-multi",
+      "image": "cats_remote.jpg",
+      "task": "multi",
+      "phrase": "remote control",
+      "expect": "boxes on the two TV remotes"
+    },
+    {
+      "id": "bear-box",
+      "image": "bear.jpg",
+      "task": "box",
+      "phrase": "the bear",
+      "expect": "one box around the brown bear"
+    },
+    {
+      "id": "bear-point",
+      "image": "bear.jpg",
+      "task": "point",
+      "phrase": "the bear's nose",
+      "expect": "a single point on the bear's nose"
+    },
+    {
+      "id": "livingroom-tv",
+      "image": "living_room.jpg",
+      "task": "box",
+      "phrase": "the television",
+      "expect": "box around the TV"
+    },
+    {
+      "id": "livingroom-detect",
+      "image": "living_room.jpg",
+      "task": "multi",
+      "phrase": "potted plant",
+      "expect": "boxes on the potted plants"
+    },
+    {
+      "id": "street-people",
+      "image": "street.jpg",
+      "task": "multi",
+      "phrase": "person",
+      "expect": "boxes on each visible person"
+    },
+    {
+      "id": "stopsign-box",
+      "image": "stop_sign.jpg",
+      "task": "box",
+      "phrase": "the stop sign",
+      "expect": "box around the red stop sign"
+    },
+    {
+      "id": "stopsign-text",
+      "image": "stop_sign.jpg",
+      "task": "text",
+      "phrase": null,
+      "expect": "box(es) around the word STOP"
+    }
+  ]
+}

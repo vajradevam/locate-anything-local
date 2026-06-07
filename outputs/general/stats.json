@@ -1,0 +1,212 @@
+{
+ "n_images": 60,
+ "builds": [
+  "cpu",
+  "vulkan"
+ ],
+ "prompt": "Locate all the instances that matches the following description: object.",
+ "detection": {
+  "cpu": {
+   "coverage": [
+    60,
+    60
+   ],
+   "total_gt": 675,
+   "total_pred": 1148,
+   "recall@0.5": 0.111,
+   "precision@0.5": 0.065,
+   "median_pred_per_img": 1.0,
+   "median_count_error": -7.0,
+   "distinct_labels": 1,
+   "label_counts": {
+    "object": 1148
+   },
+   "by_tag": {
+    "easy": {
+     "coverage": [
+      12,
+      12
+     ],
+     "recall@0.5": 0.308,
+     "gt": 26,
+     "pred": 13
+    },
+    "moderate": {
+     "coverage": [
+      14,
+      14
+     ],
+     "recall@0.5": 0.165,
+     "gt": 79,
+     "pred": 20
+    },
+    "cluttered": {
+     "coverage": [
+      31,
+      31
+     ],
+     "recall@0.5": 0.095,
+     "gt": 557,
+     "pred": 1112
+    },
+    "crowd": {
+     "coverage": [
+      18,
+      18
+     ],
+     "recall@0.5": 0.093,
+     "gt": 344,
+     "pred": 398
+    },
+    "tiny": {
+     "coverage": [
+      48,
+      48
+     ],
+     "recall@0.5": 0.106,
+     "gt": 632,
+     "pred": 1134
+    },
+    "diverse": {
+     "coverage": [
+      16,
+      16
+     ],
+     "recall@0.5": 0.089,
+     "gt": 304,
+     "pred": 737
+    }
+   }
+  },
+  "vulkan": {
+   "coverage": [
+    60,
+    60
+   ],
+   "total_gt": 675,
+   "total_pred": 1159,
+   "recall@0.5": 0.121,
+   "precision@0.5": 0.071,
+   "median_pred_per_img": 1.0,
+   "median_count_error": -7.0,
+   "distinct_labels": 1,
+   "label_counts": {
+    "object": 1159
+   },
+   "by_tag": {
+    "easy": {
+     "coverage": [
+      12,
+      12
+     ],
+     "recall@0.5": 0.346,
+     "gt": 26,
+     "pred": 13
+    },
+    "moderate": {
+     "coverage": [
+      14,
+      14
+     ],
+     "recall@0.5": 0.215,
+     "gt": 79,
+     "pred": 23
+    },
+    "cluttered": {
+     "coverage": [
+      31,
+      31
+     ],
+     "recall@0.5": 0.099,
+     "gt": 557,
+     "pred": 1120
+    },
+    "crowd": {
+     "coverage": [
+      18,
+      18
+     ],
+     "recall@0.5": 0.096,
+     "gt": 344,
+     "pred": 400
+    },
+    "tiny": {
+     "coverage": [
+      48,
+      48
+     ],
+     "recall@0.5": 0.116,
+     "gt": 632,
+     "pred": 1145
+    },
+    "diverse": {
+     "coverage": [
+      16,
+      16
+     ],
+     "recall@0.5": 0.095,
+     "gt": 304,
+     "pred": 744
+    }
+   }
+  }
+ },
+ "determinism": {
+  "pair": [
+   "cpu",
+   "vulkan"
+  ],
+  "identical": 32,
+  "differ": 28,
+  "differ_files": [
+   "img_000000000139.jpg",
+   "img_000000000724.jpg",
+   "img_000000040471.jpg",
+   "img_000000042296.jpg",
+   "img_000000067213.jpg",
+   "img_000000085157.jpg",
+   "img_000000139099.jpg",
+   "img_000000144114.jpg",
+   "img_000000147338.jpg",
+   "img_000000163746.jpg",
+   "img_000000203389.jpg",
+   "img_000000219271.jpg",
+   "img_000000248284.jpg",
+   "img_000000275727.jpg",
+   "img_000000275749.jpg",
+   "img_000000333745.jpg",
+   "img_000000343149.jpg",
+   "img_000000365095.jpg",
+   "img_000000376307.jpg",
+   "img_000000410650.jpg",
+   "img_000000410880.jpg",
+   "img_000000435206.jpg",
+   "img_000000472678.jpg",
+   "img_000000473237.jpg",
+   "img_000000484029.jpg",
+   "img_000000531036.jpg",
+   "img_000000538364.jpg",
+   "img_000000581062.jpg"
+  ]
+ },
+ "timing": {
+  "cpu": {
+   "wall_ms_med": 35864.3,
+   "wall_ms_mean": 43733.8,
+   "image_encode_ms_med": 23168.0,
+   "prefill_tok_s_med": 12.3,
+   "gen_tok_s_med": null,
+   "total_wall_s": 2624.0
+  },
+  "vulkan": {
+   "wall_ms_med": 11422.3,
+   "wall_ms_mean": 25577.6,
+   "image_encode_ms_med": 4472.0,
+   "prefill_tok_s_med": 51.8,
+   "gen_tok_s_med": null,
+   "total_wall_s": 1534.7
+  },
+  "wall_speedup_cpu_over_vulkan": 1.71,
+  "encode_speedup": 5.18
+ }
+}

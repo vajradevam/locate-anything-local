@@ -1,0 +1,46 @@
+##### HYPOTHESIS SWEEP (cats image, CPU) #####
+# Prompt-hypothesis sweep on data/cats_remote.jpg  (build=cpu, quant=Q4_K_M)
+# real phrase = 'cat'   absent phrase = 'elephant'
+
+## H1_empty  (no text — is a prompt required at all?)
+   prompt : ''
+   result : 0 detection(s) in 165.3s -> (none)
+   raw    : 'Running in chat mode, available commands:\n   /image <path>    load an image\n   /clear           clear the chat history\n   /quit or /exit   exit the program\n\n> \n'
+
+## H2_generic_all  (generic 'any object' description, no specific phrase)
+   prompt : 'Locate all the instances that match the following description: object.'
+   result : 2 detection(s) in 36.3s -> object[64, 152, 273, 244], object[522, 158, 578, 391]
+   raw    : '<ref>object</ref><box><64><152><273><244></box><box><522><158><578><391></box>'
+
+## H2_detect_things  (open-ended detection, no phrase)
+   prompt : 'Detect all the objects in box format.'
+   result : 4 detection(s) in 36.8s -> Remote[64, 152, 273, 244], Remote[522, 158, 578, 391], Remote[64, 152, 273, 244], Remote[522, 158, 578, 391]
+   raw    : '<ref>Remote</ref><box><64><152><273><244></box><box><522><158><578><391></box><ref>Remote</ref><box><64><152><273><244></box><box><522><158><578><391></box>'
+
+## H3_bare_phrase  (the phrase alone, no instruction template)
+   prompt : 'cat'
+   result : 2 detection(s) in 35.5s -> cat[8, 112, 494, 989], cat[541, 51, 1000, 776]
+   raw    : '<ref>cat</ref><box><8><112><494><989></box><box><541><51><1000><776></box>'
+
+## H4_template  (intended usage: task template + specific phrase (control))
+   prompt : 'Locate the cat.'
+   result : 2 detection(s) in 35.6s -> cat[11, 112, 494, 989], cat[541, 49, 1000, 776]
+   raw    : '<ref>cat</ref><box><11><112><494><989></box><box><541><49><1000><776></box>'
+
+## H4_multi  (intended usage: multi-instance template + phrase)
+   prompt : 'Locate all the instances that match the following description: cat.'
+   result : 1 detection(s) in 35.5s -> cat[0, 0, 1000, 1000]
+   raw    : '<ref>cat</ref><box><0><0><1000><1000></box>'
+
+## H5_absent  (ask for 'elephant' which is NOT in the image — does it hallucinate?)
+   prompt : 'Locate the elephant.'
+   result : 0 detection(s) in 35.3s -> (none)
+   raw    : '<ref>elephant</ref><box>None</box>'
+
+-> wrote outputs/exp_cats.json
+
+# Interpretation guide:
+#  H1 boxes>0  => image alone can drive detection (text not strictly required)
+#  H2 boxes>0  => a generic prompt works without naming the object
+#  H3 vs H4    => whether the instruction template matters vs a bare phrase
+#  H5 boxes>0  => model hallucinates boxes for absent objects (false positives)

@@ -1,0 +1,168 @@
+{
+ "n_images": 60,
+ "builds": [
+  "cpu",
+  "vulkan"
+ ],
+ "prompt": "Locate the dog.",
+ "coverage": {
+  "cpu": {
+   "overall": [
+    58,
+    60
+   ],
+   "by_tag": {
+    "easy": [
+     20,
+     20
+    ],
+    "tiny": [
+     15,
+     16
+    ],
+    "multi": [
+     16,
+     17
+    ],
+    "cluttered": [
+     19,
+     21
+    ]
+   }
+  },
+  "vulkan": {
+   "overall": [
+    58,
+    60
+   ],
+   "by_tag": {
+    "easy": [
+     20,
+     20
+    ],
+    "tiny": [
+     15,
+     16
+    ],
+    "multi": [
+     16,
+     17
+    ],
+    "cluttered": [
+     19,
+     21
+    ]
+   }
+  }
+ },
+ "missed_images": {
+  "cpu": [
+   "dog_000000057760.jpg",
+   "dog_000000179392.jpg"
+  ],
+  "vulkan": [
+   "dog_000000057760.jpg",
+   "dog_000000179392.jpg"
+  ]
+ },
+ "multi_dog_undercount": {
+  "cpu": [
+   [
+    "dog_000000057760.jpg",
+    0,
+    3
+   ],
+   [
+    "dog_000000107226.jpg",
+    2,
+    3
+   ],
+   [
+    "dog_000000143961.jpg",
+    1,
+    2
+   ],
+   [
+    "dog_000000262938.jpg",
+    1,
+    4
+   ],
+   [
+    "dog_000000269113.jpg",
+    3,
+    4
+   ]
+  ],
+  "vulkan": [
+   [
+    "dog_000000057760.jpg",
+    0,
+    3
+   ],
+   [
+    "dog_000000107226.jpg",
+    2,
+    3
+   ],
+   [
+    "dog_000000143961.jpg",
+    1,
+    2
+   ],
+   [
+    "dog_000000262938.jpg",
+    1,
+    4
+   ],
+   [
+    "dog_000000269113.jpg",
+    3,
+    4
+   ]
+  ]
+ },
+ "determinism": {
+  "pair": [
+   "cpu",
+   "vulkan"
+  ],
+  "identical": 46,
+  "differ": 14,
+  "differ_files": [
+   "dog_000000007386.jpg",
+   "dog_000000067213.jpg",
+   "dog_000000068078.jpg",
+   "dog_000000078565.jpg",
+   "dog_000000078823.jpg",
+   "dog_000000081766.jpg",
+   "dog_000000089880.jpg",
+   "dog_000000107226.jpg",
+   "dog_000000143961.jpg",
+   "dog_000000159458.jpg",
+   "dog_000000225184.jpg",
+   "dog_000000237864.jpg",
+   "dog_000000261161.jpg",
+   "dog_000000263463.jpg"
+  ]
+ },
+ "timing": {
+  "cpu": {
+   "wall_ms_med": 31334.8,
+   "wall_ms_mean": 31546.1,
+   "image_encode_ms_med": 21749.5,
+   "prefill_tok_s_med": 12.7,
+   "gen_tok_s_med": null,
+   "total_wall_s": 1892.8
+  },
+  "vulkan": {
+   "wall_ms_med": 10850.2,
+   "wall_ms_mean": 10636.2,
+   "image_encode_ms_med": 4395.0,
+   "prefill_tok_s_med": 53.4,
+   "gen_tok_s_med": null,
+   "total_wall_s": 638.2
+  },
+  "wall_speedup_cpu_over_vulkan": 2.97,
+  "encode_speedup": 4.95
+ }
+}

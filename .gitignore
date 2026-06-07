@@ -1,0 +1,33 @@
+# --- Python ---
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.ipynb_checkpoints/
+
+# --- Model weights (multi-GB, fetched by scripts/download_model.sh) ---
+models/*.gguf
+models/*.log
+
+# --- LaTeX build artifacts (docs/report.pdf is committed; intermediates are not) ---
+docs/*.aux
+docs/*.fdb_latexmk
+docs/*.fls
+docs/*.log
+docs/*.out
+docs/*.toc
+docs/*.synctex.gz
+
+# --- Images (study inputs + generated annotations; regenerable, kept out of git) ---
+# docs/report.pdf embeds the figures it needs, so it stays self-contained.
+*.jpg
+*.jpeg
+*.png
+*.gif
+*.bmp
+*.webp
+
+# --- OS / editor / tooling cruft ---
+.DS_Store
+*.swp
+.claude/

@@ -105,10 +105,17 @@ locate-anything/
 │   ├── verification.md      # stock-vs-fork load/run evidence
 │   ├── dogs_report.md       # single-target study (60 hard dog images)
 │   └── general_report.md    # class-agnostic study + the naming question
-├── data/                    # study input images + manifests (data/dogs, data/general)
+├── data/                    # manifests + ground truth (json); the images are gitignored
 ├── models/                  # GGUF weights land here (gitignored; fetched by download_model.sh)
-└── outputs/                 # demos/, dogs/, general/ (annotated images + json)
+└── outputs/                 # json / csv / logs are tracked; annotated images are gitignored
 ```
+
+> **Images are not committed.** Both the study inputs (`data/`) and the
+> generated annotations (`outputs/`) keep their JSON/CSV/log records in git but
+> exclude all `*.jpg`. They are large and fully regenerable: re-fetch the inputs
+> and redraw the annotations by running the studies in §6. The figures discussed
+> in the writeups are embedded directly in [`docs/report.pdf`](docs/report.pdf),
+> which stays self-contained. The full technical record lives in that report.
 
 ---
 
@@ -281,13 +288,17 @@ and [docs/general_report.md](docs/general_report.md).
 
 ---
 
-## 9. Demo gallery (`outputs/demos/`)
+## 9. Demo gallery
 
-| Image | Task | Result |
+The annotated demo images are gitignored (see the note in §3); the commands below
+regenerate them under `outputs/demos/`, and the same figures are embedded in
+[`docs/report.pdf`](docs/report.pdf). Each row is one `python -m locate` run:
+
+| Task | Command | Result |
 |---|---|---|
-| `cats_remote__box_cpu_Q4_K_M.jpg` | `box` "the cats" | 2 boxes, one per cat |
-| `bear_box__vulkan.jpg` | `box` "the bear" | tight box on the bear |
-| `bear_point__vulkan.jpg` | `point` "the bear's nose" | a point on the nose |
-| `living_room__box_vulkan_Q4_K_M.jpg` | `box` "the television" | box on the TV |
-| `street__box_vulkan_Q4_K_M.jpg` | `multi` "person" | 4 people boxed |
-| `stop_sign__box_vulkan_Q4_K_M.jpg` | `text` | "STOP" lettering boxed |
+| `box`   | `--image data/cats_remote.jpg --phrase "the cats"`        | 2 boxes, one per cat |
+| `box`   | `--image data/bear.jpg --phrase "the bear" --build vulkan`| tight box on the bear |
+| `point` | `--image data/bear.jpg --task point --phrase "the bear's nose"` | a point on the nose |
+| `box`   | `--image data/living_room.jpg --phrase "the television"` | box on the TV |
+| `multi` | `--image data/street.jpg --task multi --phrase "person"` | 4 people boxed |
+| `text`  | `--image data/stop_sign.jpg --task text`                 | "STOP" lettering boxed |
